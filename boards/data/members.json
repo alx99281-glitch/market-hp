@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-15",
+  "updated_at": "2026-11-29",
   "methodology": "スコアは公開されている発言・投票行動・経歴の傾向に基づく編集部の定性評価であり、AIによる自動テキスト分析や公式指標ではない。-5(最ハト派)〜+5(最タカ派)。就任間もない委員は実績が少なく、評価の確度が低い点に留意。",
   "frb": [
     {
@@ -39,8 +39,7 @@
       "bio_url": "https://www.federalreserve.gov/aboutthefed/bios/board/bowman.htm",
       "photo_url": "https://www.federalreserve.gov/aboutthefed/images/bowman_michelle_rdax_130x163s.jpg",
       "term": "監督担当副議長 2029年6月9日まで / 理事 2034年1月31日まで",
-      "photo": "../img/bowman.jpg",
-      "change_note": "2026年11月10日の外交問題評議会での講演で、インフレ圧力が想定より長引き広がりつつあると述べ、関心を物価安定に移した(American Banker報道)。利下げ寄りの評価を改め中立とした。"
+      "photo": "../img/bowman.jpg"
     },
     {
       "name_ja": "マイケル・バー",
@@ -61,12 +60,13 @@
       "role": "理事",
       "since": "2022年〜",
       "bio": "ミシガン州立大学教授出身の経済学者。トランプ政権による解任を巡り係争中も職務を継続。",
-      "score": 0,
-      "rationale": "かつては雇用重視のハト派とされたが、2026年はAI投資や原油高によるインフレ圧力を警戒し、10月会合では利上げを主張して反対票を投じた。",
+      "score": 2,
+      "rationale": "かつては雇用重視のハト派とされたが、2026年はAI投資や原油高によるインフレ圧力を警戒し、10月会合では利上げを主張して反対票を投じ、11月には政策金利は十分高くないとして追加利上げを主張している。",
       "bio_url": "https://www.federalreserve.gov/aboutthefed/bios/board/cook.htm",
       "photo_url": "https://www.federalreserve.gov/aboutthefed/images/Cook_Lisa_8x10_June_29_22-316_pp_rdax_130x162s.jpg",
       "term": "理事 2038年1月31日まで",
-      "photo": "../img/cook.jpg"
+      "photo": "../img/cook.jpg",
+      "change_note": "2026年11月20日のチリでの講演(FRB公表原稿)で、現行の政策金利は十分高くないとして追加利上げを主張し、待てば後手に回るリスクを指摘した。10月FOMCでの利上げ主張の反対票に続く一貫した引き締め姿勢のため引き上げた。"
     },
     {
       "name_ja": "ジェローム・パウエル",
@@ -92,8 +92,7 @@
       "bio_url": "https://www.federalreserve.gov/aboutthefed/bios/board/waller.htm",
       "photo_url": "https://www.federalreserve.gov/aboutthefed/images/waller_christopher_September_01_2025-1022_highres_rdax_130x163s.jpg",
       "term": "理事 2030年1月31日まで",
-      "photo": "../img/waller.jpg",
-      "change_note": "2026年11月10日のロンドンでの講演で、12月FOMCで少なくとも0.25%の利上げを支持し、0.5%も検討対象とした(ロイター報道)。10月8日の講演に続き利上げ支持が明確になったため引き上げた。"
+      "photo": "../img/waller.jpg"
     },
     {
       "name_ja": "ジョン・ウィリアムズ",
