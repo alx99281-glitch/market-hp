@@ -209,7 +209,9 @@
   "DELL",
   "HPQ",
   "WDC",
-  "STX"
+  "STX",
+  "MSTR",
+  "3350.T"
  ],
  "intraday": [
   "1306.T",
