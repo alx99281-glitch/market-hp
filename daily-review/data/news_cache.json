@@ -7424,5 +7424,25 @@
       }
     ],
     "searched_at": "2026-11-28T03:28:15.547205+00:00"
+  },
+  "us:2026-11-27:sector:Consumer Discretionary": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+        "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
+      }
+    ],
+    "searched_at": "2026-11-30T19:53:40.536476+00:00"
+  },
+  "us:2026-11-27:sector:Materials": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Basic Materials Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Basic Materials Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-2095c935?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-11-30T19:53:40.560203+00:00"
   }
 }
