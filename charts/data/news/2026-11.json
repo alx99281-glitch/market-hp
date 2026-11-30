@@ -911,6 +911,37 @@
           "title": "KOSPIが外国人の2.88兆ウォン買い越しで+6.21%、台湾加権も+4.61%"
         }
       ]
+    },
+    "us": {
+      "items": [
+        {
+          "detail": "アルファベットは+7%超、SOX指数は+2.7%と報道。それでも11月はS&P500・ナスダックとも2008年以来の悪い11月と報じられた。",
+          "direction": "up",
+          "source": {
+            "label": "Motley Fool(報道)",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+          },
+          "title": "S&P500は続伸、アルファベットなどAI株の反発が主導。11月は月間で下落"
+        },
+        {
+          "detail": "アンソロピックは耐量子暗号に関する発表の準備との報道(会社は未コメント)もあって急伸。ストラテジーはMSCIの指数から外れた。",
+          "direction": "up",
+          "source": {
+            "label": "financialmarkets.com(報道)",
+            "url": "https://www.financialmarkets.com/article/nov-30-is-here-strategy-leaves-msci-as-anthropic-joins"
+          },
+          "title": "MSCI入れ替えの引け、アンソロピックが採用・ストラテジーが除外"
+        },
+        {
+          "detail": "CMEのFedWatchで12月の利上げ確率は約96%と報道。2年金利は約4.76%、ドルは上昇。",
+          "direction": "flat",
+          "source": {
+            "label": "investingLive(報道)",
+            "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-nov-ai-stocks-lift-nasdaq-as-the-dollar-and-yields-rise/"
+          },
+          "title": "12月FOMCの0.25pt利上げを9割超織り込み、2年金利とドルが上昇"
+        }
+      ]
     }
   }
 }
