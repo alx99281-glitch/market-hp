@@ -879,5 +879,38 @@
         }
       ]
     }
+  },
+  "2026-11-30": {
+    "jp": {
+      "items": [
+        {
+          "detail": "前週末の米国の半導体株高を受け、AI・半導体関連に買い。アドバンテストと東京エレクトロンの2銘柄で約598円押し上げた。TOPIXは+1.66%。",
+          "direction": "up",
+          "source": {
+            "label": "財経新聞(フィスコ)(報道)",
+            "url": "https://www.zaikei.co.jp/article/20261130/879775.html"
+          },
+          "title": "日経平均は1,359円高の60,070円で3日続伸、終値で約半月ぶりに6万円台回復"
+        },
+        {
+          "detail": "上げは値がさのAI・半導体関連に集中。33業種中25業種が上昇し、非鉄・電機が上位、医薬品・陸運・不動産などが下落。",
+          "direction": "flat",
+          "source": {
+            "label": "世界一やさしい投資の学校(報道)",
+            "url": "https://tbladvisory.com/20261130nk/"
+          },
+          "title": "指数は大幅高でもプライムは値下がり776が値上がり731を上回る"
+        },
+        {
+          "detail": "SKハイニックス+11.44%、サムスン電子+7.04%。株式市場安定基金の拡大への期待も支えに。北アジアの半導体株高が日本の半導体株の追い風に。",
+          "direction": "up",
+          "source": {
+            "label": "The Korea Times(報道)",
+            "url": "https://www.koreatimes.co.kr/economy/others/20261130/seoul-stocks-surge-more-than-6-on-foreign-buying-stabilization-fund-hopes"
+          },
+          "title": "KOSPIが外国人の2.88兆ウォン買い越しで+6.21%、台湾加権も+4.61%"
+        }
+      ]
+    }
   }
 }
