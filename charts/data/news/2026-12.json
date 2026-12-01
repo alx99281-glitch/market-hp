@@ -30,6 +30,37 @@
      }
     }
    ]
+  },
+  "us": {
+   "items": [
+    {
+     "title": "S&P500は+0.81%の7,404、ナスダック総合+1.31%で3日続伸",
+     "detail": "エヌビディア(+2.70%)などAI・半導体株が主導し、SOXは+4.71%。ファン氏の議会での非公開の証言を受けた買いと報道。",
+     "direction": "up",
+     "source": {
+      "label": "Yahoo Finance(報道)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html"
+     }
+    },
+    {
+     "title": "米10年金利が5%台に上昇、12月の利上げを完全に織り込み",
+     "detail": "求人件数(JOLTS)とISM製造業が予想を上回り、10年金利は約+13bpの5.05%。株は金利上昇にもかかわらず上げた。",
+     "direction": "flat",
+     "source": {
+      "label": "Yahoo Finance(報道)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-10-yield-rises-past-145401381.html"
+     }
+    },
+    {
+     "title": "原油は11月の大幅安から反発、WTIは約+4.8%",
+     "detail": "中東での船舶への攻撃と米・イラン情勢への警戒から上昇と報道。",
+     "direction": "up",
+     "source": {
+      "label": "Yahoo Finance(報道)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-10-yield-rises-past-145401381.html"
+     }
+    }
+   ]
   }
  }
 }
