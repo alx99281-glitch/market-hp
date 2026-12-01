@@ -7444,5 +7444,161 @@
       }
     ],
     "searched_at": "2026-11-30T19:53:40.560203+00:00"
+  },
+  "us:2026-11-30:correlation:sector_avg": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Treasury yields inch higher as investors await jobs data」「Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties」「U.S. crude oil posts biggest monthly loss since March 2020」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Treasury yields inch higher as investors await jobs data",
+        "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
+      },
+      {
+        "title": "CNBC Economy: Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+        "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html"
+      },
+      {
+        "title": "CNBC Economy: U.S. crude oil posts biggest monthly loss since March 2020",
+        "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
+      }
+    ],
+    "searched_at": "2026-12-01T10:05:54.476377+00:00"
+  },
+  "us:2026-11-30:factor:Growth": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Treasury yields inch higher as investors await jobs data」「Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties」「U.S. crude oil posts biggest monthly loss since March 2020」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Treasury yields inch higher as investors await jobs data",
+        "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
+      },
+      {
+        "title": "CNBC Economy: Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+        "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html"
+      },
+      {
+        "title": "CNBC Economy: U.S. crude oil posts biggest monthly loss since March 2020",
+        "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
+      }
+    ],
+    "searched_at": "2026-12-01T10:05:54.483491+00:00"
+  },
+  "us:2026-11-30:sector_internal_dispersion:Materials": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Basic Materials Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Basic Materials Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-2095c935?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-01T10:05:54.498365+00:00"
+  },
+  "us:2026-11-30:factor:Size": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Treasury yields inch higher as investors await jobs data」「Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties」「U.S. crude oil posts biggest monthly loss since March 2020」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Treasury yields inch higher as investors await jobs data",
+        "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
+      },
+      {
+        "title": "CNBC Economy: Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+        "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html"
+      },
+      {
+        "title": "CNBC Economy: U.S. crude oil posts biggest monthly loss since March 2020",
+        "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
+      }
+    ],
+    "searched_at": "2026-12-01T10:05:54.504236+00:00"
+  },
+  "us:2026-11-30:factor:Value": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Treasury yields inch higher as investors await jobs data」「Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties」「U.S. crude oil posts biggest monthly loss since March 2020」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Treasury yields inch higher as investors await jobs data",
+        "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
+      },
+      {
+        "title": "CNBC Economy: Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+        "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html"
+      },
+      {
+        "title": "CNBC Economy: U.S. crude oil posts biggest monthly loss since March 2020",
+        "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
+      }
+    ],
+    "searched_at": "2026-12-01T10:05:54.509874+00:00"
+  },
+  "us:2026-11-30:sector:Energy": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving」「Japan core inflation soars to highest this year as energy subsidy expiry pushes up consumer prices」「Japan's economy unexpectedly contracts in third-quarter as elevated energy costs bite」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+        "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html"
+      },
+      {
+        "title": "CNBC Markets: Japan core inflation soars to highest this year as energy subsidy expiry pushes up consumer prices",
+        "url": "https://www.cnbc.com/2026/11/20/japan-inflation-cpi-october.html"
+      },
+      {
+        "title": "CNBC Markets: Japan's economy unexpectedly contracts in third-quarter as elevated energy costs bite",
+        "url": "https://www.cnbc.com/2026/11/16/japan-q3-gdp-energy-oil-prices.html"
+      }
+    ],
+    "searched_at": "2026-12-01T10:05:54.730972+00:00"
+  },
+  "us:2026-11-30:sector:Industrials": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「European Stock Indexes Higher as Industrials, Banks Gain」",
+    "sources": [
+      {
+        "title": "WSJ Markets: European Stock Indexes Higher as Industrials, Banks Gain",
+        "url": "https://www.wsj.com/finance/stocks/nikkei-rises-0-1-led-by-tech-stocks-e4e46cac?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-01T10:05:54.741232+00:00"
+  },
+  "jp:2026-12-01:correlation:sector_avg": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む」「石油元売りに新交付金案 原油の代替調達促す 経産省会合で」「NY外国為替市場 円高ドル安が進む 米雇用統計発表受け」",
+    "sources": [
+      {
+        "title": "NHK 経済: 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199701000.html"
+      },
+      {
+        "title": "NHK 経済: 石油元売りに新交付金案 原油の代替調達促す 経産省会合で",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199711000.html"
+      },
+      {
+        "title": "NHK 経済: NY外国為替市場 円高ドル安が進む 米雇用統計発表受け",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199721000.html"
+      }
+    ],
+    "searched_at": "2026-12-01T10:06:25.674774+00:00"
+  },
+  "jp:2026-12-01:sector:電力・ガス": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む」「石油元売りに新交付金案 原油の代替調達促す 経産省会合で」「NY外国為替市場 円高ドル安が進む 米雇用統計発表受け」",
+    "sources": [
+      {
+        "title": "NHK 経済: 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199701000.html"
+      },
+      {
+        "title": "NHK 経済: 石油元売りに新交付金案 原油の代替調達促す 経産省会合で",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199711000.html"
+      },
+      {
+        "title": "NHK 経済: NY外国為替市場 円高ドル安が進む 米雇用統計発表受け",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199721000.html"
+      }
+    ],
+    "searched_at": "2026-12-01T10:06:25.682603+00:00"
+  },
+  "jp:2026-12-01:sector:情報通信・サービスその他": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「ソフトバンクグループ 17％余の減益 4-6月期決算」",
+    "sources": [
+      {
+        "title": "NHK 経済: ソフトバンクグループ 17％余の減益 4-6月期決算",
+        "url": "http://www3.nhk.or.jp/news/html/20260806/k10015198231000.html"
+      }
+    ],
+    "searched_at": "2026-12-01T10:06:25.809524+00:00"
   }
 }
