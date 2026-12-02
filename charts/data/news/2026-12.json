@@ -94,6 +94,37 @@
      }
     }
    ]
+  },
+  "us": {
+   "items": [
+    {
+     "title": "ダウ+0.63%で7日続伸、ナスダック100は-0.57%、S&P500は-0.04%",
+     "detail": "AI関連株の売りが再開し、指数の向きが割れた。ヘルスケア・生活必需品・公益がそろって+1%超。",
+     "direction": "flat",
+     "source": {
+      "label": "Finwire(報道)",
+      "url": "https://finwire.io/news/stock-markets-news/nasdaq-falls-as-nvidia-drops-3-dow-extends-winning-streak-to-seven-days"
+     }
+    },
+    {
+     "title": "エヌビディア-3.16%、SOXは-2.59%",
+     "detail": "議会の調査が続く中、法務責任者が下院で非公開証言に応じたと報じられた。マーベルは決算後に寄り付きで急落したが引けはプラス。",
+     "direction": "down",
+     "source": {
+      "label": "Reuters(TradingView転載、報道)",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D15Q:0-wall-street-mixed-nvidia-weighs-on-nasdaq/"
+     }
+    },
+    {
+     "title": "アムジェンの格上げでヘルスケアが上昇",
+     "detail": "ウェルズ・ファーゴがアムジェンをオーバーウエートに引き上げ、ヘルスケア株全体を押し上げた。",
+     "direction": "up",
+     "source": {
+      "label": "The Fifth Skill(報道)",
+      "url": "https://thefifthskill.com/us-market-ends-mixed-as-nvidia-slips-amgen-lifts-healthcare-stocks/"
+     }
+    }
+   ]
   }
  }
 }
