@@ -7870,5 +7870,35 @@
       }
     ],
     "searched_at": "2026-12-03T08:36:19.293016+00:00"
+  },
+  "us:2026-12-02:sector:Health Care": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Health Care Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Health Care Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/health-care-roundup-market-talk-23fb50d7?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-03T21:06:15.383443+00:00"
+  },
+  "us:2026-12-02:sector:Utilities": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Energy & Utilities Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Energy & Utilities Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-c6a02732?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-03T21:06:15.407609+00:00"
+  },
+  "us:2026-12-02:sector:Materials": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Basic Materials Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Basic Materials Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-1a98249c?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-03T21:06:15.426986+00:00"
   }
 }
