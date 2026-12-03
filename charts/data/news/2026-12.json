@@ -158,6 +158,37 @@
      }
     }
    ]
+  },
+  "us": {
+   "items": [
+    {
+     "title": "S&P500+0.06%、ナスダック100+0.89%、ダウ-0.20%で7日続伸が止まる",
+     "detail": "NSA・CISAなどが耐量子暗号への移行を促す警告を出し、サイバーセキュリティ株が急騰。エヌビディアはフアン氏の議会証言の中で-0.76%。",
+     "direction": "flat",
+     "source": {
+      "label": "Motley Fool(報道)",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+     }
+    },
+    {
+     "title": "ビットコインが急落、5万2千ドル前後に",
+     "detail": "暗号の安全性への懸念で売られ、レバレッジの清算が膨らんだと報道。ストラテジー(MSTR)は-15.5%。",
+     "direction": "down",
+     "source": {
+      "label": "The Block(報道)",
+      "url": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627"
+     }
+    },
+    {
+     "title": "ゴールドマンのマイクロン格上げでメモリ株が全面高、SOX+3.90%",
+     "detail": "マイクロン+5.8%、サンディスク+12.3%。新規失業保険申請は18.1万件と市場予想を下回った。",
+     "direction": "up",
+     "source": {
+      "label": "24/7 Wall St.(報道)",
+      "url": "https://247wallst.com/investing/2026/12/03/micron-rises-2-on-goldman-sachs-upgrade-to-buy-and-1100-price-target-sandisk-gains-2-western-digital-holds-steady/"
+     }
+    }
+   ]
   }
  }
 }

@@ -1,0 +1,311 @@
+{
+ "btc": {
+  "ret_1d": -11.68,
+  "sigma": -5.85,
+  "close": 51993.9,
+  "days_le_-11_since": "2014-09-17",
+  "n_le_-11": 28,
+  "last_le_-11": [
+   "2021-09-07",
+   "2022-05-09",
+   "2022-06-13",
+   "2022-11-09",
+   "2026-02-05"
+  ],
+  "fwd20_after_le_-11": {
+   "n": 28,
+   "up": 16,
+   "median": 4.81
+  },
+  "last_date_closed_below": "2024-02-25",
+  "drawdown_from_high_pct": -58.32,
+  "high_date": "2025-10-06",
+  "corr30_btc_ndx_now": 0.4,
+  "corr30_btc_ndx_prev": 0.63,
+  "corr30_btc_ndx_sep1": 0.14,
+  "corr90_btc_ndx": 0.36,
+  "btc_le_-8_days_matched": 57,
+  "gold_median_on_those": -0.05,
+  "gold_up_on_those": 27,
+  "gold_ge_2_on_those": 1,
+  "gold_ge2_dates": [
+   "2022-11-08"
+  ],
+  "vix_median_chg_on_those": 4.9,
+  "vix_today": 0.65,
+  "ndx_median_on_those": -0.5,
+  "ibit_ret": -12.01,
+  "ibit_vol_x20": 4.41,
+  "mstr_ret": -15.49,
+  "mstr_vol_x20": 3.59,
+  "eth": -2.53,
+  "sol": -3.48,
+  "xrp": -8.07,
+  "mstr_beta_btc_60d": 1.76
+ },
+ "semis_today": {
+  "^SOX": 3.9,
+  "NVDA": -0.76,
+  "AMD": 7.14,
+  "MU": 5.78,
+  "SNDK": 12.27,
+  "WDC": 2.04,
+  "STX": 0.75,
+  "MRVL": 4.89,
+  "AVGO": 1.09,
+  "TSM": 1.38,
+  "ASML": 4.33,
+  "ARM": 3.34,
+  "DELL": 5.3,
+  "MSFT": -1.98,
+  "META": -2.91,
+  "AMZN": -1.41,
+  "GOOGL": 0.03,
+  "ORCL": 0.46,
+  "AAPL": -1.17,
+  "IGV": 1.91,
+  "XLK": 1.84,
+  "CRWV": 4.82,
+  "NBIS": 12.25,
+  "ANT": 8.28
+ },
+ "semis": {
+  "sox_ge3.5_nvda_down_n": 5,
+  "dates": [
+   "2026-05-05",
+   "2026-05-26",
+   "2026-06-02",
+   "2026-06-25",
+   "2026-11-09"
+  ],
+  "sox_days_ge3.5": 141,
+  "fwd20_sox": {
+   "n": 4,
+   "up": 2,
+   "median": 0.9
+  },
+  "fwd20_nvda": {
+   "n": 4,
+   "up": 2,
+   "median": -0.8
+  },
+  "sox_ge3_hypers_all_down_n": 11,
+  "dates2": [
+   "2015-10-14",
+   "2023-12-11",
+   "2024-09-26",
+   "2024-12-13",
+   "2025-03-07",
+   "2026-01-02",
+   "2026-06-02",
+   "2026-06-08",
+   "2026-06-25",
+   "2026-07-21",
+   "2026-11-11"
+  ],
+  "fwd20_sox_2": {
+   "n": 10,
+   "up": 4,
+   "median": -2.64
+  },
+  "fwd20_ndx_2": {
+   "n": 10,
+   "up": 5,
+   "median": 0.02
+  },
+  "sox_all_fwd20": {
+   "n": 3633,
+   "up": 2309,
+   "median": 2.27
+  },
+  "mu_close": 761.1,
+  "mu_from_high": -37.26,
+  "mu_high_date": "2026-06-25",
+  "MU_since_1111": -6.19,
+  "MU_5d": 26.59,
+  "SNDK_since_1111": -17.26,
+  "SNDK_5d": 37.37,
+  "NVDA_since_1111": -13.19,
+  "NVDA_5d": 1.01,
+  "^SOX_since_1111": -5.32,
+  "^SOX_5d": 13.99,
+  "MSFT_since_1111": -10.19,
+  "MSFT_5d": -4.66,
+  "META_since_1111": -0.2,
+  "META_5d": 2.89,
+  "sox_vs_nvda_20d": 29.26
+ },
+ "gold": {
+  "gold_ret": 2.4,
+  "gold_sigma": 1.31,
+  "gold_close": 3767.9,
+  "gold_from_high": -29.15,
+  "gold_high_date": "2026-01-29",
+  "gold_1m": -4.38,
+  "dxy": 105.087,
+  "dxy_ret": 0.24,
+  "dxy_last_higher_date": "2025-03-05",
+  "gold_ge2_dxy_ge0.2_n": 30,
+  "dates": [
+   "2016-06-24",
+   "2020-03-17",
+   "2020-04-02",
+   "2022-03-01",
+   "2024-08-01",
+   "2026-01-28",
+   "2026-02-18",
+   "2026-03-27"
+  ],
+  "gold_days_ge2": 190,
+  "fwd20_gold": {
+   "n": 30,
+   "up": 13,
+   "median": -0.46
+  },
+  "corr_gold_realyield_250d": -0.13,
+  "corr_gold_realyield_2015_2021": -0.33,
+  "dfii10_last": 2.88,
+  "dfii10_date": "2026-12-01",
+  "silver": 4.49,
+  "gdx": 1.91,
+  "gold_btc_ratio_chg_20d": 43.06
+ },
+ "claims": {
+  "icsa_last": 181000.0,
+  "icsa_date": "2026-11-28",
+  "icsa_prev": 191000.0,
+  "icsa_series_start": "1967-01-07",
+  "last_lower_or_equal": "1969-05-24",
+  "n_lower_or_equal": 9,
+  "icsa_4wk": 194000.0,
+  "ccsa_last": 1730000.0,
+  "ccsa_date": "2026-11-21",
+  "ccsa_52w_chg": -202000.0,
+  "tnx_today_bp": -0.0,
+  "tnx": 5.075999736785889,
+  "irx_today_bp": -0.2,
+  "fvx_today_bp": 0.4,
+  "tyx_today_bp": -0.7,
+  "unrate": 4.1,
+  "unrate_date": "2026-10-01",
+  "payems_3m_avg_k": 137.0,
+  "payems_date": "2026-10-01",
+  "drop10k_n": 330,
+  "drop10k_tnx_median_bp": 0.7,
+  "drop10k_tnx_up_share": 51.8,
+  "abs_tnx_median_bp_all_days_2000": 3.4,
+  "thanksgiving": {
+   "n_2000": 26,
+   "tg_week_drop_share": 46.2,
+   "tg_week_median_chg": 1500.0,
+   "next_week_rise_share": 50.0,
+   "next_week_median_chg": 1000.0,
+   "this_year": {
+    "year": 2026,
+    "week_end": "2026-11-28",
+    "chg": -10000.0,
+    "next_chg": null
+   },
+   "y2021": {
+    "year": 2021,
+    "week_end": "2021-11-27",
+    "chg": -3000.0,
+    "next_chg": -15000.0
+   },
+   "y2025": {
+    "year": 2025,
+    "week_end": "2025-11-29",
+    "chg": -2000.0,
+    "next_chg": 19000.0
+   }
+  }
+ },
+ "snapshot": {
+  "^GSPC": [
+   7405.98,
+   0.06
+  ],
+  "^DJI": [
+   51156.871,
+   -0.2
+  ],
+  "^NDX": [
+   27610.992,
+   0.89
+  ],
+  "^SOX": [
+   10002.294,
+   3.9
+  ],
+  "^RUT": [
+   2777.439,
+   -0.14
+  ],
+  "RSP": [
+   219.94,
+   0.15
+  ],
+  "^VIX": [
+   18.5,
+   0.65
+  ],
+  "^TNX": [
+   5.076,
+   -0.0
+  ],
+  "JPY=X": [
+   160.861,
+   0.09
+  ],
+  "CL=F": [
+   84.22,
+   -3.18
+  ],
+  "BZ=F": [
+   90.09,
+   -5.5
+  ],
+  "GC=F": [
+   3767.9,
+   2.4
+  ],
+  "BTC-USD": [
+   51993.93,
+   -11.68
+  ],
+  "DX-Y.NYB": [
+   105.087,
+   0.24
+  ],
+  "IGV": [
+   102.32,
+   1.91
+  ],
+  "XLK": [
+   167.09,
+   1.84
+  ],
+  "XLE": [
+   62.82,
+   -1.29
+  ],
+  "XLF": [
+   56.59,
+   -1.08
+  ],
+  "XLV": [
+   182.5,
+   -0.73
+  ],
+  "KRE": [
+   66.99,
+   -2.13
+  ]
+ },
+ "brent_check": {
+  "vol_1201": 26281.0,
+  "vol_1202": 26281.0,
+  "wti_vol_1201": 255740.0,
+  "wti_vol_1202": 255740.0
+ }
+}
