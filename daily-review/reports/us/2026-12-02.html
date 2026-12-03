@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日次市場サマリー（米国） 2026-12-02</title>
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #0d1117;
+  --panel: #161b22;
+  --border: #30363d;
+  --text: #e6edf3;
+  --muted: #8b949e;
+  --pos: #3fb950;
+  --neg: #f85149;
+  --accent: #58a6ff;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, "Segoe UI", "Hiragino Sans", "Yu Gothic", sans-serif;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 16px 64px;
+  line-height: 1.6;
+}
+h1 { font-size: 1.4rem; margin-bottom: 4px; }
+.subtitle { color: var(--muted); margin-top: 0; margin-bottom: 24px; font-size: 0.9rem; }
+.headline {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: 6px;
+  padding: 16px 20px;
+  font-size: 1.15rem;
+  margin-bottom: 28px;
+}
+section { margin-bottom: 32px; }
+.explain { color: var(--muted); font-size: 0.85rem; line-height: 1.7; margin: 0 0 12px; }
+.explain b { font-weight: 600; }
+h2 {
+  font-size: 1rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 6px;
+  margin-bottom: 14px;
+}
+.pos { background: var(--pos); }
+.neg { background: var(--neg); }
+.tp-item { margin-bottom: 14px; }
+.tp-box { background: #1c2128; border: 1px solid var(--border); border-radius: 6px; padding: 12px 14px; }
+.tp-bullet { font-size: 0.95rem; line-height: 1.6; display: flex; gap: 8px; }
+.tp-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-top: 6px; flex-shrink: 0; }
+.tp-group-note { font-size: 0.72rem; color: var(--muted); margin: 8px 0 4px; padding-left: 17px; }
+.tp-group-members { padding-left: 17px; display: flex; flex-direction: column; gap: 4px; }
+.tp-group-member { font-size: 0.78rem; color: var(--text); }
+.tp-group-member b { font-weight: 600; }
+.tp-sources { margin: 6px 0 0; padding-left: 18px; font-size: 0.78rem; }
+.tp-sources a { color: var(--accent); }
+.tp-sources li { margin-bottom: 2px; }
+.pca-box { background: #1c2128; border: 1px solid var(--border); border-radius: 6px; padding: 14px 16px; }
+.pca-narrative { font-size: 0.92rem; line-height: 1.7; margin-bottom: 6px; }
+.narrative-box { background: var(--panel); border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 6px; padding: 16px 20px; margin-bottom: 20px; }
+.narrative-title { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin: 14px 0 6px; }
+.narrative-title:first-child { margin-top: 0; }
+.narrative-list { margin: 0; padding-left: 18px; font-size: 0.88rem; line-height: 1.7; }
+.narrative-sub { font-size: 0.85rem; line-height: 1.7; }
+.narrative-sub div { margin-bottom: 2px; }
+.narrative-interp { font-size: 0.9rem; line-height: 1.7; }
+.conf-badge { display: inline-block; font-size: 0.68rem; padding: 1px 8px; border-radius: 10px; border: 1px solid var(--border); margin-left: 4px; text-transform: none; letter-spacing: 0; }
+.conf-high { color: var(--pos); border-color: var(--pos); }
+.conf-mid { color: #d29922; border-color: #d29922; }
+.conf-low { color: var(--muted); }
+details.fold { margin-bottom: 24px; border: 1px solid var(--border); border-radius: 6px; background: var(--panel); }
+details.fold > summary { cursor: pointer; padding: 12px 16px; font-size: 1rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; list-style: none; }
+details.fold > summary::-webkit-details-marker { display: none; }
+details.fold > summary::before { content: "▸ "; }
+details.fold[open] > summary::before { content: "▾ "; }
+details.fold > .fold-body { padding: 0 16px 16px; }
+details.fold > summary:hover { color: var(--text); }
+.sector-explain-card { background: #1c2128; border: 1px solid var(--border); border-radius: 6px; padding: 10px 14px; margin-bottom: 10px; }
+.sector-explain-head { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+.sector-explain-name { font-weight: 600; font-size: 0.9rem; }
+.sector-explain-val { margin-left: auto; font-variant-numeric: tabular-nums; font-size: 0.8rem; }
+.sc-pos { color: var(--pos); }
+.sc-neg { color: var(--neg); }
+.sc-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: currentColor; flex-shrink: 0; }
+.sector-explain-movers { font-size: 0.8rem; color: var(--text); margin-bottom: 4px; }
+.sector-explain-news { font-size: 0.82rem; color: var(--text); line-height: 1.6; }
+.sector-explain-news.muted { color: var(--muted); }
+.regime-box { background: var(--panel); border: 1px solid var(--border); border-radius: 6px; padding: 12px 18px; margin-bottom: 28px; }
+.regime-headline { font-size: 0.95rem; font-weight: 600; margin-bottom: 8px; }
+.regime-list { margin: 0; padding-left: 18px; font-size: 0.82rem; color: var(--muted); line-height: 1.7; }
+.regime-list li { margin-bottom: 2px; }
+table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+th, td { text-align: left; padding: 5px 8px; border-bottom: 1px solid var(--border); }
+th { color: var(--muted); font-weight: 500; }
+td.num { text-align: right; font-variant-numeric: tabular-nums; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+@media (max-width: 640px) { .two-col { grid-template-columns: 1fr; } }
+.waterfall-row { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; font-size: 0.85rem; }
+.waterfall-name { width: 180px; flex-shrink: 0; color: var(--muted); }
+.waterfall-bar-wrap { flex: 1; display: flex; align-items: center; }
+.waterfall-center { width: 1px; background: var(--border); align-self: stretch; }
+.waterfall-bar { height: 14px; border-radius: 2px; }
+.waterfall-val { width: 80px; text-align: right; font-variant-numeric: tabular-nums; flex-shrink: 0; }
+.badge {
+  display: inline-block; font-size: 0.72rem; padding: 1px 8px; border-radius: 10px;
+  border: 1px solid var(--border); color: var(--muted); margin-left: 8px;
+}
+footer {
+  margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--border);
+  color: var(--muted); font-size: 0.78rem;
+}
+footer div { margin-bottom: 2px; }
+</style>
+</head>
+<body>
+  <h1>日次市場サマリー（米国）</h1>
+  <p class="subtitle">2026-12-02 <span class="badge">S&amp;P500</span></p>
+
+  <div class="headline">指数は小幅下落（-0.04%）。最も動いたのはBetaファクター（-1.78%）。値上がり319/値下がり177銘柄と、指数の下落ほど広範には売られていない</div>
+  
+    <div class="narrative-box">
+      <div class="narrative-title">主因（定量的事実）</div>
+      <ul class="narrative-list"><li>S&amp;P500: -0.04%</li><li>Betaファクター: -1.78%</li><li>USDJPY: +0.69%</li><li>値動きの主パターン(PC1, 説明力16%): 「Consumer Staples・Health Care・Communication Services」高 / 「Materials・Industrials・Information Technology」安</li></ul>
+      <div class="narrative-title">セクター（寄与度上位/下位）</div>
+      <div class="narrative-sub"><div><b>上昇:</b> Health Care +0.119%、Financials +0.078%</div><div><b>下落:</b> Information Technology -0.322%、Consumer Discretionary -0.053%</div></div>
+      <div class="narrative-title">個別銘柄（寄与上位/下位）</div>
+      <div class="narrative-sub"><div><b>上昇:</b> Lilly (Eli)(LLY) +2.44%、Visa Inc.(V) +1.92%</div><div><b>下落:</b> Nvidia(NVDA) -3.16%、Alphabet Inc. (Class A)(GOOGL) -2.78%</div></div>
+      <div class="narrative-title">解釈 <span class="conf-badge conf-mid">確度: 中</span></div>
+      <div class="narrative-interp">もみ合い・高ボラ・高相関の相場の中、値動きの約85%は個別要因によるもので、米10年金利との相関(-0.43)も見られマクロ要因と整合的、Betaファクター的な動き（相関-0.96）という一日でした。（PCA・マクロ相関・ファクター相関・ニュース裏付けのうち2/4のシグナルが確認できています）</div>
+    </div>
+  
+    <div class="regime-box">
+      <div class="regime-headline">相場のレジーム（地合い）: もみ合い・高ボラ・高相関</div>
+      <ul class="regime-list"><li>終値・50日線・200日線の位置関係がねじれており、明確な方向感のないもみ合い局面です。</li><li>直近20日の実現ボラティリティは年率32.1%で、過去1年の分布の上位1%に位置する高水準です。値動きが普段より荒く、同じニュースでも振れ幅が大きくなりやすい局面です。</li><li>直近20日のセクター間平均相関は0.55と高く、個別材料よりもマクロ要因で銘柄が一斉に同じ方向へ動きやすい相場です。</li></ul>
+    </div>
+
+  <details class="fold">
+    <summary>本日動いたセクターの背景（定量+定性・詳細）</summary>
+    <div class="fold-body">
+      <p class="explain">寄与度が大きかった上位/下位セクターについて、関連銘柄の値動き（定量）と
+      関連しそうなニュース見出し（定性・自動キーワード一致のため要確認）をセットで示す。zスコアはそのセクターの
+      過去の振れ幅に対して本日がどれだけ「普段と違う」動きかを表す（|z|が大きいほど異例）。</p>
+      
+    <div class="two-col">
+      <div>
+        <div style="font-size:0.78rem;color:var(--muted);margin-bottom:8px">上昇寄与 上位5</div>
+        
+        <div class="sector-explain-card">
+          <div class="sector-explain-head">
+            <span class="sc-dot sc-pos"></span>
+            <span class="sector-explain-name">Health Care</span>
+            <span class="sector-explain-val sc-pos">+0.119% / zスコア +0.91</span>
+          </div>
+          <div class="sector-explain-movers">関連銘柄（定量的裏付け）: Moderna(MRNA) +5.93%、Humana(HUM) +5.25%、Charles River Laboratories(CRL) +5.15%</div>
+          <div class="sector-explain-news muted">対応する材料は特定できませんでした（要因不明）。</div>
+        </div>
+        <div class="sector-explain-card">
+          <div class="sector-explain-head">
+            <span class="sc-dot sc-pos"></span>
+            <span class="sector-explain-name">Financials</span>
+            <span class="sector-explain-val sc-pos">+0.078% / zスコア +0.55</span>
+          </div>
+          <div class="sector-explain-movers">関連銘柄（定量的裏付け）: Brown &amp; Brown(BRO) +3.88%、MSCI(MSCI) +3.49%、Corpay(CPAY) +3.10%</div>
+          <div class="sector-explain-news muted">対応する材料は特定できませんでした（要因不明）。</div>
+        </div>
+        <div class="sector-explain-card">
+          <div class="sector-explain-head">
+            <span class="sc-dot sc-pos"></span>
+            <span class="sector-explain-name">Consumer Staples</span>
+            <span class="sector-explain-val sc-pos">+0.054% / zスコア +0.98</span>
+          </div>
+          <div class="sector-explain-movers">関連銘柄（定量的裏付け）: Dollar Tree(DLTR) +3.58%、Philip Morris International(PM) +3.23%、Kraft Heinz(KHC) +2.98%</div>
+          <div class="sector-explain-news">（自動キーワード一致・要確認）関連する可能性のある見出し: 「Kraft Heinz CEO Says Investment, Not Split-Up, Will Spur Growth」</div><ul class='tp-sources'><li><a href="https://www.wsj.com/finance/investing/kraft-heinz-ceo-says-investment-not-split-up-will-spur-growth-6a809e7d?mod=rss_markets_main" target="_blank" rel="noopener">WSJ Markets: Kraft Heinz CEO Says Investment, Not Split-Up, Will Spur Growth</a></li></ul>
+        </div>
+        <div class="sector-explain-card">
+          <div class="sector-explain-head">
+            <span class="sc-dot sc-pos"></span>
+            <span class="sector-explain-name">Industrials</span>
+            <span class="sector-explain-val sc-pos">+0.039% / zスコア +0.45</span>
+          </div>
+          <div class="sector-explain-movers">関連銘柄（定量的裏付け）: Lennox International(LII) +4.98%、Quanta Services(PWR) +4.19%、Equifax(EFX) +2.90%</div>
+          <div class="sector-explain-news muted">対応する材料は特定できませんでした（要因不明）。</div>
+        </div>
+        <div class="sector-explain-card">
+          <div class="sector-explain-head">
+            <span class="sc-dot sc-pos"></span>
+            <span class="sector-explain-name">Utilities</span>
+            <span class="sector-explain-val sc-pos">+0.024% / zスコア +1.28</span>
+          </div>
+          <div class="sector-explain-movers">関連銘柄（定量的裏付け）: Constellation Energy(CEG) +3.04%、Vistra Corp.(VST) +2.39%、NextEra Energy(NEE) +2.03%</div>
+          <div class="sector-explain-news muted">対応する材料は特定できませんでした（要因不明）。</div>
+        </div>
+      </div>
+      <div>
+        <div style="font-size:0.78rem;color:var(--muted);margin-bottom:8px">下落寄与 上位5</div>
+        
+        <div class="sector-explain-card">
+          <div class="sector-explain-head">
+            <span class="sc-dot sc-neg"></span>
+            <span class="sector-explain-name">Information Technology</span>
+            <span class="sector-explain-val sc-neg">-0.322% / zスコア -0.39</span>
+          </div>
+          <div class="sector-explain-movers">関連銘柄（定量的裏付け）: Skyworks Solutions(SWKS) -8.36%、NetApp(NTAP) -6.78%、Analog Devices(ADI) -4.72%</div>
+          <div class="sector-explain-news muted">対応する材料は特定できませんでした（要因不明）。</div>
+        </div>
+        <div class="sector-explain-card">
+          <div class="sector-explain-head">
+            <span class="sc-dot sc-neg"></span>
+            <span class="sector-explain-name">Consumer Discretionary</span>
+            <span class="sector-explain-val sc-neg">-0.053% / zスコア -0.45</span>
+          </div>
+          <div class="sector-explain-movers">関連銘柄（定量的裏付け）: Ford Motor Company(F) -6.90%、General Motors(GM) -4.39%、Las Vegas Sands(LVS) -3.91%</div>
+          <div class="sector-explain-news muted">対応する材料は特定できませんでした（要因不明）。</div>
+        </div>
+        <div class="sector-explain-card">
+          <div class="sector-explain-head">
+            <span class="sc-dot sc-neg"></span>
+            <span class="sector-explain-name">Materials</span>
+            <span class="sector-explain-val sc-neg">-0.006% / zスコア -0.33</span>
+          </div>
+          <div class="sector-explain-movers">関連銘柄（定量的裏付け）: Nucor(NUE) -3.76%、International Paper(IP) -2.92%、Steel Dynamics(STLD) -2.75%</div>
+          <div class="sector-explain-news muted">対応する材料は特定できませんでした（要因不明）。</div>
+        </div>
+        <div class="sector-explain-card">
+          <div class="sector-explain-head">
+            <span class="sc-dot sc-pos"></span>
+            <span class="sector-explain-name">Real Estate</span>
+            <span class="sector-explain-val sc-pos">+0.005% / zスコア +0.29</span>
+          </div>
+          <div class="sector-explain-movers">関連銘柄（定量的裏付け）: Alexandria Real Estate Equities(ARE) -8.65%、Public Storage(PSA) +1.64%、Vivmark Residential(VMRK) +1.45%</div>
+          <div class="sector-explain-news muted">対応する材料は特定できませんでした（要因不明）。</div>
+        </div>
+        <div class="sector-explain-card">
+          <div class="sector-explain-head">
+            <span class="sc-dot sc-pos"></span>
+            <span class="sector-explain-name">Communication Services</span>
+            <span class="sector-explain-val sc-pos">+0.014% / zスコア +0.11</span>
+          </div>
+          <div class="sector-explain-movers">関連銘柄（定量的裏付け）: Charter Communications(CHTR) +3.70%、Alphabet Inc. (Class A)(GOOGL) -2.78%、Alphabet Inc. (Class C)(GOOG) -2.73%</div>
+          <div class="sector-explain-news muted">対応する材料は特定できませんでした（要因不明）。</div>
+        </div>
+      </div>
+    </div>
+      <h3 style="font-size:0.85rem;color:var(--muted);margin:20px 0 10px">セクター寄与度 全セクター（自前計算・SPY保有構成ベース（cap-weight近似））</h3>
+      
+        <div class="waterfall-row">
+          <div class="waterfall-name">Health Care</div>
+          <div class="waterfall-bar-wrap"><div style="width:50%"></div><div class="waterfall-bar pos" style="width:18.5%"></div></div>
+          <div class="waterfall-val">+0.119%</div>
+        </div>
+        <div class="waterfall-row">
+          <div class="waterfall-name">Financials</div>
+          <div class="waterfall-bar-wrap"><div style="width:50%"></div><div class="waterfall-bar pos" style="width:12.1%"></div></div>
+          <div class="waterfall-val">+0.078%</div>
+        </div>
+        <div class="waterfall-row">
+          <div class="waterfall-name">Consumer Staples</div>
+          <div class="waterfall-bar-wrap"><div style="width:50%"></div><div class="waterfall-bar pos" style="width:8.4%"></div></div>
+          <div class="waterfall-val">+0.054%</div>
+        </div>
+        <div class="waterfall-row">
+          <div class="waterfall-name">Industrials</div>
+          <div class="waterfall-bar-wrap"><div style="width:50%"></div><div class="waterfall-bar pos" style="width:6.1%"></div></div>
+          <div class="waterfall-val">+0.039%</div>
+        </div>
+        <div class="waterfall-row">
+          <div class="waterfall-name">Utilities</div>
+          <div class="waterfall-bar-wrap"><div style="width:50%"></div><div class="waterfall-bar pos" style="width:3.7%"></div></div>
+          <div class="waterfall-val">+0.024%</div>
+        </div>
+        <div class="waterfall-row">
+          <div class="waterfall-name">Energy</div>
+          <div class="waterfall-bar-wrap"><div style="width:50%"></div><div class="waterfall-bar pos" style="width:3.5%"></div></div>
+          <div class="waterfall-val">+0.023%</div>
+        </div>
+        <div class="waterfall-row">
+          <div class="waterfall-name">Communication Services</div>
+          <div class="waterfall-bar-wrap"><div style="width:50%"></div><div class="waterfall-bar pos" style="width:2.1%"></div></div>
+          <div class="waterfall-val">+0.014%</div>
+        </div>
+        <div class="waterfall-row">
+          <div class="waterfall-name">Real Estate</div>
+          <div class="waterfall-bar-wrap"><div style="width:50%"></div><div class="waterfall-bar pos" style="width:0.8%"></div></div>
+          <div class="waterfall-val">+0.005%</div>
+        </div>
+        <div class="waterfall-row">
+          <div class="waterfall-name">Materials</div>
+          <div class="waterfall-bar-wrap"><div class="waterfall-bar neg" style="width:1.0%; margin-left:49.0%"></div><div style="width:50%"></div></div>
+          <div class="waterfall-val">-0.006%</div>
+        </div>
+        <div class="waterfall-row">
+          <div class="waterfall-name">Consumer Discretionary</div>
+          <div class="waterfall-bar-wrap"><div class="waterfall-bar neg" style="width:8.3%; margin-left:41.7%"></div><div style="width:50%"></div></div>
+          <div class="waterfall-val">-0.053%</div>
+        </div>
+        <div class="waterfall-row">
+          <div class="waterfall-name">Information Technology</div>
+          <div class="waterfall-bar-wrap"><div class="waterfall-bar neg" style="width:50.0%; margin-left:0.0%"></div><div style="width:50%"></div></div>
+          <div class="waterfall-val">-0.322%</div>
+        </div>
+    </div>
+  </details>
+
+  <details class="fold">
+    <summary>本日の論点（zスコア異常検知、|z| ≥ 1.5, ローリング120日）</summary>
+    <div class="fold-body">
+      
+        <div class="tp-item">
+          <div class="tp-box">
+            <div class="tp-bullet"><span class="tp-dot pos"></span>（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Euro zone inflation eases from three-year high — but rate hike still looms」「Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations」「U.S. tariff-hike threats pile pressure on partners to sign trade deals」</div>
+            <div class='tp-group-member'><b>セクター間の値動きの連動性</b>: +56.85% (zスコア +2.93)</div>
+          </div>
+          <ul class='tp-sources'><li><a href='https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html' target='_blank' rel='noopener'>CNBC Markets: Euro zone inflation eases from three-year high — but rate hike still looms</a></li><li><a href='https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html' target='_blank' rel='noopener'>CNBC Markets: Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations</a></li><li><a href='https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html' target='_blank' rel='noopener'>CNBC Markets: U.S. tariff-hike threats pile pressure on partners to sign trade deals</a></li></ul>
+        </div>
+    </div>
+  </details>
+
+  <details class="fold">
+    <summary>個別銘柄寄与（全上位/下位10）</summary>
+    <div class="fold-body">
+    <div class="two-col">
+      <div>
+        <h3 style="font-size:0.85rem;color:var(--pos);margin-bottom:6px;">寄与上位10</h3>
+        <table><thead><tr><th>銘柄</th><th class='num'>リターン</th><th class='num'>寄与度</th></tr></thead>
+        <tbody><tr><td>LLY</td><td class='num'>+2.44%</td><td class='num'>+0.034%</td></tr><tr><td>V</td><td class='num'>+1.92%</td><td class='num'>+0.018%</td></tr><tr><td>PM</td><td class='num'>+3.23%</td><td class='num'>+0.012%</td></tr><tr><td>UNH</td><td class='num'>+2.47%</td><td class='num'>+0.012%</td></tr><tr><td>TMO</td><td class='num'>+3.77%</td><td class='num'>+0.012%</td></tr><tr><td>MSFT</td><td class='num'>+0.23%</td><td class='num'>+0.011%</td></tr><tr><td>MA</td><td class='num'>+1.63%</td><td class='num'>+0.011%</td></tr><tr><td>AMGN</td><td class='num'>+3.38%</td><td class='num'>+0.011%</td></tr><tr><td>PLTR</td><td class='num'>+1.82%</td><td class='num'>+0.010%</td></tr><tr><td>CRWD</td><td class='num'>+2.70%</td><td class='num'>+0.008%</td></tr></tbody></table>
+      </div>
+      <div>
+        <h3 style="font-size:0.85rem;color:var(--neg);margin-bottom:6px;">寄与下位10</h3>
+        <table><thead><tr><th>銘柄</th><th class='num'>リターン</th><th class='num'>寄与度</th></tr></thead>
+        <tbody><tr><td>NVDA</td><td class='num'>-3.16%</td><td class='num'>-0.237%</td></tr><tr><td>GOOGL</td><td class='num'>-2.78%</td><td class='num'>-0.155%</td></tr><tr><td>GOOG</td><td class='num'>-2.73%</td><td class='num'>-0.151%</td></tr><tr><td>MU</td><td class='num'>-1.65%</td><td class='num'>-0.026%</td></tr><tr><td>INTC</td><td class='num'>-3.26%</td><td class='num'>-0.022%</td></tr><tr><td>AMAT</td><td class='num'>-4.15%</td><td class='num'>-0.020%</td></tr><tr><td>LRCX</td><td class='num'>-3.88%</td><td class='num'>-0.020%</td></tr><tr><td>AMD</td><td class='num'>-1.28%</td><td class='num'>-0.013%</td></tr><tr><td>KLAC</td><td class='num'>-3.73%</td><td class='num'>-0.012%</td></tr><tr><td>ORCL</td><td class='num'>-1.87%</td><td class='num'>-0.012%</td></tr></tbody></table>
+      </div>
+    </div></div>
+  </details>
+
+  <details class="fold">
+    <summary>主成分分析(PCA)の詳細</summary>
+    <div class="fold-body">
+      
+    <div class="pca-box">
+      <div class="pca-narrative">直近で最も動いたのは第1主成分（過去の値動き全体の分散のうち16%を説明する変動パターン）でした。この変動パターンは普段、「Consumer Staples・Health Care・Communication Services」が一方に、「Materials・Industrials・Information Technology」が逆方向に動く形で現れます。本日はこのパターンが強く出ており、「Consumer Staples・Health Care・Communication Services」が相対的に強く、「Materials・Industrials・Information Technology」が相対的に弱い値動きだった可能性があります。本日の値動きのうち約85%は、過去の主要な値動きパターン（第1〜第5主成分）では説明できませんでした。個別銘柄・個別材料が主導した、市場全体としては説明しにくい一日と言えます。 直近60日では米10年金利(相関-0.43)と相関が見られ、マクロ要因との連動が比較的明確です。 自前計算の8ファクターの中ではBeta(相関-0.96)、Value(相関+0.95)と相関が最も強く、この主成分はBetaファクター的な値動きに近いと解釈できます。ただし他のファクターとも幅広く相関しており、単一ファクターへの還元には注意が必要です。</div>
+      <p style="color:var(--muted);font-size:0.78rem">
+        （主成分分析(PCA)＝多数の銘柄の値動きを少数の共通パターンに要約する統計手法。
+        軸推定日: 2026-12-02 / 対象銘柄数: 496 / 各パターンの説明力: PC1 16.5% / PC2 12.6% / PC3 8.5% / PC4 5.0% / PC5 2.9%）
+      </p>
+      <div style="display:flex; gap:24px; flex-wrap:wrap; margin:14px 0 16px"><div>
+          <div style="font-size:0.78rem;color:var(--muted);margin-bottom:4px">PC1</div>
+          
+    <svg viewBox="0 0 260 60" width="260" height="60">
+      <polyline points="4.0,30.3 8.3,23.8 12.5,35.2 16.8,11.0 21.1,30.8 25.4,32.8 29.6,36.1 33.9,35.9 38.2,37.3 42.4,33.7 46.7,28.4 51.0,29.3 55.3,33.7 59.5,26.6 63.8,33.4 68.1,28.4 72.3,33.9 76.6,36.2 80.9,27.4 85.2,33.2 89.4,25.6 93.7,19.4 98.0,32.0 102.2,21.9 106.5,27.6 110.8,15.8 115.1,22.0 119.3,20.3 123.6,32.1 127.9,26.5 132.1,36.0 136.4,8.1 140.7,31.1 144.9,37.4 149.2,41.6 153.5,35.2 157.8,26.8 162.0,12.0 166.3,19.3 170.6,37.2 174.8,14.2 179.1,4.0 183.4,41.7 187.7,47.6 191.9,26.8 196.2,41.5 200.5,28.4 204.7,21.5 209.0,18.1 213.3,33.3 217.6,32.4 221.8,27.3 226.1,7.9 230.4,56.0 234.6,11.3 238.9,27.4 243.2,40.3 247.5,39.5 251.7,43.8 256.0,24.5" fill="none" stroke="#58a6ff" stroke-width="1.6" />
+      <circle cx="256.0" cy="24.5" r="2.5" fill="#58a6ff" />
+      <text x="256.0" y="24.5" dy="14" dx="-4" text-anchor="end" font-size="11" fill="#58a6ff">+0.148</text>
+      
+    </svg>
+        </div><div>
+          <div style="font-size:0.78rem;color:var(--muted);margin-bottom:4px">PC2</div>
+          
+    <svg viewBox="0 0 260 60" width="260" height="60">
+      <polyline points="4.0,42.9 8.3,37.9 12.5,23.0 16.8,27.7 21.1,39.8 25.4,37.5 29.6,25.6 33.9,37.1 38.2,21.0 42.4,28.2 46.7,39.8 51.0,35.2 55.3,26.7 59.5,39.2 63.8,33.2 68.1,39.4 72.3,30.9 76.6,31.5 80.9,25.4 85.2,30.3 89.4,37.3 93.7,27.6 98.0,24.7 102.2,33.8 106.5,32.1 110.8,37.5 115.1,13.3 119.3,41.5 123.6,32.8 127.9,19.9 132.1,29.5 136.4,27.8 140.7,41.2 144.9,32.4 149.2,29.0 153.5,31.4 157.8,19.6 162.0,39.3 166.3,20.5 170.6,34.4 174.8,4.7 179.1,56.0 183.4,33.4 187.7,12.8 191.9,37.5 196.2,28.0 200.5,45.2 204.7,31.5 209.0,41.7 213.3,46.0 217.6,31.8 221.8,47.8 226.1,50.4 230.4,4.0 234.6,25.3 238.9,25.9 243.2,21.4 247.5,33.9 251.7,30.7 256.0,28.8" fill="none" stroke="#3fb950" stroke-width="1.6" />
+      <circle cx="256.0" cy="28.8" r="2.5" fill="#3fb950" />
+      <text x="256.0" y="28.8" dy="14" dx="-4" text-anchor="end" font-size="11" fill="#3fb950">+0.067</text>
+      
+    </svg>
+        </div><div>
+          <div style="font-size:0.78rem;color:var(--muted);margin-bottom:4px">PC3</div>
+          
+    <svg viewBox="0 0 260 60" width="260" height="60">
+      <polyline points="4.0,13.8 8.3,20.0 12.5,30.5 16.8,33.4 21.1,16.2 25.4,13.7 29.6,20.9 33.9,18.4 38.2,22.1 42.4,18.5 46.7,16.5 51.0,13.1 55.3,29.3 59.5,18.1 63.8,19.0 68.1,22.1 72.3,30.2 76.6,24.7 80.9,26.5 85.2,35.1 89.4,12.8 93.7,35.8 98.0,18.8 102.2,31.4 106.5,24.0 110.8,17.6 115.1,44.2 119.3,25.2 123.6,19.0 127.9,34.6 132.1,25.3 136.4,56.0 140.7,13.6 144.9,24.6 149.2,20.1 153.5,20.1 157.8,39.8 162.0,20.8 166.3,45.1 170.6,16.0 174.8,49.2 179.1,6.5 183.4,11.6 187.7,39.8 191.9,29.0 196.2,28.3 200.5,16.5 204.7,32.2 209.0,20.5 213.3,8.9 217.6,30.4 221.8,4.0 226.1,9.4 230.4,43.0 234.6,30.6 238.9,37.0 243.2,32.5 247.5,13.1 251.7,25.3 256.0,24.7" fill="none" stroke="#f0883e" stroke-width="1.6" />
+      <circle cx="256.0" cy="24.7" r="2.5" fill="#f0883e" />
+      <text x="256.0" y="24.7" dy="14" dx="-4" text-anchor="end" font-size="11" fill="#f0883e">+0.000</text>
+      
+    </svg>
+        </div></div>
+      <div style="font-size:0.78rem;color:var(--muted);margin-bottom:4px">説明できなかった動きの比率（直近60日の推移）</div>
+      
+    <svg viewBox="0 0 780 70" width="780" height="70">
+      <polyline points="4.0,10.9 17.1,11.3 30.2,26.5 43.3,66.0 56.3,16.1 69.4,16.8 82.5,24.5 95.6,24.7 108.7,45.3 121.8,20.2 134.8,11.0 147.9,5.8 161.0,19.3 174.1,13.4 187.2,10.5 200.3,16.8 213.4,19.7 226.4,20.7 239.5,4.0 252.6,6.9 265.7,11.8 278.8,46.9 291.9,9.8 304.9,40.5 318.0,6.5 331.1,48.9 344.2,48.8 357.3,63.9 370.4,23.2 383.5,12.9 396.5,25.4 409.6,63.9 422.7,19.0 435.8,24.7 448.9,36.0 462.0,7.2 475.1,19.7 488.1,48.0 501.2,53.3 514.3,20.0 527.4,37.5 540.5,45.4 553.6,33.9 566.6,42.5 579.7,15.1 592.8,51.8 605.9,15.5 619.0,43.0 632.1,49.6 645.2,21.8 658.2,11.9 671.3,5.7 684.4,65.8 697.5,63.4 710.6,57.9 723.7,15.2 736.7,51.5 749.8,41.6 762.9,50.0 776.0,12.0" fill="none" stroke="#f85149" stroke-width="1.6" />
+      <circle cx="776.0" cy="12.0" r="2.5" fill="#f85149" />
+      <text x="776.0" y="12.0" dy="14" dx="-4" text-anchor="end" font-size="11" fill="#f85149">85%</text>
+      
+    </svg>
+    </div>
+    </div>
+  </details>
+
+  <details class="fold">
+    <summary>ファクター日次リターン（自前計算 / ETFベース簡易版）</summary>
+    <div class="fold-body">
+      <table>
+        <thead><tr><th>ファクター</th><th class='num'>自前計算</th><th class='num'>ETFベース簡易版</th></tr></thead>
+        <tbody><tr><td>Momentum</td><td class='num'>+0.143%</td><td class='num'>+0.075%</td></tr><tr><td>Volatility</td><td class='num'>-1.086%</td><td class='num'>+0.626%</td></tr><tr><td>Beta</td><td class='num'>-1.781%</td><td class='num'>—</td></tr><tr><td>Liquidity</td><td class='num'>-0.227%</td><td class='num'>—</td></tr><tr><td>Value</td><td class='num'>+0.262%</td><td class='num'>-0.297%</td></tr><tr><td>Growth</td><td class='num'>-0.342%</td><td class='num'>—</td></tr><tr><td>Quality</td><td class='num'>-0.199%</td><td class='num'>-0.237%</td></tr><tr><td>Size</td><td class='num'>-0.011%</td><td class='num'>+0.526%</td></tr></tbody>
+      </table>
+    </div>
+  </details>
+
+  <details class="fold">
+    <summary>セクターETFベース簡易版（整合性チェック）</summary>
+    <div class="fold-body">
+        <div class="waterfall-row">
+          <div class="waterfall-name">Health Care</div>
+          <div class="waterfall-bar-wrap"><div style="width:50%"></div><div class="waterfall-bar pos" style="width:50.0%"></div></div>
+          <div class="waterfall-val">+1.687%</div>
+        </div>
+        <div class="waterfall-row">
+          <div class="waterfall-name">Utilities</div>
+          <div class="waterfall-bar-wrap"><div style="width:50%"></div><div class="waterfall-bar pos" style="width:41.2%"></div></div>
+          <div class="waterfall-val">+1.390%</div>
+        </div>
+        <div class="waterfall-row">
+          <div class="waterfall-name">Consumer Staples</div>
+          <div class="waterfall-bar-wrap"><div style="width:50%"></div><div class="waterfall-bar pos" style="width:37.7%"></div></div>
+          <div class="waterfall-val">+1.270%</div>
+        </div>
+        <div class="waterfall-row">
+          <div class="waterfall-name">Energy</div>
+          <div class="waterfall-bar-wrap"><div style="width:50%"></div><div class="waterfall-bar pos" style="width:25.8%"></div></div>
+          <div class="waterfall-val">+0.872%</div>
+        </div>
+        <div class="waterfall-row">
+          <div class="waterfall-name">Financials</div>
+          <div class="waterfall-bar-wrap"><div style="width:50%"></div><div class="waterfall-bar pos" style="width:19.3%"></div></div>
+          <div class="waterfall-val">+0.651%</div>
+        </div>
+        <div class="waterfall-row">
+          <div class="waterfall-name">Real Estate</div>
+          <div class="waterfall-bar-wrap"><div style="width:50%"></div><div class="waterfall-bar pos" style="width:15.6%"></div></div>
+          <div class="waterfall-val">+0.528%</div>
+        </div>
+        <div class="waterfall-row">
+          <div class="waterfall-name">Industrials</div>
+          <div class="waterfall-bar-wrap"><div style="width:50%"></div><div class="waterfall-bar pos" style="width:15.0%"></div></div>
+          <div class="waterfall-val">+0.506%</div>
+        </div>
+        <div class="waterfall-row">
+          <div class="waterfall-name">Consumer Discretionary</div>
+          <div class="waterfall-bar-wrap"><div class="waterfall-bar neg" style="width:1.2%; margin-left:48.8%"></div><div style="width:50%"></div></div>
+          <div class="waterfall-val">-0.041%</div>
+        </div>
+        <div class="waterfall-row">
+          <div class="waterfall-name">Materials</div>
+          <div class="waterfall-bar-wrap"><div class="waterfall-bar neg" style="width:8.0%; margin-left:42.0%"></div><div style="width:50%"></div></div>
+          <div class="waterfall-val">-0.271%</div>
+        </div>
+        <div class="waterfall-row">
+          <div class="waterfall-name">Communication Services</div>
+          <div class="waterfall-bar-wrap"><div class="waterfall-bar neg" style="width:8.6%; margin-left:41.4%"></div><div style="width:50%"></div></div>
+          <div class="waterfall-val">-0.289%</div>
+        </div>
+        <div class="waterfall-row">
+          <div class="waterfall-name">Technology</div>
+          <div class="waterfall-bar-wrap"><div class="waterfall-bar neg" style="width:26.3%; margin-left:23.7%"></div><div style="width:50%"></div></div>
+          <div class="waterfall-val">-0.888%</div>
+        </div></div>
+  </details>
+
+  <details class="fold">
+    <summary>日米連携指標</summary>
+    <div class="fold-body"><p style="color:var(--muted)">フェーズ6未実装</p></div>
+  </details>
+
+  <footer>
+    <div>データ出所: Yahoo Finance (yfinance) / セクターウェイト: SPY保有構成ベース（cap-weight近似）</div>
+    <div>計算窓幅: zスコア=120日 / セクター間相関=20日 / Beta・Volatility・Liquidity=60日 / Momentum=252-21日</div>
+    <div>レポート生成時刻(UTC): 2026-12-03T08:35:48+00:00</div>
+  </footer>
+</body>
+</html>

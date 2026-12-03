@@ -7774,5 +7774,101 @@
       }
     ],
     "searched_at": "2026-12-02T08:29:56.442282+00:00"
+  },
+  "us:2026-12-02:correlation:sector_avg": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Euro zone inflation eases from three-year high — but rate hike still looms」「Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations」「U.S. tariff-hike threats pile pressure on partners to sign trade deals」",
+    "sources": [
+      {
+        "title": "CNBC Markets: Euro zone inflation eases from three-year high — but rate hike still looms",
+        "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
+      },
+      {
+        "title": "CNBC Markets: Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+        "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
+      },
+      {
+        "title": "CNBC Markets: U.S. tariff-hike threats pile pressure on partners to sign trade deals",
+        "url": "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html"
+      }
+    ],
+    "searched_at": "2026-12-03T08:35:33.482404+00:00"
+  },
+  "us:2026-12-02:sector:Consumer Staples": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Kraft Heinz CEO Says Investment, Not Split-Up, Will Spur Growth」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Kraft Heinz CEO Says Investment, Not Split-Up, Will Spur Growth",
+        "url": "https://www.wsj.com/finance/investing/kraft-heinz-ceo-says-investment-not-split-up-will-spur-growth-6a809e7d?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-03T08:35:33.911258+00:00"
+  },
+  "jp:2026-12-03:correlation:sector_avg": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「日銀が追加利上げの公算 1.5%に」「米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む」「石油元売りに新交付金案 原油の代替調達促す 経産省会合で」",
+    "sources": [
+      {
+        "title": "Yahoo!ニュース 経済: 日銀が追加利上げの公算 1.5%に",
+        "url": "https://news.yahoo.co.jp/pickup/6604860?source=rss"
+      },
+      {
+        "title": "NHK 経済: 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199701000.html"
+      },
+      {
+        "title": "NHK 経済: 石油元売りに新交付金案 原油の代替調達促す 経産省会合で",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199711000.html"
+      }
+    ],
+    "searched_at": "2026-12-03T08:36:19.013386+00:00"
+  },
+  "jp:2026-12-03:sector:鉄鋼・非鉄": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「日銀が追加利上げの公算 1.5%に」「米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む」「石油元売りに新交付金案 原油の代替調達促す 経産省会合で」",
+    "sources": [
+      {
+        "title": "Yahoo!ニュース 経済: 日銀が追加利上げの公算 1.5%に",
+        "url": "https://news.yahoo.co.jp/pickup/6604860?source=rss"
+      },
+      {
+        "title": "NHK 経済: 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199701000.html"
+      },
+      {
+        "title": "NHK 経済: 石油元売りに新交付金案 原油の代替調達促す 経産省会合で",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199711000.html"
+      }
+    ],
+    "searched_at": "2026-12-03T08:36:19.027219+00:00"
+  },
+  "jp:2026-12-03:sector:電機・精密": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「日銀が追加利上げの公算 1.5%に」「米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む」「石油元売りに新交付金案 原油の代替調達促す 経産省会合で」",
+    "sources": [
+      {
+        "title": "Yahoo!ニュース 経済: 日銀が追加利上げの公算 1.5%に",
+        "url": "https://news.yahoo.co.jp/pickup/6604860?source=rss"
+      },
+      {
+        "title": "NHK 経済: 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199701000.html"
+      },
+      {
+        "title": "NHK 経済: 石油元売りに新交付金案 原油の代替調達促す 経産省会合で",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199711000.html"
+      }
+    ],
+    "searched_at": "2026-12-03T08:36:19.041059+00:00"
+  },
+  "jp:2026-12-03:sector:食品": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「農林水産物 食品の輸出額 上半期2年連続で過去最高に」「【きょうのおはBiz 8月4日(火)】広がる食品ロス削減アプリ」",
+    "sources": [
+      {
+        "title": "NHK 経済: 農林水産物 食品の輸出額 上半期2年連続で過去最高に",
+        "url": "http://www3.nhk.or.jp/news/html/20260804/k10015195821000.html"
+      },
+      {
+        "title": "NHK 経済: 【きょうのおはBiz 8月4日(火)】広がる食品ロス削減アプリ",
+        "url": "http://www3.nhk.or.jp/news/html/20260804/k10015195571000.html"
+      }
+    ],
+    "searched_at": "2026-12-03T08:36:19.293016+00:00"
   }
 }
