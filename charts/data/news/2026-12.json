@@ -190,5 +190,38 @@
     }
    ]
   }
+ },
+ "2026-12-04": {
+  "jp": {
+   "items": [
+    {
+     "title": "日経平均は1,665円安の59,944円で7日ぶり反落、6万円割れ",
+     "detail": "米WSJがオープンAIの売上高が社内目標を下回っていると報じ、AI・半導体株が売られた。朝は前日比+0.89%まで上げたが後場に崩れ、日中の値幅は2,409円。アドバンテストと東京エレクトロンの2銘柄で約693円押し下げた。",
+     "direction": "down",
+     "source": {
+      "label": "株探(報道)",
+      "url": "https://kabutan.jp/news/marketnews/?b=n202612041211"
+     }
+    },
+    {
+     "title": "ソフトバンクGは+15%高から一転-7.04%",
+     "detail": "オープンAIへの大型出資から報道の影響を最も直接受け、一時10%超下落。日経平均を約194円押し下げた。",
+     "direction": "down",
+     "source": {
+      "label": "財経新聞/フィスコ 寄与度ランキング(報道)",
+      "url": "https://www.zaikei.co.jp/article/20261204/880653.html"
+     }
+    },
+    {
+     "title": "KOSPIは+3%から-5.01%、売りのサイドカー発動",
+     "detail": "サムスン電子-6.07%、SKハイニックス-6.28%。外国人は終値で9,579億ウォンの売り越しに転じ、アジアのAI株安が日本株にも波及した。",
+     "direction": "down",
+     "source": {
+      "label": "The Korea Times(報道)",
+      "url": "https://www.koreatimes.co.kr/economy/20261204/kospis-seven-day-rally-derailed-by-openai-revenue-concerns"
+     }
+    }
+   ]
+  }
  }
 }
