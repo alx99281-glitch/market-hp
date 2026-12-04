@@ -1,89 +1,89 @@
 {
- "generated_at": "2026-12-03T21:10+00:00",
+ "generated_at": "2026-12-04T22:16+00:00",
  "intraday_jp": {
   "日経225ETF": {
    "ticker": "1321.T",
-   "start": "2023-12-07",
-   "end": "2026-12-03",
+   "start": "2023-12-08",
+   "end": "2026-12-04",
    "all": {
     "n": 723,
-    "gap_mean_bp": 9.1,
+    "gap_mean_bp": 9.2,
     "am_mean_bp": 0.6,
-    "lunch_mean_bp": 0.0,
-    "pm_mean_bp": 0.2,
-    "gap_cum_pct": 80.6,
+    "lunch_mean_bp": -0.1,
+    "pm_mean_bp": 0.1,
+    "gap_cum_pct": 82.3,
     "am_cum_pct": 2.2,
-    "lunch_cum_pct": -0.0,
-    "pm_cum_pct": 0.5,
+    "lunch_cum_pct": -0.9,
+    "pm_cum_pct": -0.6,
     "am_t": 0.21,
-    "pm_t": 0.11,
+    "pm_t": 0.03,
     "am_win": 50.0,
     "pm_win": 50.0,
     "gap_am_corr": -0.04,
-    "am_pm_corr": -0.07
+    "am_pm_corr": -0.06
    },
    "last20": {
     "n": 20,
-    "gap_mean_bp": 14.0,
-    "am_mean_bp": 8.7,
-    "lunch_mean_bp": -5.1,
-    "pm_mean_bp": -18.1,
-    "gap_cum_pct": 2.4,
-    "am_cum_pct": 1.7,
-    "lunch_cum_pct": -1.0,
-    "pm_cum_pct": -3.6,
-    "am_t": 0.38,
-    "pm_t": -1.2,
+    "gap_mean_bp": 11.0,
+    "am_mean_bp": 9.3,
+    "lunch_mean_bp": -9.3,
+    "pm_mean_bp": -17.5,
+    "gap_cum_pct": 1.8,
+    "am_cum_pct": 1.8,
+    "lunch_cum_pct": -1.8,
+    "pm_cum_pct": -3.5,
+    "am_t": 0.41,
+    "pm_t": -1.18,
     "am_win": 55.0,
     "pm_win": 45.0,
-    "gap_am_corr": 0.03,
-    "am_pm_corr": -0.14
+    "gap_am_corr": 0.04,
+    "am_pm_corr": -0.16
    },
    "last60": {
     "n": 60,
-    "gap_mean_bp": -3.7,
-    "am_mean_bp": -1.8,
-    "lunch_mean_bp": 2.0,
-    "pm_mean_bp": -0.6,
-    "gap_cum_pct": -2.9,
-    "am_cum_pct": -1.3,
-    "lunch_cum_pct": 1.2,
-    "pm_cum_pct": -0.5,
-    "am_t": -0.15,
-    "pm_t": -0.07,
-    "am_win": 52.0,
+    "gap_mean_bp": -3.9,
+    "am_mean_bp": -3.1,
+    "lunch_mean_bp": 0.3,
+    "pm_mean_bp": -1.7,
+    "gap_cum_pct": -3.0,
+    "am_cum_pct": -2.1,
+    "lunch_cum_pct": 0.1,
+    "pm_cum_pct": -1.2,
+    "am_t": -0.25,
+    "pm_t": -0.19,
+    "am_win": 50.0,
     "pm_win": 47.0,
     "gap_am_corr": 0.08,
-    "am_pm_corr": -0.22
+    "am_pm_corr": -0.19
    },
    "last120": {
     "n": 120,
-    "gap_mean_bp": 0.4,
-    "am_mean_bp": -8.4,
-    "lunch_mean_bp": 1.0,
-    "pm_mean_bp": -0.2,
-    "gap_cum_pct": -1.0,
-    "am_cum_pct": -10.1,
-    "lunch_cum_pct": 1.2,
-    "pm_cum_pct": -0.5,
-    "am_t": -0.9,
-    "pm_t": -0.04,
+    "gap_mean_bp": 1.4,
+    "am_mean_bp": -8.3,
+    "lunch_mean_bp": 0.0,
+    "pm_mean_bp": -1.1,
+    "gap_cum_pct": 0.2,
+    "am_cum_pct": -10.0,
+    "lunch_cum_pct": -0.0,
+    "pm_cum_pct": -1.6,
+    "am_t": -0.89,
+    "pm_t": -0.19,
     "am_win": 49.0,
-    "pm_win": 50.0,
-    "gap_am_corr": 0.1,
-    "am_pm_corr": -0.08
+    "pm_win": 49.0,
+    "gap_am_corr": 0.09,
+    "am_pm_corr": -0.07
    },
    "after_gap_down": {
-    "n": 178,
-    "gap_mean_bp": -151.9,
-    "am_mean_bp": 4.0,
-    "lunch_mean_bp": 0.9,
+    "n": 177,
+    "gap_mean_bp": -152.3,
+    "am_mean_bp": 4.4,
+    "lunch_mean_bp": 1.0,
     "pm_mean_bp": 0.8,
     "gap_cum_pct": -93.5,
-    "am_cum_pct": 6.6,
-    "lunch_cum_pct": 1.6,
+    "am_cum_pct": 7.4,
+    "lunch_cum_pct": 1.7,
     "pm_cum_pct": 1.0,
-    "am_t": 0.58,
+    "am_t": 0.64,
     "pm_t": 0.15,
     "am_win": 55.0,
     "pm_win": 56.0,
@@ -159,28 +159,28 @@
     },
     {
      "m": "2026-12",
-     "gap": 1.9,
-     "am": 1.8,
-     "pm": -1.1
+     "gap": 2.0,
+     "am": 1.1,
+     "pm": -2.1
     }
    ]
   },
   "TOPIX ETF": {
    "ticker": "1306.T",
-   "start": "2023-12-07",
-   "end": "2026-12-03",
+   "start": "2023-12-08",
+   "end": "2026-12-04",
    "all": {
     "n": 723,
     "gap_mean_bp": 6.3,
     "am_mean_bp": 1.9,
-    "lunch_mean_bp": -0.1,
-    "pm_mean_bp": 0.2,
-    "gap_cum_pct": 49.9,
-    "am_cum_pct": 12.7,
-    "lunch_cum_pct": -1.1,
-    "pm_cum_pct": 0.5,
-    "am_t": 0.76,
-    "pm_t": 0.1,
+    "lunch_mean_bp": -0.2,
+    "pm_mean_bp": 0.1,
+    "gap_cum_pct": 50.7,
+    "am_cum_pct": 13.0,
+    "lunch_cum_pct": -1.7,
+    "pm_cum_pct": -0.2,
+    "am_t": 0.78,
+    "pm_t": 0.05,
     "am_win": 52.0,
     "pm_win": 49.0,
     "gap_am_corr": -0.08,
@@ -188,67 +188,67 @@
    },
    "last20": {
     "n": 20,
-    "gap_mean_bp": 18.3,
-    "am_mean_bp": 6.4,
-    "lunch_mean_bp": -1.5,
-    "pm_mean_bp": -9.4,
-    "gap_cum_pct": 3.4,
-    "am_cum_pct": 1.2,
-    "lunch_cum_pct": -0.3,
-    "pm_cum_pct": -1.9,
-    "am_t": 0.44,
-    "pm_t": -1.0,
+    "gap_mean_bp": 6.1,
+    "am_mean_bp": 7.0,
+    "lunch_mean_bp": -4.5,
+    "pm_mean_bp": -10.4,
+    "gap_cum_pct": 1.0,
+    "am_cum_pct": 1.4,
+    "lunch_cum_pct": -0.9,
+    "pm_cum_pct": -2.1,
+    "am_t": 0.49,
+    "pm_t": -1.08,
     "am_win": 60.0,
     "pm_win": 40.0,
-    "gap_am_corr": 0.33,
+    "gap_am_corr": 0.4,
     "am_pm_corr": 0.23
    },
    "last60": {
     "n": 60,
-    "gap_mean_bp": 4.7,
-    "am_mean_bp": -7.8,
-    "lunch_mean_bp": 2.6,
+    "gap_mean_bp": 2.9,
+    "am_mean_bp": -8.9,
+    "lunch_mean_bp": 1.5,
     "pm_mean_bp": -0.8,
-    "gap_cum_pct": 2.4,
-    "am_cum_pct": -4.7,
-    "lunch_cum_pct": 1.6,
+    "gap_cum_pct": 1.4,
+    "am_cum_pct": -5.3,
+    "lunch_cum_pct": 0.9,
     "pm_cum_pct": -0.5,
-    "am_t": -0.9,
+    "am_t": -1.02,
     "pm_t": -0.13,
-    "am_win": 48.0,
+    "am_win": 47.0,
     "pm_win": 42.0,
-    "gap_am_corr": 0.14,
-    "am_pm_corr": -0.04
+    "gap_am_corr": 0.13,
+    "am_pm_corr": -0.02
    },
    "last120": {
     "n": 120,
-    "gap_mean_bp": 3.8,
-    "am_mean_bp": -4.6,
-    "lunch_mean_bp": 2.1,
-    "pm_mean_bp": -1.5,
-    "gap_cum_pct": 4.0,
-    "am_cum_pct": -5.6,
-    "lunch_cum_pct": 2.5,
-    "pm_cum_pct": -1.9,
-    "am_t": -0.73,
-    "pm_t": -0.36,
+    "gap_mean_bp": 3.7,
+    "am_mean_bp": -3.6,
+    "lunch_mean_bp": 1.4,
+    "pm_mean_bp": -1.8,
+    "gap_cum_pct": 3.9,
+    "am_cum_pct": -4.5,
+    "lunch_cum_pct": 1.7,
+    "pm_cum_pct": -2.3,
+    "am_t": -0.59,
+    "pm_t": -0.45,
     "am_win": 48.0,
     "pm_win": 45.0,
     "gap_am_corr": 0.17,
     "am_pm_corr": -0.01
    },
    "after_gap_down": {
-    "n": 151,
-    "gap_mean_bp": -134.9,
-    "am_mean_bp": 0.2,
-    "lunch_mean_bp": -0.3,
+    "n": 150,
+    "gap_mean_bp": -135.2,
+    "am_mean_bp": 0.5,
+    "lunch_mean_bp": -0.2,
     "pm_mean_bp": 1.5,
-    "gap_cum_pct": -87.3,
-    "am_cum_pct": -0.3,
+    "gap_cum_pct": -87.2,
+    "am_cum_pct": 0.3,
     "lunch_cum_pct": -0.4,
-    "pm_cum_pct": 2.0,
-    "am_t": 0.03,
-    "pm_t": 0.28,
+    "pm_cum_pct": 1.9,
+    "am_t": 0.08,
+    "pm_t": 0.27,
     "am_win": 52.0,
     "pm_win": 54.0,
     "gap_am_corr": -0.18,
@@ -323,16 +323,16 @@
     },
     {
      "m": "2026-12",
-     "gap": 1.4,
-     "am": 1.0,
-     "pm": 0.2
+     "gap": 1.1,
+     "am": 0.7,
+     "pm": -0.4
     }
    ]
   }
  },
  "dispersion": {
   "start": "1999-02-02",
-  "end": "2026-12-03",
+  "end": "2026-12-04",
   "by_quintile": [
    {
     "quintile": 1,
@@ -355,15 +355,15 @@
     "disp": 3.01,
     "fwd20": 0.64,
     "hit20": 65.0,
-    "maxdd20": -2.9,
+    "maxdd20": -2.89,
     "p_dd5": 17.0
    },
    {
     "quintile": 4,
     "disp": 3.91,
-    "fwd20": 0.48,
+    "fwd20": 0.47,
     "hit20": 61.0,
-    "maxdd20": -3.4,
+    "maxdd20": -3.41,
     "p_dd5": 22.0
    },
    {
@@ -375,9 +375,9 @@
     "p_dd5": 29.0
    }
   ],
-  "current": 2.68,
-  "current_pct_5y": 22.0,
-  "current_quintile": 3,
+  "current": 2.04,
+  "current_pct_5y": 7.0,
+  "current_quintile": 1,
   "near_high_and_top_quintile": {
    "days": 418,
    "fwd20": -0.18,
@@ -394,30 +394,30 @@
   },
   "leaders_20d": [
    {
-    "t": "XLU",
-    "r": 2.4
-   },
-   {
     "t": "XLI",
-    "r": 1.7
+    "r": 5.0
    },
    {
-    "t": "XLP",
-    "r": -0.3
+    "t": "XLU",
+    "r": 2.6
+   },
+   {
+    "t": "XLE",
+    "r": 2.1
    }
   ],
   "laggards_20d": [
    {
-    "t": "XLK",
-    "r": -5.3
+    "t": "XLF",
+    "r": -1.8
    },
    {
-    "t": "XLF",
-    "r": -4.4
+    "t": "XLK",
+    "r": -1.0
    },
    {
     "t": "XLV",
-    "r": -3.8
+    "r": 0.3
    }
   ]
  },
@@ -455,10 +455,10 @@
     "basehit60d": 72.0
    },
    "latest": {
-    "date": "2026-12-03",
-    "ret": 0.06,
-    "vol_ratio": 0.57,
-    "dd20": -2.8,
+    "date": "2026-12-04",
+    "ret": -1.47,
+    "vol_ratio": 0.59,
+    "dd20": -4.23,
     "signal_today": false,
     "last_signal": "2026-03-20"
    }
@@ -496,10 +496,10 @@
     "basehit60d": 60.0
    },
    "latest": {
-    "date": "2026-12-02",
-    "ret": 0.46,
-    "vol_ratio": 1.16,
-    "dd20": -2.5,
+    "date": "2026-12-03",
+    "ret": 1.61,
+    "vol_ratio": 1.11,
+    "dd20": 0.0,
     "signal_today": false,
     "last_signal": "2026-11-06"
    }
@@ -511,97 +511,97 @@
     "ticker": "^N225",
     "name": "日経平均",
     "d120": {
-     "sox_beta": 0.25,
-     "t10_per10bp": -0.36,
-     "r2": 0.25
+     "sox_beta": 0.24,
+     "t10_per10bp": -0.31,
+     "r2": 0.22
     },
     "d250": {
-     "sox_beta": 0.29,
+     "sox_beta": 0.28,
      "t10_per10bp": -0.48,
-     "r2": 0.26
+     "r2": 0.25
     }
    },
    {
     "ticker": "285A.T",
     "name": "キオクシア",
     "d120": {
-     "sox_beta": 0.77,
-     "t10_per10bp": -0.52,
-     "r2": 0.16
+     "sox_beta": 0.73,
+     "t10_per10bp": -0.42,
+     "r2": 0.14
     },
     "d250": {
-     "sox_beta": 0.8,
-     "t10_per10bp": 0.43,
-     "r2": 0.14
+     "sox_beta": 0.76,
+     "t10_per10bp": 0.42,
+     "r2": 0.13
     }
    },
    {
     "ticker": "6857.T",
     "name": "アドバンテスト",
     "d120": {
-     "sox_beta": 0.63,
-     "t10_per10bp": -1.18,
-     "r2": 0.22
+     "sox_beta": 0.6,
+     "t10_per10bp": -1.11,
+     "r2": 0.18
     },
     "d250": {
-     "sox_beta": 0.7,
-     "t10_per10bp": -0.74,
-     "r2": 0.23
+     "sox_beta": 0.66,
+     "t10_per10bp": -0.77,
+     "r2": 0.21
     }
    },
    {
     "ticker": "8035.T",
     "name": "東京エレクトロン",
     "d120": {
-     "sox_beta": 0.49,
-     "t10_per10bp": -0.49,
-     "r2": 0.21
+     "sox_beta": 0.43,
+     "t10_per10bp": -0.36,
+     "r2": 0.15
     },
     "d250": {
-     "sox_beta": 0.57,
-     "t10_per10bp": -0.68,
-     "r2": 0.24
+     "sox_beta": 0.54,
+     "t10_per10bp": -0.69,
+     "r2": 0.21
     }
    },
    {
     "ticker": "4062.T",
     "name": "イビデン",
     "d120": {
-     "sox_beta": 0.88,
-     "t10_per10bp": -0.13,
-     "r2": 0.24
+     "sox_beta": 0.83,
+     "t10_per10bp": -0.01,
+     "r2": 0.2
     },
     "d250": {
-     "sox_beta": 0.97,
+     "sox_beta": 0.93,
      "t10_per10bp": -0.35,
-     "r2": 0.24
+     "r2": 0.22
     }
    },
    {
     "ticker": "9984.T",
     "name": "ソフトバンクG",
     "d120": {
-     "sox_beta": 0.56,
-     "t10_per10bp": -0.87,
-     "r2": 0.16
+     "sox_beta": 0.54,
+     "t10_per10bp": -0.76,
+     "r2": 0.13
     },
     "d250": {
-     "sox_beta": 0.67,
+     "sox_beta": 0.63,
      "t10_per10bp": -1.05,
-     "r2": 0.16
+     "r2": 0.14
     }
    },
    {
     "ticker": "8306.T",
     "name": "三菱UFJ",
     "d120": {
-     "sox_beta": 0.19,
-     "t10_per10bp": 0.39,
-     "r2": 0.15
+     "sox_beta": 0.18,
+     "t10_per10bp": 0.42,
+     "r2": 0.13
     },
     "d250": {
      "sox_beta": 0.2,
-     "t10_per10bp": 0.23,
+     "t10_per10bp": 0.24,
      "r2": 0.1
     }
    },
@@ -609,13 +609,13 @@
     "ticker": "7203.T",
     "name": "トヨタ",
     "d120": {
-     "sox_beta": -0.04,
-     "t10_per10bp": -0.58,
+     "sox_beta": -0.05,
+     "t10_per10bp": -0.54,
      "r2": 0.02
     },
     "d250": {
      "sox_beta": -0.02,
-     "t10_per10bp": -0.96,
+     "t10_per10bp": -0.95,
      "r2": 0.04
     }
    },
@@ -623,14 +623,14 @@
     "ticker": "1306.T",
     "name": "TOPIX連動ETF",
     "d120": {
-     "sox_beta": 0.15,
-     "t10_per10bp": -0.1,
-     "r2": 0.19
+     "sox_beta": 0.14,
+     "t10_per10bp": -0.05,
+     "r2": 0.15
     },
     "d250": {
-     "sox_beta": 0.17,
+     "sox_beta": 0.16,
      "t10_per10bp": -0.29,
-     "r2": 0.16
+     "r2": 0.15
     }
    }
   ],
@@ -646,16 +646,16 @@
    "nikkei_worst": -12.4
   },
   "last_us": {
-   "date": "2026-12-03",
-   "sox": 3.9,
-   "ndx": 0.89,
-   "spx": 0.06,
-   "t10_bp": -0.0,
-   "usdjpy_pct": 0.09
+   "date": "2026-12-04",
+   "sox": -6.4,
+   "ndx": -2.59,
+   "spx": -1.47,
+   "t10_bp": -5.4,
+   "usdjpy_pct": 0.08
   },
-  "spx_vs_10y_corr60": 0.23,
-  "spx_vs_10y_corr250": -0.13,
-  "tnx_level": 5.08
+  "spx_vs_10y_corr60": 0.25,
+  "spx_vs_10y_corr250": -0.12,
+  "tnx_level": 5.02
  },
  "hyperscaler_memory": {
   "hyperscalers": [
@@ -668,7 +668,7 @@
     "capex_ocf": 69.0,
     "fcf_ttm_bn": 60.0,
     "capex_yoy": 103.0,
-    "fwd_pe": 19.3
+    "fwd_pe": 18.6
    },
    {
     "t": "GOOGL",
@@ -679,7 +679,7 @@
     "capex_ocf": 89.0,
     "fcf_ttm_bn": 19.7,
     "capex_yoy": 114.0,
-    "fwd_pe": 18.9
+    "fwd_pe": 18.5
    },
    {
     "t": "AMZN",
@@ -690,7 +690,7 @@
     "capex_ocf": 124.0,
     "fcf_ttm_bn": -37.6,
     "capex_yoy": 140.0,
-    "fwd_pe": 23.7
+    "fwd_pe": 23.3
    },
    {
     "t": "META",
@@ -701,7 +701,7 @@
     "capex_ocf": 78.0,
     "fcf_ttm_bn": 28.6,
     "capex_yoy": 80.0,
-    "fwd_pe": 17.6
+    "fwd_pe": 17.5
    },
    {
     "t": "ORCL",
@@ -712,64 +712,64 @@
     "capex_ocf": 161.0,
     "fcf_ttm_bn": -28.7,
     "capex_yoy": 235.0,
-    "fwd_pe": 9.7
+    "fwd_pe": 8.8
    }
   ],
   "memory": [
    {
     "t": "MU",
-    "trailing_pe": 10.2,
-    "fwd_pe": 3.7,
-    "pb": 6.2,
+    "trailing_pe": 9.8,
+    "fwd_pe": 3.6,
+    "pb": 5.9,
     "op_margin": 75.0,
-    "ret_1d": 5.8,
-    "ret_1m": -11.0,
-    "from_high": -37.3
+    "ret_1d": -4.5,
+    "ret_1m": -8.6,
+    "from_high": -40.1
    },
    {
     "t": "SNDK",
-    "trailing_pe": 6.4,
+    "trailing_pe": 5.8,
     "fwd_pe": 2.9,
-    "pb": 6.4,
+    "pb": 6.5,
     "op_margin": 73.0,
-    "ret_1d": 12.3,
-    "ret_1m": -28.2,
-    "from_high": -65.4
+    "ret_1d": 1.3,
+    "ret_1m": -21.0,
+    "from_high": -64.9
    },
    {
     "t": "WDC",
-    "trailing_pe": 11.6,
-    "fwd_pe": 8.3,
-    "pb": 13.2,
+    "trailing_pe": 11.1,
+    "fwd_pe": 8.0,
+    "pb": 12.6,
     "op_margin": 41.0,
-    "ret_1d": 2.0,
-    "ret_1m": -5.1,
-    "from_high": -55.8
+    "ret_1d": -4.3,
+    "ret_1m": -2.5,
+    "from_high": -57.7
    },
    {
     "t": "STX",
-    "trailing_pe": 30.5,
-    "fwd_pe": 8.9,
-    "pb": 38.7,
+    "trailing_pe": 28.5,
+    "fwd_pe": 8.3,
+    "pb": 36.1,
     "op_margin": 40.0,
-    "ret_1d": 0.7,
-    "ret_1m": -4.1,
-    "from_high": -46.8
+    "ret_1d": -6.6,
+    "ret_1m": -2.5,
+    "from_high": -50.3
    },
    {
     "t": "285A.T",
-    "trailing_pe": 13.9,
+    "trailing_pe": 13.1,
     "fwd_pe": null,
-    "pb": 5.7,
+    "pb": 5.3,
     "op_margin": 69.0,
-    "ret_1d": 1.7,
-    "ret_1m": -28.4,
-    "from_high": -73.3
+    "ret_1d": -6.0,
+    "ret_1m": -9.2,
+    "from_high": -73.1
    }
   ],
   "kioxia_vs_us_memory": {
-   "corr": 0.37,
-   "beta": 0.45,
+   "corr": 0.35,
+   "beta": 0.42,
    "n": 120
   }
  }

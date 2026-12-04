@@ -222,6 +222,37 @@
      }
     }
    ]
+  },
+  "us": {
+   "items": [
+    {
+     "title": "オープンAIの売上停滞報道でAI株が急落",
+     "detail": "WSJが、オープンAIの年換算売上は11月末で約500億ドルと横ばいで、社内の第4四半期見通しを2割近く下回ったと報道(関係者の話)。エヌビディア、AMD、オラクル、コアウィーブなど取引の深い銘柄が大きく下げ、ナスダックが指数を押し下げた。",
+     "direction": "down",
+     "source": {
+      "label": "CNBC(報道)",
+      "url": "https://cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html"
+     }
+    },
+    {
+     "title": "11月の雇用者数は6,000人減、予想は増加",
+     "detail": "非農業部門雇用者数は前月比-6,000人で、9・10月も下方修正。失業率は労働参加の低下で4.0%に下がった。来週のFOMCでの利上げ観測は崩れず。",
+     "direction": "down",
+     "source": {
+      "label": "CNBC(報道)",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+     }
+    },
+    {
+     "title": "ビットコインが5万ドル割れ、続落",
+     "detail": "前日の量子・暗号の警告による急落に続き、AI株売りと同時に下げた。",
+     "direction": "down",
+     "source": {
+      "label": "Yahoo Finance(報道)",
+      "url": "https://sg.finance.yahoo.com/news/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+     }
+    }
+   ]
   }
  }
 }
