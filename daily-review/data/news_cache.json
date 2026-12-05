@@ -8072,5 +8072,69 @@
       }
     ],
     "searched_at": "2026-12-04T10:46:37.279327+00:00"
+  },
+  "us:2026-12-04:correlation:sector_avg": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed」「Junk bond yields top 18% as CCC stress grows. What it means for fund investors」「India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+        "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+      },
+      {
+        "title": "CNBC Economy: Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+        "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html"
+      },
+      {
+        "title": "CNBC Markets: India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+        "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
+      }
+    ],
+    "searched_at": "2026-12-05T03:00:12.886613+00:00"
+  },
+  "us:2026-12-04:factor:Size": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed」「Junk bond yields top 18% as CCC stress grows. What it means for fund investors」「India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+        "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+      },
+      {
+        "title": "CNBC Economy: Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+        "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html"
+      },
+      {
+        "title": "CNBC Markets: India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+        "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
+      }
+    ],
+    "searched_at": "2026-12-05T03:00:12.897884+00:00"
+  },
+  "us:2026-12-04:factor:Liquidity": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed」「Junk bond yields top 18% as CCC stress grows. What it means for fund investors」「India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+        "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+      },
+      {
+        "title": "CNBC Economy: Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+        "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html"
+      },
+      {
+        "title": "CNBC Markets: India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+        "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
+      }
+    ],
+    "searched_at": "2026-12-05T03:00:12.908580+00:00"
+  },
+  "us:2026-12-04:sector:Utilities": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Energy & Utilities Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Energy & Utilities Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-4b6caff3?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-05T03:00:13.359678+00:00"
   }
 }
