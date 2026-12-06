@@ -1,0 +1,309 @@
+{
+ "overnight": {
+  "n": 734,
+  "cum_gap": 53.43,
+  "cum_day": 3.69,
+  "absshare_gap": 44.5,
+  "std_gap": 0.65,
+  "std_day": 0.84,
+  "corr_tokyo_day_vs_spy_gap_same_date": 0.38,
+  "corr_1306gap_vs_spy_prevday": 0.5,
+  "r2_spy_gap_on_tokyo_day": 14.13,
+  "big_gap_n": 62,
+  "big_gap_same_sign_tokyo": 44,
+  "corr60_tokyo_day_vs_spy_gap": 0.29,
+  "recent60_cum_gap": 5.9,
+  "recent60_cum_day": -9.05,
+  "recent60_absshare_gap": 48.52
+ },
+ "rates": {
+  "asof": "2026-12-04",
+  "irx": 4.22,
+  "tnx": 5.02,
+  "dgs2": 4.86,
+  "dgs2_date": "2026-12-03",
+  "sp_2y_3m_bp": 64.2,
+  "sp_date": "2026-12-04",
+  "irx_chg_1m_bp": 9.6,
+  "dgs2_chg_1m_bp": -2.0,
+  "tnx_chg_1m_bp": -13.2,
+  "irx_chg_3m_bp": 22.5,
+  "dgs2_chg_3m_bp": 3.0,
+  "tnx_chg_3m_bp": -25.5,
+  "sp_pct_since2000": 71.22,
+  "fwd20_by_regime": {
+   "hiking_2y_above_3m_by_gt25bp": {
+    "days": 435,
+    "up_pct": 55.86,
+    "median": 0.25
+   },
+   "hiking_2y_within_25bp": {
+    "days": 91,
+    "up_pct": 40.66,
+    "median": -0.47
+   },
+   "hiking_2y_below_3m": {
+    "days": 72,
+    "up_pct": 66.67,
+    "median": 1.33
+   }
+  },
+  "irx_6m_chg_bp": 53.6,
+  "vix": 21.67,
+  "vix_chg_1w": -8.99,
+  "bei10": 2.11,
+  "real10": 2.95
+ },
+ "avgo": {
+  "recent8_median_abs": 9.03,
+  "recent8_up": 4,
+  "events": [
+   {
+    "date": "2016-09-16",
+    "ret": -0.86,
+    "volx": 2.72
+   },
+   {
+    "date": "2016-12-09",
+    "ret": 4.91,
+    "volx": 2.76
+   },
+   {
+    "date": "2017-06-09",
+    "ret": -4.55,
+    "volx": 1.81
+   },
+   {
+    "date": "2017-09-15",
+    "ret": 1.46,
+    "volx": 1.83
+   },
+   {
+    "date": "2017-12-07",
+    "ret": 0.0,
+    "volx": 2.61
+   },
+   {
+    "date": "2018-03-16",
+    "ret": -4.81,
+    "volx": 3.41
+   },
+   {
+    "date": "2018-06-08",
+    "ret": -2.54,
+    "volx": 2.58
+   },
+   {
+    "date": "2018-09-07",
+    "ret": 7.69,
+    "volx": 3.13
+   },
+   {
+    "date": "2018-12-07",
+    "ret": 0.58,
+    "volx": 2.45
+   },
+   {
+    "date": "2019-03-15",
+    "ret": 8.24,
+    "volx": 6.22
+   },
+   {
+    "date": "2019-06-14",
+    "ret": -5.57,
+    "volx": 3.0
+   },
+   {
+    "date": "2019-09-13",
+    "ret": -3.41,
+    "volx": 3.29
+   },
+   {
+    "date": "2019-12-13",
+    "ret": -3.78,
+    "volx": 3.52
+   },
+   {
+    "date": "2020-03-13",
+    "ret": 7.06,
+    "volx": 2.64
+   },
+   {
+    "date": "2020-06-05",
+    "ret": 2.65,
+    "volx": 2.3
+   },
+   {
+    "date": "2020-12-10",
+    "ret": -1.48,
+    "volx": 1.81
+   },
+   {
+    "date": "2021-03-05",
+    "ret": 1.48,
+    "volx": 2.3
+   },
+   {
+    "date": "2021-12-10",
+    "ret": 8.27,
+    "volx": 3.05
+   },
+   {
+    "date": "2022-09-16",
+    "ret": 0.47,
+    "volx": 2.55
+   },
+   {
+    "date": "2022-12-16",
+    "ret": -0.37,
+    "volx": 2.09
+   },
+   {
+    "date": "2023-09-15",
+    "ret": -2.29,
+    "volx": 1.99
+   },
+   {
+    "date": "2023-12-11",
+    "ret": 9.0,
+    "volx": 2.86
+   },
+   {
+    "date": "2024-03-15",
+    "ret": -2.12,
+    "volx": 2.67
+   },
+   {
+    "date": "2024-06-13",
+    "ret": 12.27,
+    "volx": 3.08
+   },
+   {
+    "date": "2024-09-06",
+    "ret": -10.35,
+    "volx": 3.41
+   },
+   {
+    "date": "2024-12-13",
+    "ret": 24.43,
+    "volx": 5.22
+   },
+   {
+    "date": "2025-03-07",
+    "ret": 8.64,
+    "volx": 2.78
+   },
+   {
+    "date": "2025-06-05",
+    "ret": -0.44,
+    "volx": 2.05
+   },
+   {
+    "date": "2025-09-05",
+    "ret": 9.41,
+    "volx": 4.25
+   },
+   {
+    "date": "2025-12-12",
+    "ret": -11.43,
+    "volx": 3.67
+   },
+   {
+    "date": "2026-03-05",
+    "ret": 4.8,
+    "volx": 2.31
+   },
+   {
+    "date": "2026-06-05",
+    "ret": -7.92,
+    "volx": 1.96
+   }
+  ],
+  "n": 32,
+  "median_abs": 4.67,
+  "up": 16,
+  "recent8": [
+   {
+    "date": "2024-09-06",
+    "ret": -10.35,
+    "volx": 3.41
+   },
+   {
+    "date": "2024-12-13",
+    "ret": 24.43,
+    "volx": 5.22
+   },
+   {
+    "date": "2025-03-07",
+    "ret": 8.64,
+    "volx": 2.78
+   },
+   {
+    "date": "2025-06-05",
+    "ret": -0.44,
+    "volx": 2.05
+   },
+   {
+    "date": "2025-09-05",
+    "ret": 9.41,
+    "volx": 4.25
+   },
+   {
+    "date": "2025-12-12",
+    "ret": -11.43,
+    "volx": 3.67
+   },
+   {
+    "date": "2026-03-05",
+    "ret": 4.8,
+    "volx": 2.31
+   },
+   {
+    "date": "2026-06-05",
+    "ret": -7.92,
+    "volx": 1.96
+   }
+  ],
+  "close": 317.18,
+  "peak": 479.94,
+  "peak_date": "2026-06-02",
+  "from_peak": -33.91,
+  "ret_1w": 1.55,
+  "ret_1m": -2.55,
+  "corr60": {
+   "ORCL": 0.68,
+   "NVDA": 0.74,
+   "^SOX": 0.88
+  },
+  "corr_2025H2_orcl": 0.55,
+  "ret_1204": -7.82,
+  "fund": {
+   "shortName": "Broadcom Inc.",
+   "marketCap": 1514099965952,
+   "trailingPE": 40.5083,
+   "forwardPE": 16.406551,
+   "priceToBook": 15.1891575,
+   "operatingMargins": 0.48815,
+   "revenueGrowth": 0.855,
+   "earningsGrowth": 2.153,
+   "shortPercentOfFloat": 0.0123000005,
+   "beta": 1.503,
+   "fiftyTwoWeekHigh": 495.0,
+   "fiftyTwoWeekLow": 278.0
+  }
+ },
+ "spx": {
+  "close": 7297.07,
+  "ret_1w": -0.01,
+  "ytd": 6.6
+ },
+ "n225": {
+  "close": 59944.73,
+  "date": "2026-12-04"
+ },
+ "usdjpy": 160.93,
+ "btc": {
+  "close": 44085.03,
+  "date": "2026-12-05"
+ }
+}
