@@ -8136,5 +8136,15 @@
       }
     ],
     "searched_at": "2026-12-05T03:00:13.359678+00:00"
+  },
+  "us:2026-12-04:sector:Materials": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Basic Materials Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Basic Materials Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-59de57d9?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-07T20:26:55.177549+00:00"
   }
 }
