@@ -286,6 +286,37 @@
      }
     }
    ]
+  },
+  "us": {
+   "items": [
+    {
+     "title": "S&P500は-1.02%の7,222.54、エヌビディアの10-Q延期が重荷",
+     "detail": "エヌビディアが金曜の引け後に四半期報告書(10-Q)の提出延期と財務報告の内部統制の重要な不備を開示したと報じられ、12/7は-5.72%。S&P500で最も大きな押し下げ要因になったと報じられた。",
+     "direction": "down",
+     "source": {
+      "label": "KRMG(AP)(報道)",
+      "url": "https://krmg.com/2026/12/07/how-major-us-stock-indexes-fared-monday-12-7-2026/"
+     }
+    },
+    {
+     "title": "メモリ・半導体株が下落、SOX-3.96%",
+     "detail": "サンディスク-11.35%、マイクロン-6.73%とメモリ株の下げが目立ち、AMDやブロードコムも下落。一方でメタ、マイクロソフトは上昇。メモリ株の下げの理由は報道で確認できていない。",
+     "direction": "down",
+     "source": {
+      "label": "Chartmill: S&P500のギャップダウン銘柄(報道)",
+      "url": "https://www.chartmill.com/news/IP/Chartmill-59588-SP-500-Gap-Down-Stocks-December-7-2026-Session"
+     }
+    },
+    {
+     "title": "23時間取引が始まった週、12/9のFOMCを前に慎重",
+     "detail": "主要取引所の平日23時間取引が週明けに始まった。12/9のFOMCは0.25ptの利上げがほぼ織り込まれているとされ、VIX9日は+12.55%と短期のボラティリティが上昇。",
+     "direction": "down",
+     "source": {
+      "label": "Vista Partners(報道)",
+      "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+     }
+    }
+   ]
   }
  }
 }
