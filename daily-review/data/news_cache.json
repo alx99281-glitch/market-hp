@@ -8146,5 +8146,127 @@
       }
     ],
     "searched_at": "2026-12-07T20:26:55.177549+00:00"
+  },
+  "us:2026-12-07:correlation:sector_avg": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers」「The Fed's looming interest rate increase is the easy part. What comes next will be harder」「Bitcoin volatility surpasses FTX collapse turmoil」",
+    "sources": [
+      {
+        "title": "CNBC Economy: The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+        "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"
+      },
+      {
+        "title": "CNBC Economy: The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+        "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html"
+      },
+      {
+        "title": "CNBC Economy: Bitcoin volatility surpasses FTX collapse turmoil",
+        "url": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html"
+      }
+    ],
+    "searched_at": "2026-12-08T07:14:05.077293+00:00"
+  },
+  "us:2026-12-07:sector:Industrials": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers」「The Fed's looming interest rate increase is the easy part. What comes next will be harder」「Bitcoin volatility surpasses FTX collapse turmoil」",
+    "sources": [
+      {
+        "title": "CNBC Economy: The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+        "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"
+      },
+      {
+        "title": "CNBC Economy: The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+        "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html"
+      },
+      {
+        "title": "CNBC Economy: Bitcoin volatility surpasses FTX collapse turmoil",
+        "url": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html"
+      }
+    ],
+    "searched_at": "2026-12-08T07:14:05.094127+00:00"
+  },
+  "us:2026-12-07:sector:Materials": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Basic Materials Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Basic Materials Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-59de57d9?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-08T07:14:05.107550+00:00"
+  },
+  "us:2026-12-07:sector:Health Care": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Health Care Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Health Care Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/health-care-roundup-market-talk-6d4eca81?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-08T07:14:05.523134+00:00"
+  },
+  "us:2026-12-07:sector:Utilities": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Energy & Utilities Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Energy & Utilities Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-7d2b6e61?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-08T07:14:05.540169+00:00"
+  },
+  "us:2026-12-07:sector:Energy": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Bipartisan Energy Bill Has Many Winners」「Energy & Utilities Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Bipartisan Energy Bill Has Many Winners",
+        "url": "https://www.wsj.com/finance/investing/bipartisan-energy-bill-has-many-winners-87268541?mod=rss_markets_main"
+      },
+      {
+        "title": "WSJ Markets: Energy & Utilities Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-7d2b6e61?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-08T07:14:05.592050+00:00"
+  },
+  "jp:2026-12-08:sector:銀行": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「SBI新生銀行 14地銀と協定締結 大型案件融資目指す」",
+    "sources": [
+      {
+        "title": "NHK 経済: SBI新生銀行 14地銀と協定締結 大型案件融資目指す",
+        "url": "http://www3.nhk.or.jp/news/html/20260805/k10015197461000.html"
+      }
+    ],
+    "searched_at": "2026-12-08T07:14:52.881535+00:00"
+  },
+  "jp:2026-12-08:sector:小売": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「イオンモール熊本 “LPガス爆発の可能性高い”経産省など調査」「イオン 7人死亡の大規模な爆発を受け 事故調査委員会を設置へ」「イオンモール爆発 雑貨店の指示で2人戻り犠牲に 遺族に謝罪」",
+    "sources": [
+      {
+        "title": "NHK 経済: イオンモール熊本 “LPガス爆発の可能性高い”経産省など調査",
+        "url": "http://www3.nhk.or.jp/news/html/20260805/k10015197391000.html"
+      },
+      {
+        "title": "NHK 経済: イオン 7人死亡の大規模な爆発を受け 事故調査委員会を設置へ",
+        "url": "http://www3.nhk.or.jp/news/html/20260805/k10015197331000.html"
+      },
+      {
+        "title": "NHK 経済: イオンモール爆発 雑貨店の指示で2人戻り犠牲に 遺族に謝罪",
+        "url": "http://www3.nhk.or.jp/news/html/20260803/k10015194801000.html"
+      }
+    ],
+    "searched_at": "2026-12-08T07:14:52.909293+00:00"
+  },
+  "jp:2026-12-08:sector:食品": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「農林水産物 食品の輸出額 上半期2年連続で過去最高に」「【きょうのおはBiz 8月4日(火)】広がる食品ロス削減アプリ」",
+    "sources": [
+      {
+        "title": "NHK 経済: 農林水産物 食品の輸出額 上半期2年連続で過去最高に",
+        "url": "http://www3.nhk.or.jp/news/html/20260804/k10015195821000.html"
+      },
+      {
+        "title": "NHK 経済: 【きょうのおはBiz 8月4日(火)】広がる食品ロス削減アプリ",
+        "url": "http://www3.nhk.or.jp/news/html/20260804/k10015195571000.html"
+      }
+    ],
+    "searched_at": "2026-12-08T07:14:52.926197+00:00"
   }
 }
