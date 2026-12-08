@@ -350,6 +350,37 @@
      }
     }
    ]
+  },
+  "us": {
+   "items": [
+    {
+     "title": "S&P500は+0.48%の7,257.08、ソフトウェア株の反発で3指数そろって上昇",
+     "detail": "前日の下げから反発。マイクロソフトなどソフトウェア株が上げ、ナスダック総合は+0.84%。FOMC(12/9)の結果待ちで米国債利回りはほぼ横ばいだった。",
+     "direction": "up",
+     "source": {
+      "label": "Proactive Investors(報道)",
+      "url": "https://www.proactiveinvestors.com/companies/news/1103116/markets-live-ftse-100-faces-cautious-open-as-retail-sales-weaken-1103116.html"
+     }
+    },
+    {
+     "title": "マイクロソフト+3.99%、AI安全法制の白書と目標株価引き上げ",
+     "detail": "マイクロソフトが議会にAI安全法制の成立を求める白書を公表し、目標株価の引き上げも伝わった。スノーフレーク、ServiceNow、セールスフォースなどソフトウェア株も上昇と報じられた。",
+     "direction": "up",
+     "source": {
+      "label": "Investing.com(報道)",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-microsoft-stock-rallying-today-93CH-5074032"
+     }
+    },
+    {
+     "title": "半導体は小幅安、マイクロンは格下げ翌日も下落",
+     "detail": "前日にバーンスタインがメモリ価格のピークを理由にマイクロンを格下げ。12/8もマイクロン-1.93%、SOX-0.65%と半導体は戻らなかった。",
+     "direction": "down",
+     "source": {
+      "label": "Invezz(報道)",
+      "url": "https://invezz.com/sg/news/2026/12/07/why-are-memory-stocks-sndk-micron-sk-hynix-falling-today/"
+     }
+    }
+   ]
   }
  }
 }
