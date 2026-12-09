@@ -8278,5 +8278,59 @@
       }
     ],
     "searched_at": "2026-12-08T19:15:15.332131+00:00"
+  },
+  "us:2026-12-08:correlation:sector_avg": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts」「China's inflation boost is losing steam as economists warn of return to producer deflation next year」「Fed survey: After a December hike, inflation worries point to another one by spring」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+        "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"
+      },
+      {
+        "title": "CNBC Economy: China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+        "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html"
+      },
+      {
+        "title": "CNBC Economy: Fed survey: After a December hike, inflation worries point to another one by spring",
+        "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+      }
+    ],
+    "searched_at": "2026-12-09T06:00:42.805996+00:00"
+  },
+  "us:2026-12-08:sector:Communication Services": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts」「China's inflation boost is losing steam as economists warn of return to producer deflation next year」「Fed survey: After a December hike, inflation worries point to another one by spring」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+        "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"
+      },
+      {
+        "title": "CNBC Economy: China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+        "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html"
+      },
+      {
+        "title": "CNBC Economy: Fed survey: After a December hike, inflation worries point to another one by spring",
+        "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+      }
+    ],
+    "searched_at": "2026-12-09T06:00:42.819866+00:00"
+  },
+  "us:2026-12-08:factor:Quality": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts」「China's inflation boost is losing steam as economists warn of return to producer deflation next year」「Fed survey: After a December hike, inflation worries point to another one by spring」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+        "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"
+      },
+      {
+        "title": "CNBC Economy: China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+        "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html"
+      },
+      {
+        "title": "CNBC Economy: Fed survey: After a December hike, inflation worries point to another one by spring",
+        "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+      }
+    ],
+    "searched_at": "2026-12-09T06:00:42.831125+00:00"
   }
 }
