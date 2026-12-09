@@ -8332,5 +8332,33 @@
       }
     ],
     "searched_at": "2026-12-09T06:00:42.831125+00:00"
+  },
+  "us:2026-12-09:correlation:sector_avg": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Here are the five key takeaways from the Fed rate decision and Warsh's press conference」「The closely watched CPI inflation report will be released Thursday. Here's what to expect」「DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+        "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
+      },
+      {
+        "title": "CNBC Economy: The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+        "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html"
+      },
+      {
+        "title": "CNBC Economy: DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+        "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html"
+      }
+    ],
+    "searched_at": "2026-12-09T21:57:20.007262+00:00"
+  },
+  "us:2026-12-09:sector:Materials": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Basic Materials Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Basic Materials Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-8c4e4899?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-09T21:57:20.300173+00:00"
   }
 }
