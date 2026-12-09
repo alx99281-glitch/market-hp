@@ -414,6 +414,37 @@
           }
         }
       ]
+    },
+    "us": {
+      "items": [
+        {
+          "title": "FRBが0.25pt利上げで4.00〜4.25%、S&P500は+0.01%とほぼ横ばい",
+          "detail": "全会一致の利上げで、ドットは2027年の追加利上げを示唆。発表後に下げた株は引けにかけて戻した。米10年金利は低下し、10年−2年は約2年ぶりの平坦さ。",
+          "direction": "flat",
+          "source": {
+            "label": "Investing.com(ロイター、報道)",
+            "url": "https://www.investing.com/news/economy-news/instant-view-fed-unanimously-raises-rates-by-a-quarterpoint-5077212"
+          }
+        },
+        {
+          "title": "マイクロンが+11%、CHIPS法の自社株買い制限が切れる",
+          "detail": "10月に承認した351億ドルの自社株買い枠が使えるようになった。メモリ株と半導体が全面高で、ナスダック100を支えた。",
+          "direction": "up",
+          "source": {
+            "label": "Motley Fool(報道)",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-micron-jumps-as-chips-act-buyback-restriction-expires/"
+          }
+        },
+        {
+          "title": "マイクロソフトが-4%、EUのAzureゲートキーパー指定とCopilotへの懸念",
+          "detail": "EUがDMAでAzureをゲートキーパーに指定し、調査会社がCopilotの収益化の遅れを指摘。ソフトウェア・サイバー株も前日の上げから反落した。",
+          "direction": "down",
+          "source": {
+            "label": "StreetInsider(報道)",
+            "url": "https://www.streetinsider.com/Investing/Microsoft+shares+slip+as+EU+designates+Azure+a+gatekeeper/27455389.html"
+          }
+        }
+      ]
     }
   }
 }
