@@ -385,8 +385,35 @@
   },
   "2026-12-09": {
     "jp": {
-      "items": [],
-      "note": "報道を確認できず"
+      "items": [
+        {
+          "title": "日経平均は657円安の59,354円と反落、東京エレクトロン-8%でAI・半導体株が重し",
+          "detail": "前日の米半導体株安や先端半導体の中国への流出疑惑でAIビジネスへの警戒が強まり、一時900円超下げた。東京エレクトロンとアドバンテストの2銘柄で約632円押し下げ、TOPIXは-0.57%。",
+          "direction": "down",
+          "source": {
+            "label": "東京新聞(共同、報道)",
+            "url": "https://www.tokyo-np.co.jp/article/533810"
+          }
+        },
+        {
+          "title": "内需・ゲーム・ソフトウエア株に買い、プライムの値上がりは過半数",
+          "detail": "任天堂やカプコンなどゲーム株、食品株が買われ、野村総合研究所は上場来高値。後場はFOMCとウォーシュFRB議長の会見を控えて模様眺め。",
+          "direction": "flat",
+          "source": {
+            "label": "財経新聞(FISCO、報道)",
+            "url": "https://www.zaikei.co.jp/article/20261209/881408.html"
+          }
+        },
+        {
+          "title": "KOSPIは-1.27%、外国人が4日連続の売り越しでSKハイニックス・サムスン電子が下落",
+          "detail": "FOMCとエヌビディアを巡る警戒で、外国人は約9,200億ウォンを売り越し。SKハイニックス-3.23%、サムスン電子-2.46%。",
+          "direction": "down",
+          "source": {
+            "label": "The Korea Times(報道)",
+            "url": "https://www.koreatimes.co.kr/economy/20261209/korean-stocks-slide-12-on-fed-caution-ai-jitters"
+          }
+        }
+      ]
     }
   }
 }
