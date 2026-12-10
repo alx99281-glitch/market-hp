@@ -1,450 +1,456 @@
 {
-  "2026-12-01": {
-    "jp": {
-      "items": [
-        {
-          "title": "日経平均は285円高の60,355円で4日続伸、値上がり銘柄は1,033に拡大",
-          "detail": "米ハイテク株高を受け、朝方の下げから切り返した。TOPIXは+0.68%の3,905.01で日経平均を上回り、プライムの値上がりは全体の3分の2。電気・ガス、鉱業、保険が上昇。",
-          "direction": "up",
-          "source": {
-            "label": "日本経済新聞(報道)",
-            "url": "https://www.nikkei.com/article/DGXZQOFL0157X0R01C26A2000000/"
-          }
-        },
-        {
-          "title": "ソフトバンクGとイビデンが指数を押し上げ、東京エレクトロンは下落",
-          "detail": "米アンソロピック株の続伸でOpenAIのIPOを巡る懸念が後退しソフトバンクGが+4.73%(寄与度首位)。イビデンはGPU向け基板の1,715億円の増産投資を好感し+5.5%。",
-          "direction": "up",
-          "source": {
-            "label": "みんかぶ(報道)",
-            "url": "https://minkabu.jp/news/4675598"
-          }
-        },
-        {
-          "title": "植田総裁の発言で12月利上げ観測、長期金利は2.645%に上昇",
-          "detail": "11/30の名古屋でのあいさつを受け、日銀が12月に追加利上げに動くとの見方が広がった。ドル円は159円台後半でほぼ動かず。",
-          "direction": "flat",
-          "source": {
-            "label": "日本経済新聞(報道)",
-            "url": "https://www.nikkei.com/article/DGXZQOFL010TN0R01C26A2000000/"
-          }
-        }
-      ]
+ "2026-12-01": {
+  "jp": {
+   "items": [
+    {
+     "title": "日経平均は285円高の60,355円で4日続伸、値上がり銘柄は1,033に拡大",
+     "detail": "米ハイテク株高を受け、朝方の下げから切り返した。TOPIXは+0.68%の3,905.01で日経平均を上回り、プライムの値上がりは全体の3分の2。電気・ガス、鉱業、保険が上昇。",
+     "direction": "up",
+     "source": {
+      "label": "日本経済新聞(報道)",
+      "url": "https://www.nikkei.com/article/DGXZQOFL0157X0R01C26A2000000/"
+     }
     },
-    "us": {
-      "items": [
-        {
-          "title": "S&P500は+0.81%の7,404、ナスダック総合+1.31%で3日続伸",
-          "detail": "エヌビディア(+2.70%)などAI・半導体株が主導し、SOXは+4.71%。ファン氏の議会での非公開の証言を受けた買いと報道。",
-          "direction": "up",
-          "source": {
-            "label": "Yahoo Finance(報道)",
-            "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html"
-          }
-        },
-        {
-          "title": "米10年金利が5%台に上昇、12月の利上げを完全に織り込み",
-          "detail": "求人件数(JOLTS)とISM製造業が予想を上回り、10年金利は約+13bpの5.05%。株は金利上昇にもかかわらず上げた。",
-          "direction": "flat",
-          "source": {
-            "label": "Yahoo Finance(報道)",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/us-10-yield-rises-past-145401381.html"
-          }
-        },
-        {
-          "title": "原油は11月の大幅安から反発、WTIは約+4.8%",
-          "detail": "中東での船舶への攻撃と米・イラン情勢への警戒から上昇と報道。",
-          "direction": "up",
-          "source": {
-            "label": "Yahoo Finance(報道)",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/us-10-yield-rises-past-145401381.html"
-          }
-        }
-      ]
+    {
+     "title": "ソフトバンクGとイビデンが指数を押し上げ、東京エレクトロンは下落",
+     "detail": "米アンソロピック株の続伸でOpenAIのIPOを巡る懸念が後退しソフトバンクGが+4.73%(寄与度首位)。イビデンはGPU向け基板の1,715億円の増産投資を好感し+5.5%。",
+     "direction": "up",
+     "source": {
+      "label": "みんかぶ(報道)",
+      "url": "https://minkabu.jp/news/4675598"
+     }
+    },
+    {
+     "title": "植田総裁の発言で12月利上げ観測、長期金利は2.645%に上昇",
+     "detail": "11/30の名古屋でのあいさつを受け、日銀が12月に追加利上げに動くとの見方が広がった。ドル円は159円台後半でほぼ動かず。",
+     "direction": "flat",
+     "source": {
+      "label": "日本経済新聞(報道)",
+      "url": "https://www.nikkei.com/article/DGXZQOFL010TN0R01C26A2000000/"
+     }
     }
+   ]
   },
-  "2026-12-02": {
-    "jp": {
-      "items": [
-        {
-          "title": "日経平均は276円高の60,632円で5日続伸、一時1,400円超高から伸び悩み",
-          "detail": "米ハイテク株高を受けてAI・半導体株に買いが先行し一時61,764円まで上げたが、午後に上げ幅を縮めた。TOPIXは+0.31%の3,917.10、プライムの値上がりは948。",
-          "direction": "up",
-          "source": {
-            "label": "日本経済新聞(報道)",
-            "url": "https://www.nikkei.com/article/DGXZQOFL0262E0S6A201C2000000/"
-          }
-        },
-        {
-          "title": "フアンCEOが半導体の中国への転用を認めたとの報道で、午後にAI関連株が失速",
-          "detail": "ブルームバーグが日本時間午後に米下院議員の声明を伝え、朝に指数をけん引したアドバンテストが下げに転じ、ソフトバンクGやフジクラも軟調。KOSPIと台湾加権も日中の上げを大きく返した。",
-          "direction": "down",
-          "source": {
-            "label": "日本経済新聞(報道)",
-            "url": "https://www.nikkei.com/article/DGXZQOFL024FR0S6A201C2000000/"
-          }
-        },
-        {
-          "title": "ドル円は160円台後半と約4カ月ぶりの円安、自動車株は買われず",
-          "detail": "米経済指標の強さで米利上げ観測が高まりドルが買われた。日産自はメキシコ工場の売却発表後に大幅続落し、自動車株全体も軟調。長期金利は2.720%に上昇。",
-          "direction": "flat",
-          "source": {
-            "label": "株探(報道)",
-            "url": "https://kabutan.jp/news/marketnews/?b=n202612020479"
-          }
-        }
-      ]
+  "us": {
+   "items": [
+    {
+     "title": "S&P500は+0.81%の7,404、ナスダック総合+1.31%で3日続伸",
+     "detail": "エヌビディア(+2.70%)などAI・半導体株が主導し、SOXは+4.71%。ファン氏の議会での非公開の証言を受けた買いと報道。",
+     "direction": "up",
+     "source": {
+      "label": "Yahoo Finance(報道)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html"
+     }
     },
-    "us": {
-      "items": [
-        {
-          "title": "ダウ+0.63%で7日続伸、ナスダック100は-0.57%、S&P500は-0.04%",
-          "detail": "AI関連株の売りが再開し、指数の向きが割れた。ヘルスケア・生活必需品・公益がそろって+1%超。",
-          "direction": "flat",
-          "source": {
-            "label": "Finwire(報道)",
-            "url": "https://finwire.io/news/stock-markets-news/nasdaq-falls-as-nvidia-drops-3-dow-extends-winning-streak-to-seven-days"
-          }
-        },
-        {
-          "title": "エヌビディア-3.16%、SOXは-2.59%",
-          "detail": "議会の調査が続く中、法務責任者が下院で非公開証言に応じたと報じられた。マーベルは決算後に寄り付きで急落したが引けはプラス。",
-          "direction": "down",
-          "source": {
-            "label": "Reuters(TradingView転載、報道)",
-            "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D15Q:0-wall-street-mixed-nvidia-weighs-on-nasdaq/"
-          }
-        },
-        {
-          "title": "アムジェンの格上げでヘルスケアが上昇",
-          "detail": "ウェルズ・ファーゴがアムジェンをオーバーウエートに引き上げ、ヘルスケア株全体を押し上げた。",
-          "direction": "up",
-          "source": {
-            "label": "The Fifth Skill(報道)",
-            "url": "https://thefifthskill.com/us-market-ends-mixed-as-nvidia-slips-amgen-lifts-healthcare-stocks/"
-          }
-        }
-      ]
-    }
-  },
-  "2026-12-03": {
-    "jp": {
-      "items": [
-        {
-          "title": "日経平均は977円高の61,609円で6日続伸、TOPIXは+1.74%で日経を上回る",
-          "detail": "グーグルのデータセンター投資計画を材料にAI・半導体株が買われ、プライムの値上がりは1,141と7割超。アドバンテスト(約+392円)とソフトバンクG(約+221円)の2銘柄で上げ幅の約614円を占めた。",
-          "direction": "up",
-          "source": {
-            "label": "日本経済新聞(報道)",
-            "url": "https://www.nikkei.com/article/DGXZQOFL035P20T01C26A2000000/"
-          }
-        },
-        {
-          "title": "ファーストリテイリングが-7.6%、ユニクロ11月国内売上高+5.3%でも利益確定売り",
-          "detail": "12/2引け後発表の月次は2か月ぶりのプラスだったが、それまでの上昇で出尽くしの売りが優勢。日経平均の重荷になった。",
-          "direction": "down",
-          "source": {
-            "label": "株探(報道)",
-            "url": "https://kabutan.jp/news/marketnews/?b=n202612030500"
-          }
-        },
-        {
-          "title": "夜の日米財務相会談を控え、ドル円は160円台後半でもみ合い",
-          "detail": "一時160.99円付近まで円安が進んだが、介入への警戒から円買いも入った。片山財務相とベッセント財務長官は日本時間23時にオンラインで会談の予定。",
-          "direction": "flat",
-          "source": {
-            "label": "みんかぶFX(報道)",
-            "url": "https://fx.minkabu.jp/news/386112"
-          }
-        }
-      ]
+    {
+     "title": "米10年金利が5%台に上昇、12月の利上げを完全に織り込み",
+     "detail": "求人件数(JOLTS)とISM製造業が予想を上回り、10年金利は約+13bpの5.05%。株は金利上昇にもかかわらず上げた。",
+     "direction": "flat",
+     "source": {
+      "label": "Yahoo Finance(報道)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-10-yield-rises-past-145401381.html"
+     }
     },
-    "us": {
-      "items": [
-        {
-          "title": "S&P500+0.06%、ナスダック100+0.89%、ダウ-0.20%で7日続伸が止まる",
-          "detail": "NSA・CISAなどが耐量子暗号への移行を促す警告を出し、サイバーセキュリティ株が急騰。エヌビディアはフアン氏の議会証言の中で-0.76%。",
-          "direction": "flat",
-          "source": {
-            "label": "Motley Fool(報道)",
-            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
-          }
-        },
-        {
-          "title": "ビットコインが急落、5万2千ドル前後に",
-          "detail": "暗号の安全性への懸念で売られ、レバレッジの清算が膨らんだと報道。ストラテジー(MSTR)は-15.5%。",
-          "direction": "down",
-          "source": {
-            "label": "The Block(報道)",
-            "url": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627"
-          }
-        },
-        {
-          "title": "ゴールドマンのマイクロン格上げでメモリ株が全面高、SOX+3.90%",
-          "detail": "マイクロン+5.8%、サンディスク+12.3%。新規失業保険申請は18.1万件と市場予想を下回った。",
-          "direction": "up",
-          "source": {
-            "label": "24/7 Wall St.(報道)",
-            "url": "https://247wallst.com/investing/2026/12/03/micron-rises-2-on-goldman-sachs-upgrade-to-buy-and-1100-price-target-sandisk-gains-2-western-digital-holds-steady/"
-          }
-        }
-      ]
+    {
+     "title": "原油は11月の大幅安から反発、WTIは約+4.8%",
+     "detail": "中東での船舶への攻撃と米・イラン情勢への警戒から上昇と報道。",
+     "direction": "up",
+     "source": {
+      "label": "Yahoo Finance(報道)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-10-yield-rises-past-145401381.html"
+     }
     }
-  },
-  "2026-12-04": {
-    "jp": {
-      "items": [
-        {
-          "title": "日経平均は1,665円安の59,944円で7日ぶり反落、6万円割れ",
-          "detail": "米WSJがオープンAIの売上高が社内目標を下回っていると報じ、AI・半導体株が売られた。朝は前日比+0.89%まで上げたが後場に崩れ、日中の値幅は2,409円。アドバンテストと東京エレクトロンの2銘柄で約693円押し下げた。",
-          "direction": "down",
-          "source": {
-            "label": "株探(報道)",
-            "url": "https://kabutan.jp/news/marketnews/?b=n202612041211"
-          }
-        },
-        {
-          "title": "ソフトバンクGは+15%高から一転-7.04%",
-          "detail": "オープンAIへの大型出資から報道の影響を最も直接受け、一時10%超下落。日経平均を約194円押し下げた。",
-          "direction": "down",
-          "source": {
-            "label": "財経新聞/フィスコ 寄与度ランキング(報道)",
-            "url": "https://www.zaikei.co.jp/article/20261204/880653.html"
-          }
-        },
-        {
-          "title": "KOSPIは+3%から-5.01%、売りのサイドカー発動",
-          "detail": "サムスン電子-6.07%、SKハイニックス-6.28%。外国人は終値で9,579億ウォンの売り越しに転じ、アジアのAI株安が日本株にも波及した。",
-          "direction": "down",
-          "source": {
-            "label": "The Korea Times(報道)",
-            "url": "https://www.koreatimes.co.kr/economy/20261204/kospis-seven-day-rally-derailed-by-openai-revenue-concerns"
-          }
-        }
-      ]
-    },
-    "us": {
-      "items": [
-        {
-          "title": "オープンAIの売上停滞報道でAI株が急落",
-          "detail": "WSJが、オープンAIの年換算売上は11月末で約500億ドルと横ばいで、社内の第4四半期見通しを2割近く下回ったと報道(関係者の話)。エヌビディア、AMD、オラクル、コアウィーブなど取引の深い銘柄が大きく下げ、ナスダックが指数を押し下げた。",
-          "direction": "down",
-          "source": {
-            "label": "CNBC(報道)",
-            "url": "https://cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html"
-          }
-        },
-        {
-          "title": "11月の雇用者数は6,000人減、予想は増加",
-          "detail": "非農業部門雇用者数は前月比-6,000人で、9・10月も下方修正。失業率は労働参加の低下で4.0%に下がった。来週のFOMCでの利上げ観測は崩れず。",
-          "direction": "down",
-          "source": {
-            "label": "CNBC(報道)",
-            "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
-          }
-        },
-        {
-          "title": "ビットコインが5万ドル割れ、続落",
-          "detail": "前日の量子・暗号の警告による急落に続き、AI株売りと同時に下げた。",
-          "direction": "down",
-          "source": {
-            "label": "Yahoo Finance(報道)",
-            "url": "https://sg.finance.yahoo.com/news/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
-          }
-        }
-      ]
-    }
-  },
-  "2026-12-07": {
-    "jp": {
-      "items": [
-        {
-          "title": "日経平均は321円安の59,623円で続落、朝の790円超高から下げに転じる",
-          "detail": "前週末の米国でエヌビディアが四半期報告書の提出延期で急落しSOX指数は-6.40%。朝は買い戻しが先行したが、AI・半導体株の一角が売られた。東京エレクトロンと信越化学の2銘柄で約147円押し下げ、値上がり81・値下がり143。",
-          "direction": "down",
-          "source": {
-            "label": "株探(報道)",
-            "url": "https://kabutan.jp/news/marketnews/?b=n202612071263"
-          }
-        },
-        {
-          "title": "キオクシアが上限2.2兆円の自社株買いで一時12%高、終値は4.07%高",
-          "detail": "4日引け後に上限4億株・2.2兆円の自社株買いと米国ADS上場の準備を発表。半導体・AI関連の主要銘柄で唯一上昇したが、上げ幅は保てなかった。",
-          "direction": "up",
-          "source": {
-            "label": "Investing.com(報道)",
-            "url": "https://jp.investing.com/news/stock-market-news/article-1780787"
-          }
-        },
-        {
-          "title": "台湾加権が2,077ポイント安(-5.07%)、TSMCは-5.31%",
-          "detail": "国安基金の資金が出しにくいとの見方と、エヌビディアの台湾向け出荷の確認(輸出管理)の報道が重なり安値引け。日本・韓国の下げは小さく、アジアの中で台湾だけが大きく売られた。",
-          "direction": "down",
-          "source": {
-            "label": "中央社(報道)",
-            "url": "https://www.cna.com.tw/news/afe/202612070113.aspx"
-          }
-        }
-      ]
-    },
-    "us": {
-      "items": [
-        {
-          "title": "S&P500は-1.02%の7,222.54、エヌビディアの10-Q延期が重荷",
-          "detail": "エヌビディアが金曜の引け後に四半期報告書(10-Q)の提出延期と財務報告の内部統制の重要な不備を開示したと報じられ、12/7は-5.72%。S&P500で最も大きな押し下げ要因になったと報じられた。",
-          "direction": "down",
-          "source": {
-            "label": "KRMG(AP)(報道)",
-            "url": "https://krmg.com/2026/12/07/how-major-us-stock-indexes-fared-monday-12-7-2026/"
-          }
-        },
-        {
-          "title": "メモリ・半導体株が下落、SOX-3.96%",
-          "detail": "サンディスク-11.35%、マイクロン-6.73%とメモリ株の下げが目立ち、AMDやブロードコムも下落。一方でメタ、マイクロソフトは上昇。メモリ株の下げの理由は報道で確認できていない。",
-          "direction": "down",
-          "source": {
-            "label": "Chartmill: S&P500のギャップダウン銘柄(報道)",
-            "url": "https://www.chartmill.com/news/IP/Chartmill-59588-SP-500-Gap-Down-Stocks-December-7-2026-Session"
-          }
-        },
-        {
-          "title": "23時間取引が始まった週、12/9のFOMCを前に慎重",
-          "detail": "主要取引所の平日23時間取引が週明けに始まった。12/9のFOMCは0.25ptの利上げがほぼ織り込まれているとされ、VIX9日は+12.55%と短期のボラティリティが上昇。",
-          "direction": "down",
-          "source": {
-            "label": "Vista Partners(報道)",
-            "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
-          }
-        }
-      ]
-    }
-  },
-  "2026-12-08": {
-    "jp": {
-      "items": [
-        {
-          "title": "日経平均は388円高の60,012円で3日ぶり反発、一時1,000円超安から高値引け",
-          "detail": "前夜の米国でエヌビディアなどAI株が下げ、寄り付き直後に1,000円超下げたが、日本時間午後にエヌビディアやナスダック100先物が強含み切り返した。東京エレクトロンとソフトバンクGの2銘柄で約416円押し上げ、TOPIXは+0.01%とほぼ横ばい。",
-          "direction": "up",
-          "source": {
-            "label": "東京新聞(共同、報道)",
-            "url": "https://www.tokyo-np.co.jp/article/533588"
-          }
-        },
-        {
-          "title": "7〜9月期GDP改定値は年率-0.8%に下方修正",
-          "detail": "速報の年率-0.1%から、住宅投資と輸出の下振れで下方修正。民間予測の中心値(横ばい)も下回った。",
-          "direction": "down",
-          "source": {
-            "label": "日本経済新聞(報道)",
-            "url": "https://www.nikkei.com/article/DGXZQOUA0777U0X01C26A2000000/"
-          }
-        },
-        {
-          "title": "KOSPIは外国人の約1兆ウォン売り越しでも+2.00%、台湾は-5%の翌日で+0.23%",
-          "detail": "韓国は機関の買いと自社株買いで安値から切り返し高値引け。台湾は三大法人が売り越し、売買代金も減って戻りは小さかった。",
-          "direction": "up",
-          "source": {
-            "label": "이투데이(報道)",
-            "url": "https://www.etoday.co.kr/news/view/2658359"
-          }
-        }
-      ]
-    },
-    "us": {
-      "items": [
-        {
-          "title": "S&P500は+0.48%の7,257.08、ソフトウェア株の反発で3指数そろって上昇",
-          "detail": "前日の下げから反発。マイクロソフトなどソフトウェア株が上げ、ナスダック総合は+0.84%。FOMC(12/9)の結果待ちで米国債利回りはほぼ横ばいだった。",
-          "direction": "up",
-          "source": {
-            "label": "Proactive Investors(報道)",
-            "url": "https://www.proactiveinvestors.com/companies/news/1103116/markets-live-ftse-100-faces-cautious-open-as-retail-sales-weaken-1103116.html"
-          }
-        },
-        {
-          "title": "マイクロソフト+3.99%、AI安全法制の白書と目標株価引き上げ",
-          "detail": "マイクロソフトが議会にAI安全法制の成立を求める白書を公表し、目標株価の引き上げも伝わった。スノーフレーク、ServiceNow、セールスフォースなどソフトウェア株も上昇と報じられた。",
-          "direction": "up",
-          "source": {
-            "label": "Investing.com(報道)",
-            "url": "https://www.investing.com/news/stock-market-news/why-is-microsoft-stock-rallying-today-93CH-5074032"
-          }
-        },
-        {
-          "title": "半導体は小幅安、マイクロンは格下げ翌日も下落",
-          "detail": "前日にバーンスタインがメモリ価格のピークを理由にマイクロンを格下げ。12/8もマイクロン-1.93%、SOX-0.65%と半導体は戻らなかった。",
-          "direction": "down",
-          "source": {
-            "label": "Invezz(報道)",
-            "url": "https://invezz.com/sg/news/2026/12/07/why-are-memory-stocks-sndk-micron-sk-hynix-falling-today/"
-          }
-        }
-      ]
-    }
-  },
-  "2026-12-09": {
-    "jp": {
-      "items": [
-        {
-          "title": "日経平均は657円安の59,354円と反落、東京エレクトロン-8%でAI・半導体株が重し",
-          "detail": "前日の米半導体株安や先端半導体の中国への流出疑惑でAIビジネスへの警戒が強まり、一時900円超下げた。東京エレクトロンとアドバンテストの2銘柄で約632円押し下げ、TOPIXは-0.57%。",
-          "direction": "down",
-          "source": {
-            "label": "東京新聞(共同、報道)",
-            "url": "https://www.tokyo-np.co.jp/article/533810"
-          }
-        },
-        {
-          "title": "内需・ゲーム・ソフトウエア株に買い、プライムの値上がりは過半数",
-          "detail": "任天堂やカプコンなどゲーム株、食品株が買われ、野村総合研究所は上場来高値。後場はFOMCとウォーシュFRB議長の会見を控えて模様眺め。",
-          "direction": "flat",
-          "source": {
-            "label": "財経新聞(FISCO、報道)",
-            "url": "https://www.zaikei.co.jp/article/20261209/881408.html"
-          }
-        },
-        {
-          "title": "KOSPIは-1.27%、外国人が4日連続の売り越しでSKハイニックス・サムスン電子が下落",
-          "detail": "FOMCとエヌビディアを巡る警戒で、外国人は約9,200億ウォンを売り越し。SKハイニックス-3.23%、サムスン電子-2.46%。",
-          "direction": "down",
-          "source": {
-            "label": "The Korea Times(報道)",
-            "url": "https://www.koreatimes.co.kr/economy/20261209/korean-stocks-slide-12-on-fed-caution-ai-jitters"
-          }
-        }
-      ]
-    },
-    "us": {
-      "items": [
-        {
-          "title": "FRBが0.25pt利上げで4.00〜4.25%、S&P500は+0.01%とほぼ横ばい",
-          "detail": "全会一致の利上げで、ドットは2027年の追加利上げを示唆。発表後に下げた株は引けにかけて戻した。米10年金利は低下し、10年−2年は約2年ぶりの平坦さ。",
-          "direction": "flat",
-          "source": {
-            "label": "Investing.com(ロイター、報道)",
-            "url": "https://www.investing.com/news/economy-news/instant-view-fed-unanimously-raises-rates-by-a-quarterpoint-5077212"
-          }
-        },
-        {
-          "title": "マイクロンが+11%、CHIPS法の自社株買い制限が切れる",
-          "detail": "10月に承認した351億ドルの自社株買い枠が使えるようになった。メモリ株と半導体が全面高で、ナスダック100を支えた。",
-          "direction": "up",
-          "source": {
-            "label": "Motley Fool(報道)",
-            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-micron-jumps-as-chips-act-buyback-restriction-expires/"
-          }
-        },
-        {
-          "title": "マイクロソフトが-4%、EUのAzureゲートキーパー指定とCopilotへの懸念",
-          "detail": "EUがDMAでAzureをゲートキーパーに指定し、調査会社がCopilotの収益化の遅れを指摘。ソフトウェア・サイバー株も前日の上げから反落した。",
-          "direction": "down",
-          "source": {
-            "label": "StreetInsider(報道)",
-            "url": "https://www.streetinsider.com/Investing/Microsoft+shares+slip+as+EU+designates+Azure+a+gatekeeper/27455389.html"
-          }
-        }
-      ]
-    }
+   ]
   }
+ },
+ "2026-12-02": {
+  "jp": {
+   "items": [
+    {
+     "title": "日経平均は276円高の60,632円で5日続伸、一時1,400円超高から伸び悩み",
+     "detail": "米ハイテク株高を受けてAI・半導体株に買いが先行し一時61,764円まで上げたが、午後に上げ幅を縮めた。TOPIXは+0.31%の3,917.10、プライムの値上がりは948。",
+     "direction": "up",
+     "source": {
+      "label": "日本経済新聞(報道)",
+      "url": "https://www.nikkei.com/article/DGXZQOFL0262E0S6A201C2000000/"
+     }
+    },
+    {
+     "title": "フアンCEOが半導体の中国への転用を認めたとの報道で、午後にAI関連株が失速",
+     "detail": "ブルームバーグが日本時間午後に米下院議員の声明を伝え、朝に指数をけん引したアドバンテストが下げに転じ、ソフトバンクGやフジクラも軟調。KOSPIと台湾加権も日中の上げを大きく返した。",
+     "direction": "down",
+     "source": {
+      "label": "日本経済新聞(報道)",
+      "url": "https://www.nikkei.com/article/DGXZQOFL024FR0S6A201C2000000/"
+     }
+    },
+    {
+     "title": "ドル円は160円台後半と約4カ月ぶりの円安、自動車株は買われず",
+     "detail": "米経済指標の強さで米利上げ観測が高まりドルが買われた。日産自はメキシコ工場の売却発表後に大幅続落し、自動車株全体も軟調。長期金利は2.720%に上昇。",
+     "direction": "flat",
+     "source": {
+      "label": "株探(報道)",
+      "url": "https://kabutan.jp/news/marketnews/?b=n202612020479"
+     }
+    }
+   ]
+  },
+  "us": {
+   "items": [
+    {
+     "title": "ダウ+0.63%で7日続伸、ナスダック100は-0.57%、S&P500は-0.04%",
+     "detail": "AI関連株の売りが再開し、指数の向きが割れた。ヘルスケア・生活必需品・公益がそろって+1%超。",
+     "direction": "flat",
+     "source": {
+      "label": "Finwire(報道)",
+      "url": "https://finwire.io/news/stock-markets-news/nasdaq-falls-as-nvidia-drops-3-dow-extends-winning-streak-to-seven-days"
+     }
+    },
+    {
+     "title": "エヌビディア-3.16%、SOXは-2.59%",
+     "detail": "議会の調査が続く中、法務責任者が下院で非公開証言に応じたと報じられた。マーベルは決算後に寄り付きで急落したが引けはプラス。",
+     "direction": "down",
+     "source": {
+      "label": "Reuters(TradingView転載、報道)",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D15Q:0-wall-street-mixed-nvidia-weighs-on-nasdaq/"
+     }
+    },
+    {
+     "title": "アムジェンの格上げでヘルスケアが上昇",
+     "detail": "ウェルズ・ファーゴがアムジェンをオーバーウエートに引き上げ、ヘルスケア株全体を押し上げた。",
+     "direction": "up",
+     "source": {
+      "label": "The Fifth Skill(報道)",
+      "url": "https://thefifthskill.com/us-market-ends-mixed-as-nvidia-slips-amgen-lifts-healthcare-stocks/"
+     }
+    }
+   ]
+  }
+ },
+ "2026-12-03": {
+  "jp": {
+   "items": [
+    {
+     "title": "日経平均は977円高の61,609円で6日続伸、TOPIXは+1.74%で日経を上回る",
+     "detail": "グーグルのデータセンター投資計画を材料にAI・半導体株が買われ、プライムの値上がりは1,141と7割超。アドバンテスト(約+392円)とソフトバンクG(約+221円)の2銘柄で上げ幅の約614円を占めた。",
+     "direction": "up",
+     "source": {
+      "label": "日本経済新聞(報道)",
+      "url": "https://www.nikkei.com/article/DGXZQOFL035P20T01C26A2000000/"
+     }
+    },
+    {
+     "title": "ファーストリテイリングが-7.6%、ユニクロ11月国内売上高+5.3%でも利益確定売り",
+     "detail": "12/2引け後発表の月次は2か月ぶりのプラスだったが、それまでの上昇で出尽くしの売りが優勢。日経平均の重荷になった。",
+     "direction": "down",
+     "source": {
+      "label": "株探(報道)",
+      "url": "https://kabutan.jp/news/marketnews/?b=n202612030500"
+     }
+    },
+    {
+     "title": "夜の日米財務相会談を控え、ドル円は160円台後半でもみ合い",
+     "detail": "一時160.99円付近まで円安が進んだが、介入への警戒から円買いも入った。片山財務相とベッセント財務長官は日本時間23時にオンラインで会談の予定。",
+     "direction": "flat",
+     "source": {
+      "label": "みんかぶFX(報道)",
+      "url": "https://fx.minkabu.jp/news/386112"
+     }
+    }
+   ]
+  },
+  "us": {
+   "items": [
+    {
+     "title": "S&P500+0.06%、ナスダック100+0.89%、ダウ-0.20%で7日続伸が止まる",
+     "detail": "NSA・CISAなどが耐量子暗号への移行を促す警告を出し、サイバーセキュリティ株が急騰。エヌビディアはフアン氏の議会証言の中で-0.76%。",
+     "direction": "flat",
+     "source": {
+      "label": "Motley Fool(報道)",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+     }
+    },
+    {
+     "title": "ビットコインが急落、5万2千ドル前後に",
+     "detail": "暗号の安全性への懸念で売られ、レバレッジの清算が膨らんだと報道。ストラテジー(MSTR)は-15.5%。",
+     "direction": "down",
+     "source": {
+      "label": "The Block(報道)",
+      "url": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627"
+     }
+    },
+    {
+     "title": "ゴールドマンのマイクロン格上げでメモリ株が全面高、SOX+3.90%",
+     "detail": "マイクロン+5.8%、サンディスク+12.3%。新規失業保険申請は18.1万件と市場予想を下回った。",
+     "direction": "up",
+     "source": {
+      "label": "24/7 Wall St.(報道)",
+      "url": "https://247wallst.com/investing/2026/12/03/micron-rises-2-on-goldman-sachs-upgrade-to-buy-and-1100-price-target-sandisk-gains-2-western-digital-holds-steady/"
+     }
+    }
+   ]
+  }
+ },
+ "2026-12-04": {
+  "jp": {
+   "items": [
+    {
+     "title": "日経平均は1,665円安の59,944円で7日ぶり反落、6万円割れ",
+     "detail": "米WSJがオープンAIの売上高が社内目標を下回っていると報じ、AI・半導体株が売られた。朝は前日比+0.89%まで上げたが後場に崩れ、日中の値幅は2,409円。アドバンテストと東京エレクトロンの2銘柄で約693円押し下げた。",
+     "direction": "down",
+     "source": {
+      "label": "株探(報道)",
+      "url": "https://kabutan.jp/news/marketnews/?b=n202612041211"
+     }
+    },
+    {
+     "title": "ソフトバンクGは+15%高から一転-7.04%",
+     "detail": "オープンAIへの大型出資から報道の影響を最も直接受け、一時10%超下落。日経平均を約194円押し下げた。",
+     "direction": "down",
+     "source": {
+      "label": "財経新聞/フィスコ 寄与度ランキング(報道)",
+      "url": "https://www.zaikei.co.jp/article/20261204/880653.html"
+     }
+    },
+    {
+     "title": "KOSPIは+3%から-5.01%、売りのサイドカー発動",
+     "detail": "サムスン電子-6.07%、SKハイニックス-6.28%。外国人は終値で9,579億ウォンの売り越しに転じ、アジアのAI株安が日本株にも波及した。",
+     "direction": "down",
+     "source": {
+      "label": "The Korea Times(報道)",
+      "url": "https://www.koreatimes.co.kr/economy/20261204/kospis-seven-day-rally-derailed-by-openai-revenue-concerns"
+     }
+    }
+   ]
+  },
+  "us": {
+   "items": [
+    {
+     "title": "オープンAIの売上停滞報道でAI株が急落",
+     "detail": "WSJが、オープンAIの年換算売上は11月末で約500億ドルと横ばいで、社内の第4四半期見通しを2割近く下回ったと報道(関係者の話)。エヌビディア、AMD、オラクル、コアウィーブなど取引の深い銘柄が大きく下げ、ナスダックが指数を押し下げた。",
+     "direction": "down",
+     "source": {
+      "label": "CNBC(報道)",
+      "url": "https://cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html"
+     }
+    },
+    {
+     "title": "11月の雇用者数は6,000人減、予想は増加",
+     "detail": "非農業部門雇用者数は前月比-6,000人で、9・10月も下方修正。失業率は労働参加の低下で4.0%に下がった。来週のFOMCでの利上げ観測は崩れず。",
+     "direction": "down",
+     "source": {
+      "label": "CNBC(報道)",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+     }
+    },
+    {
+     "title": "ビットコインが5万ドル割れ、続落",
+     "detail": "前日の量子・暗号の警告による急落に続き、AI株売りと同時に下げた。",
+     "direction": "down",
+     "source": {
+      "label": "Yahoo Finance(報道)",
+      "url": "https://sg.finance.yahoo.com/news/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+     }
+    }
+   ]
+  }
+ },
+ "2026-12-07": {
+  "jp": {
+   "items": [
+    {
+     "title": "日経平均は321円安の59,623円で続落、朝の790円超高から下げに転じる",
+     "detail": "前週末の米国でエヌビディアが四半期報告書の提出延期で急落しSOX指数は-6.40%。朝は買い戻しが先行したが、AI・半導体株の一角が売られた。東京エレクトロンと信越化学の2銘柄で約147円押し下げ、値上がり81・値下がり143。",
+     "direction": "down",
+     "source": {
+      "label": "株探(報道)",
+      "url": "https://kabutan.jp/news/marketnews/?b=n202612071263"
+     }
+    },
+    {
+     "title": "キオクシアが上限2.2兆円の自社株買いで一時12%高、終値は4.07%高",
+     "detail": "4日引け後に上限4億株・2.2兆円の自社株買いと米国ADS上場の準備を発表。半導体・AI関連の主要銘柄で唯一上昇したが、上げ幅は保てなかった。",
+     "direction": "up",
+     "source": {
+      "label": "Investing.com(報道)",
+      "url": "https://jp.investing.com/news/stock-market-news/article-1780787"
+     }
+    },
+    {
+     "title": "台湾加権が2,077ポイント安(-5.07%)、TSMCは-5.31%",
+     "detail": "国安基金の資金が出しにくいとの見方と、エヌビディアの台湾向け出荷の確認(輸出管理)の報道が重なり安値引け。日本・韓国の下げは小さく、アジアの中で台湾だけが大きく売られた。",
+     "direction": "down",
+     "source": {
+      "label": "中央社(報道)",
+      "url": "https://www.cna.com.tw/news/afe/202612070113.aspx"
+     }
+    }
+   ]
+  },
+  "us": {
+   "items": [
+    {
+     "title": "S&P500は-1.02%の7,222.54、エヌビディアの10-Q延期が重荷",
+     "detail": "エヌビディアが金曜の引け後に四半期報告書(10-Q)の提出延期と財務報告の内部統制の重要な不備を開示したと報じられ、12/7は-5.72%。S&P500で最も大きな押し下げ要因になったと報じられた。",
+     "direction": "down",
+     "source": {
+      "label": "KRMG(AP)(報道)",
+      "url": "https://krmg.com/2026/12/07/how-major-us-stock-indexes-fared-monday-12-7-2026/"
+     }
+    },
+    {
+     "title": "メモリ・半導体株が下落、SOX-3.96%",
+     "detail": "サンディスク-11.35%、マイクロン-6.73%とメモリ株の下げが目立ち、AMDやブロードコムも下落。一方でメタ、マイクロソフトは上昇。メモリ株の下げの理由は報道で確認できていない。",
+     "direction": "down",
+     "source": {
+      "label": "Chartmill: S&P500のギャップダウン銘柄(報道)",
+      "url": "https://www.chartmill.com/news/IP/Chartmill-59588-SP-500-Gap-Down-Stocks-December-7-2026-Session"
+     }
+    },
+    {
+     "title": "23時間取引が始まった週、12/9のFOMCを前に慎重",
+     "detail": "主要取引所の平日23時間取引が週明けに始まった。12/9のFOMCは0.25ptの利上げがほぼ織り込まれているとされ、VIX9日は+12.55%と短期のボラティリティが上昇。",
+     "direction": "down",
+     "source": {
+      "label": "Vista Partners(報道)",
+      "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+     }
+    }
+   ]
+  }
+ },
+ "2026-12-08": {
+  "jp": {
+   "items": [
+    {
+     "title": "日経平均は388円高の60,012円で3日ぶり反発、一時1,000円超安から高値引け",
+     "detail": "前夜の米国でエヌビディアなどAI株が下げ、寄り付き直後に1,000円超下げたが、日本時間午後にエヌビディアやナスダック100先物が強含み切り返した。東京エレクトロンとソフトバンクGの2銘柄で約416円押し上げ、TOPIXは+0.01%とほぼ横ばい。",
+     "direction": "up",
+     "source": {
+      "label": "東京新聞(共同、報道)",
+      "url": "https://www.tokyo-np.co.jp/article/533588"
+     }
+    },
+    {
+     "title": "7〜9月期GDP改定値は年率-0.8%に下方修正",
+     "detail": "速報の年率-0.1%から、住宅投資と輸出の下振れで下方修正。民間予測の中心値(横ばい)も下回った。",
+     "direction": "down",
+     "source": {
+      "label": "日本経済新聞(報道)",
+      "url": "https://www.nikkei.com/article/DGXZQOUA0777U0X01C26A2000000/"
+     }
+    },
+    {
+     "title": "KOSPIは外国人の約1兆ウォン売り越しでも+2.00%、台湾は-5%の翌日で+0.23%",
+     "detail": "韓国は機関の買いと自社株買いで安値から切り返し高値引け。台湾は三大法人が売り越し、売買代金も減って戻りは小さかった。",
+     "direction": "up",
+     "source": {
+      "label": "이투데이(報道)",
+      "url": "https://www.etoday.co.kr/news/view/2658359"
+     }
+    }
+   ]
+  },
+  "us": {
+   "items": [
+    {
+     "title": "S&P500は+0.48%の7,257.08、ソフトウェア株の反発で3指数そろって上昇",
+     "detail": "前日の下げから反発。マイクロソフトなどソフトウェア株が上げ、ナスダック総合は+0.84%。FOMC(12/9)の結果待ちで米国債利回りはほぼ横ばいだった。",
+     "direction": "up",
+     "source": {
+      "label": "Proactive Investors(報道)",
+      "url": "https://www.proactiveinvestors.com/companies/news/1103116/markets-live-ftse-100-faces-cautious-open-as-retail-sales-weaken-1103116.html"
+     }
+    },
+    {
+     "title": "マイクロソフト+3.99%、AI安全法制の白書と目標株価引き上げ",
+     "detail": "マイクロソフトが議会にAI安全法制の成立を求める白書を公表し、目標株価の引き上げも伝わった。スノーフレーク、ServiceNow、セールスフォースなどソフトウェア株も上昇と報じられた。",
+     "direction": "up",
+     "source": {
+      "label": "Investing.com(報道)",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-microsoft-stock-rallying-today-93CH-5074032"
+     }
+    },
+    {
+     "title": "半導体は小幅安、マイクロンは格下げ翌日も下落",
+     "detail": "前日にバーンスタインがメモリ価格のピークを理由にマイクロンを格下げ。12/8もマイクロン-1.93%、SOX-0.65%と半導体は戻らなかった。",
+     "direction": "down",
+     "source": {
+      "label": "Invezz(報道)",
+      "url": "https://invezz.com/sg/news/2026/12/07/why-are-memory-stocks-sndk-micron-sk-hynix-falling-today/"
+     }
+    }
+   ]
+  }
+ },
+ "2026-12-09": {
+  "jp": {
+   "items": [
+    {
+     "title": "日経平均は657円安の59,354円と反落、東京エレクトロン-8%でAI・半導体株が重し",
+     "detail": "前日の米半導体株安や先端半導体の中国への流出疑惑でAIビジネスへの警戒が強まり、一時900円超下げた。東京エレクトロンとアドバンテストの2銘柄で約632円押し下げ、TOPIXは-0.57%。",
+     "direction": "down",
+     "source": {
+      "label": "東京新聞(共同、報道)",
+      "url": "https://www.tokyo-np.co.jp/article/533810"
+     }
+    },
+    {
+     "title": "内需・ゲーム・ソフトウエア株に買い、プライムの値上がりは過半数",
+     "detail": "任天堂やカプコンなどゲーム株、食品株が買われ、野村総合研究所は上場来高値。後場はFOMCとウォーシュFRB議長の会見を控えて模様眺め。",
+     "direction": "flat",
+     "source": {
+      "label": "財経新聞(FISCO、報道)",
+      "url": "https://www.zaikei.co.jp/article/20261209/881408.html"
+     }
+    },
+    {
+     "title": "KOSPIは-1.27%、外国人が4日連続の売り越しでSKハイニックス・サムスン電子が下落",
+     "detail": "FOMCとエヌビディアを巡る警戒で、外国人は約9,200億ウォンを売り越し。SKハイニックス-3.23%、サムスン電子-2.46%。",
+     "direction": "down",
+     "source": {
+      "label": "The Korea Times(報道)",
+      "url": "https://www.koreatimes.co.kr/economy/20261209/korean-stocks-slide-12-on-fed-caution-ai-jitters"
+     }
+    }
+   ]
+  },
+  "us": {
+   "items": [
+    {
+     "title": "FRBが0.25pt利上げで4.00〜4.25%、S&P500は+0.01%とほぼ横ばい",
+     "detail": "全会一致の利上げで、ドットは2027年の追加利上げを示唆。発表後に下げた株は引けにかけて戻した。米10年金利は低下し、10年−2年は約2年ぶりの平坦さ。",
+     "direction": "flat",
+     "source": {
+      "label": "Investing.com(ロイター、報道)",
+      "url": "https://www.investing.com/news/economy-news/instant-view-fed-unanimously-raises-rates-by-a-quarterpoint-5077212"
+     }
+    },
+    {
+     "title": "マイクロンが+11%、CHIPS法の自社株買い制限が切れる",
+     "detail": "10月に承認した351億ドルの自社株買い枠が使えるようになった。メモリ株と半導体が全面高で、ナスダック100を支えた。",
+     "direction": "up",
+     "source": {
+      "label": "Motley Fool(報道)",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-micron-jumps-as-chips-act-buyback-restriction-expires/"
+     }
+    },
+    {
+     "title": "マイクロソフトが-4%、EUのAzureゲートキーパー指定とCopilotへの懸念",
+     "detail": "EUがDMAでAzureをゲートキーパーに指定し、調査会社がCopilotの収益化の遅れを指摘。ソフトウェア・サイバー株も前日の上げから反落した。",
+     "direction": "down",
+     "source": {
+      "label": "StreetInsider(報道)",
+      "url": "https://www.streetinsider.com/Investing/Microsoft+shares+slip+as+EU+designates+Azure+a+gatekeeper/27455389.html"
+     }
+    }
+   ]
+  }
+ },
+ "2026-12-10": {
+  "jp": {
+   "items": [],
+   "note": "報道を確認できず"
+  }
+ }
 }
