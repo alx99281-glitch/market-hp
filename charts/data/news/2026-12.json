@@ -478,6 +478,37 @@
      }
     }
    ]
+  },
+  "us": {
+   "items": [
+    {
+     "title": "S&P500は-2.91%、ダウ-3.13%とほぼ全面安。11月CPIは予想どおりでも追加利上げ警戒",
+     "detail": "11月のCPIは総合3.7%・コア2.9%(前年比)で予想どおりとされたが、前日の利上げと1月の追加利上げ観測が重しに。S&P500採用銘柄の約94%が下落し、住宅株も売られた。米10年金利はほぼ横ばい。",
+     "direction": "down",
+     "source": {
+      "label": "Local10(AP、報道)",
+      "url": "https://www.local10.com/business/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/"
+     }
+    },
+    {
+     "title": "Nscaleがアンソロピック向けデータセンターの工事を停止、AIインフラ株が下落",
+     "detail": "エヌビディアが出資する英Nscaleが、資金調達がまとまるまでウェストバージニアの拠点の工事を止めると報じられ、コアウィーブやネビウスなどネオクラウド株、半導体株が売られた。",
+     "direction": "down",
+     "source": {
+      "label": "ブルームバーグ(報道)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic"
+     }
+    },
+    {
+     "title": "ブロードコムは好決算で上昇、全面安の中の数少ない上昇銘柄",
+     "detail": "前日引け後に発表した決算が予想を上回り、AI半導体の売上の伸びが評価された。エヌビディアは5%超の下落。",
+     "direction": "up",
+     "source": {
+      "label": "Local10(AP、報道)",
+      "url": "https://www.local10.com/news/2026/12/10/us-stocks-fall-following-the-latest-reminder-that-inflation-remains-too-high-for-most-people/"
+     }
+    }
+   ]
   }
  }
 }
