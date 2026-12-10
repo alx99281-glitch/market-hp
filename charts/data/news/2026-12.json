@@ -449,8 +449,35 @@
  },
  "2026-12-10": {
   "jp": {
-   "items": [],
-   "note": "報道を確認できず"
+   "items": [
+    {
+     "title": "日経平均は459円高の59,814円と反発、FOMC通過と米半導体株高でAI関連に買い",
+     "detail": "FRBは予想どおり0.25%利上げ。前夜のSOX高を受け一時6万円台を回復した。東証プライムの値上がりは1,091銘柄、TOPIXは+0.61%と幅広く上げ、ソフトバンクGが寄与度トップ。",
+     "direction": "up",
+     "source": {
+      "label": "中日新聞(共同、報道)",
+      "url": "https://www.chunichi.co.jp/article/1351648"
+     }
+    },
+    {
+     "title": "米株先物の急反落で一時マイナス圏、6万円台は維持できず",
+     "detail": "米CPIとエヌビディアCEOの議会証言を控えて時間外の米株価指数先物が急落し、日経平均は一時1,091円高から前日比マイナスに。前場の値幅は1,232円。",
+     "direction": "flat",
+     "source": {
+      "label": "株探(報道)",
+      "url": "https://kabutan.jp/news/marketnews/?b=n202612100453"
+     }
+    },
+    {
+     "title": "東京エレクトロンは小幅安、英Nscaleのデータセンター工事停止報道が重し",
+     "detail": "アンソロピック向けデータセンターの建設を資金調達のため一時停止すると報じられ、半導体製造装置株の一角が売られた。韓国ではSKハイニックス・サムスン電子が上げKOSPIは+1.71%。",
+     "direction": "down",
+     "source": {
+      "label": "Bloomberg(報道)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic"
+     }
+    }
+   ]
   }
  }
 }
