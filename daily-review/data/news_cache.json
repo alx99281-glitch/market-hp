@@ -8360,5 +8360,39 @@
       }
     ],
     "searched_at": "2026-12-09T21:57:20.300173+00:00"
+  },
+  "us:2026-12-09:sector:Information Technology": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+        "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+      }
+    ],
+    "searched_at": "2026-12-10T09:53:59.363863+00:00"
+  },
+  "jp:2026-12-10:sector:電力・ガス": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「中部電力に不正アクセス 約7万4000人の個人情報漏えいの可能性」",
+    "sources": [
+      {
+        "title": "NHK 経済: 中部電力に不正アクセス 約7万4000人の個人情報漏えいの可能性",
+        "url": "http://www3.nhk.or.jp/news/html/20260804/k10015196091000.html"
+      }
+    ],
+    "searched_at": "2026-12-10T09:54:33.239684+00:00"
+  },
+  "jp:2026-12-10:sector:食品": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「農林水産物 食品の輸出額 上半期2年連続で過去最高に」「【きょうのおはBiz 8月4日(火)】広がる食品ロス削減アプリ」",
+    "sources": [
+      {
+        "title": "NHK 経済: 農林水産物 食品の輸出額 上半期2年連続で過去最高に",
+        "url": "http://www3.nhk.or.jp/news/html/20260804/k10015195821000.html"
+      },
+      {
+        "title": "NHK 経済: 【きょうのおはBiz 8月4日(火)】広がる食品ロス削減アプリ",
+        "url": "http://www3.nhk.or.jp/news/html/20260804/k10015195571000.html"
+      }
+    ],
+    "searched_at": "2026-12-10T09:54:33.260498+00:00"
   }
 }
