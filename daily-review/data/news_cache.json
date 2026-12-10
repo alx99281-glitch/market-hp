@@ -8394,5 +8394,89 @@
       }
     ],
     "searched_at": "2026-12-10T09:54:33.260498+00:00"
+  },
+  "us:2026-12-10:sector:Financials": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Here's the inflation breakdown for November 2026 — in one chart」「Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’」「Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Here's the inflation breakdown for November 2026 — in one chart",
+        "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html"
+      },
+      {
+        "title": "CNBC Economy: Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+        "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html"
+      },
+      {
+        "title": "CNBC Economy: Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
+        "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html"
+      }
+    ],
+    "searched_at": "2026-12-10T23:42:56.723228+00:00"
+  },
+  "us:2026-12-10:sector:Materials": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Basic Materials Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Basic Materials Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-8bf1a19a?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-10T23:42:57.091124+00:00"
+  },
+  "us:2026-12-10:sector:Industrials": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Here's the inflation breakdown for November 2026 — in one chart」「Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’」「Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Here's the inflation breakdown for November 2026 — in one chart",
+        "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html"
+      },
+      {
+        "title": "CNBC Economy: Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+        "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html"
+      },
+      {
+        "title": "CNBC Economy: Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
+        "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html"
+      }
+    ],
+    "searched_at": "2026-12-10T23:42:56.747155+00:00"
+  },
+  "us:2026-12-10:breadth:advance_pct": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Here's the inflation breakdown for November 2026 — in one chart」「Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’」「Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Here's the inflation breakdown for November 2026 — in one chart",
+        "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html"
+      },
+      {
+        "title": "CNBC Economy: Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+        "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html"
+      },
+      {
+        "title": "CNBC Economy: Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
+        "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html"
+      }
+    ],
+    "searched_at": "2026-12-10T23:42:56.756392+00:00"
+  },
+  "us:2026-12-10:sector:Utilities": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Energy & Utilities Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Energy & Utilities Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-958754c2?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-10T23:42:57.069973+00:00"
+  },
+  "us:2026-12-10:sector:Energy": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Energy & Utilities Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Energy & Utilities Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-958754c2?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-10T23:42:57.107294+00:00"
   }
 }
