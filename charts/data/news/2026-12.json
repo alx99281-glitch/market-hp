@@ -542,6 +542,37 @@
      }
     }
    ]
+  },
+  "us": {
+   "items": [
+    {
+     "title": "イスラエルの政権交代でホルムズ再開の期待、原油急落",
+     "detail": "ネタニヤフ首相が退きアイゼンコット氏の新政権が承認されたと報じられ、WTIは-6.06%、ブレントは-8.25%。エネルギー株(XLE)-4.81%、航空株(JETS)+7.23%。",
+     "direction": "down",
+     "source": {
+      "label": "FX Leaders(報道)",
+      "url": "https://www.fxleaders.com/news/2026/12/11/brent-and-wti-crude-oil-prices-dive-as-eisencot-win-grows-hopes-of-hormuz-reopening/"
+     }
+    },
+    {
+     "title": "ブロードコムが決算後に+8.72%、半導体が反発しナスダック100は+1.28%",
+     "detail": "AI半導体の売上が前年比で大きく伸びたことが材料と報じられ、SOXは+4.24%。一方でNscaleの工事停止が響き、コアウィーブ-7.24%、ネビウス-6.58%と続落。",
+     "direction": "up",
+     "source": {
+      "label": "CNBC(報道)",
+      "url": "https://www.cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html"
+     }
+    },
+    {
+     "title": "S&P500は+0.28%でも週間-3.16%、等加重とダウは小幅安",
+     "detail": "エネルギーと公益(XLU-2.50%)の下げで等加重S&P500は-0.16%、ダウ-0.31%。FRBの利上げと追加利上げの観測が重しとなった週だった。",
+     "direction": "flat",
+     "source": {
+      "label": "CNBC(報道)",
+      "url": "https://cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+     }
+    }
+   ]
   }
  }
 }
