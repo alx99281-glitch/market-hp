@@ -510,5 +510,38 @@
     }
    ]
   }
+ },
+ "2026-12-11": {
+  "jp": {
+   "items": [
+    {
+     "title": "米株急落とAI投資懸念で大幅反落",
+     "detail": "前日の米株急落とAI投資の先行き懸念を受け、日経平均は997円安で寄り付き、前場は5万8000円を割り込んだ。終値は5万8009.96円(-3.02%)。",
+     "direction": "down",
+     "source": {
+      "label": "財経新聞(ランチタイムコメント)",
+      "url": "https://www.zaikei.co.jp/article/20261211/881834.html"
+     }
+    },
+    {
+     "title": "米データセンター計画の停止でAI関連株売り",
+     "detail": "米国でのデータセンター計画停止が伝わりAI関連株が売られ、日経平均は一時2000円超安となった。",
+     "direction": "down",
+     "source": {
+      "label": "coinotaku",
+      "url": "https://coinotaku.com/news/articles/258338"
+     }
+    },
+    {
+     "title": "アドバンテストが指数を大きく押し下げ",
+     "detail": "値がさの半導体関連株が売られ、アドバンテスト1銘柄で日経平均を約264円押し下げた。",
+     "direction": "down",
+     "source": {
+      "label": "財経新聞",
+      "url": "https://www.zaikei.co.jp/article/20261211/881846.html"
+     }
+    }
+   ]
+  }
  }
 }
