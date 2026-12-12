@@ -8588,5 +8588,77 @@
       }
     ],
     "searched_at": "2026-12-11T11:03:14.237708+00:00"
+  },
+  "us:2026-12-11:sector:Energy": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Energy & Utilities Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Energy & Utilities Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-802a1ad7?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-12T00:05:00.175614+00:00"
+  },
+  "us:2026-12-11:sector:Utilities": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Energy & Utilities Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Energy & Utilities Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-802a1ad7?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-12T00:05:00.186631+00:00"
+  },
+  "us:2026-12-11:correlation:sector_avg": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue」「Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes」「Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation」",
+    "sources": [
+      {
+        "title": "CNBC Economy: U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+        "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"
+      },
+      {
+        "title": "CNBC Economy: Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+        "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
+      },
+      {
+        "title": "CNBC Economy: Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+        "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
+      }
+    ],
+    "searched_at": "2026-12-12T00:04:59.857994+00:00"
+  },
+  "us:2026-12-11:sector:Communication Services": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+        "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html"
+      }
+    ],
+    "searched_at": "2026-12-12T00:05:00.149371+00:00"
+  },
+  "us:2026-12-11:sector:Health Care": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Health Care Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Health Care Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/health-care-roundup-market-talk-f12760d4?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-12T00:05:00.161103+00:00"
+  },
+  "us:2026-12-11:sector:Materials": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Basic Materials Roundup: Market Talk」「Basic Materials Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Basic Materials Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-ee361b00?mod=rss_markets_main"
+      },
+      {
+        "title": "WSJ Markets: Basic Materials Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-8bf1a19a?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-12T00:05:00.200898+00:00"
   }
 }
