@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-13",
   "methodology": "スコアは公開されている発言・投票行動・経歴の傾向に基づく編集部の定性評価であり、AIによる自動テキスト分析や公式指標ではない。-5(最ハト派)〜+5(最タカ派)。就任間もない委員は実績が少なく、評価の確度が低い点に留意。",
   "frb": [
     {
@@ -65,8 +65,7 @@
       "bio_url": "https://www.federalreserve.gov/aboutthefed/bios/board/cook.htm",
       "photo_url": "https://www.federalreserve.gov/aboutthefed/images/Cook_Lisa_8x10_June_29_22-316_pp_rdax_130x162s.jpg",
       "term": "理事 2038年1月31日まで",
-      "photo": "../img/cook.jpg",
-      "change_note": "2026年11月20日のチリでの講演(FRB公表原稿)で、現行の政策金利は十分高くないとして追加利上げを主張し、待てば後手に回るリスクを指摘した。10月FOMCでの利上げ主張の反対票に続く一貫した引き締め姿勢のため引き上げた。"
+      "photo": "../img/cook.jpg"
     },
     {
       "name_ja": "ジェローム・パウエル",
