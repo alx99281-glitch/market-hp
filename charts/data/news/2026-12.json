@@ -606,6 +606,37 @@
      }
     }
    ]
+  },
+  "us": {
+   "items": [
+    {
+     "title": "序盤の上げが消え主要3指数が下落",
+     "detail": "先物高で始まった後に崩れ、S&P500は-1.15%、ナスダック総合は-1.18%、ダウは-1.01%で終えた。半導体が下げを主導し、SOXは-3.07%。",
+     "direction": "down",
+     "source": {
+      "label": "Investing.com",
+      "url": "https://investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-101-5085935"
+     }
+    },
+    {
+     "title": "銀行株が続落、JPモルガン-2.1%",
+     "detail": "利上げによる景気減速への警戒から銀行株が売られ、JPモルガンは8月の高値から2割近く下げた。地銀株ETF(KRE)は-1.58%。",
+     "direction": "down",
+     "source": {
+      "label": "CP24(AP)",
+      "url": "https://www.cp24.com/news/money/2026/12/14/us-stocks-remain-relatively-steady-following-last-weeks-sell-off/"
+     }
+    },
+    {
+     "title": "オラクルは引け後の決算で時間外に上昇",
+     "detail": "売上は+38%の221億ドル、クラウド売上は+80%と予想を上回り、時間外で上昇。一方でフリーキャッシュフローは-244億ドル、受注残は前期から減少した。",
+     "direction": "up",
+     "source": {
+      "label": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+     }
+    }
+   ]
   }
  }
 }
