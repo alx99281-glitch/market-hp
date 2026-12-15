@@ -8660,5 +8660,81 @@
       }
     ],
     "searched_at": "2026-12-12T00:05:00.200898+00:00"
+  },
+  "us:2026-12-14:correlation:sector_avg": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Fed's Warsh may not be able to avoid the Cook case much longer」「St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation」「India’s retail inflation jumps to 6.17% in November, undershooting forecasts」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Fed's Warsh may not be able to avoid the Cook case much longer",
+        "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html"
+      },
+      {
+        "title": "CNBC Economy: St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+        "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+      },
+      {
+        "title": "CNBC Markets: India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+        "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html"
+      }
+    ],
+    "searched_at": "2026-12-15T03:04:45.515031+00:00"
+  },
+  "us:2026-12-14:sector:Materials": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Basic Materials Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Basic Materials Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-2c2c1f06?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-15T03:04:45.944723+00:00"
+  },
+  "us:2026-12-14:sector:Industrials": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Boeing to cut more than 800 workers in Washington state」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Boeing to cut more than 800 workers in Washington state",
+        "url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html"
+      }
+    ],
+    "searched_at": "2026-12-15T03:04:45.988812+00:00"
+  },
+  "jp:2026-12-14:sector_internal_dispersion:電力・ガス": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「中部電力に不正アクセス 約7万4000人の個人情報漏えいの可能性」",
+    "sources": [
+      {
+        "title": "NHK 経済: 中部電力に不正アクセス 約7万4000人の個人情報漏えいの可能性",
+        "url": "http://www3.nhk.or.jp/news/html/20260804/k10015196091000.html"
+      }
+    ],
+    "searched_at": "2026-12-15T03:05:30.120272+00:00"
+  },
+  "jp:2026-12-14:breadth:advance_pct": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む」「石油元売りに新交付金案 原油の代替調達促す 経産省会合で」「NY外国為替市場 円高ドル安が進む 米雇用統計発表受け」",
+    "sources": [
+      {
+        "title": "NHK 経済: 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199701000.html"
+      },
+      {
+        "title": "NHK 経済: 石油元売りに新交付金案 原油の代替調達促す 経産省会合で",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199711000.html"
+      },
+      {
+        "title": "NHK 経済: NY外国為替市場 円高ドル安が進む 米雇用統計発表受け",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199721000.html"
+      }
+    ],
+    "searched_at": "2026-12-15T03:05:30.132186+00:00"
+  },
+  "jp:2026-12-14:sector:銀行": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「SBI新生銀行 14地銀と協定締結 大型案件融資目指す」",
+    "sources": [
+      {
+        "title": "NHK 経済: SBI新生銀行 14地銀と協定締結 大型案件融資目指す",
+        "url": "http://www3.nhk.or.jp/news/html/20260805/k10015197461000.html"
+      }
+    ],
+    "searched_at": "2026-12-15T03:05:30.364134+00:00"
   }
 }
