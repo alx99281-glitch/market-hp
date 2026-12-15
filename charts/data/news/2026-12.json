@@ -661,6 +661,37 @@
      }
     }
    ]
+  },
+  "us": {
+   "items": [
+    {
+     "title": "エヌビディアが2025年5月以来の安値、主要3指数そろって下落",
+     "detail": "エヌビディアは-3.56%の119.22ドルで10/6の高値から約-50%。S&P500は-1.30%の6,893.46、ダウは-1.62%で年初来マイナスに、ナスダック総合は-0.87%。",
+     "direction": "down",
+     "source": {
+      "label": "AP(KRMG掲載)",
+      "url": "https://krmg.com/2026/12/15/how-major-us-stock-indexes-fared-tuesday-12-15-2026/"
+     }
+    },
+    {
+     "title": "オラクルが決算を受けて約+10%",
+     "detail": "売上+38%、クラウド売上+80%の決算を受けてオラクルは+9.86%。クラウドフレアも+10.27%と、AIサービス関連が逆行高。",
+     "direction": "up",
+     "source": {
+      "label": "CoinCentral",
+      "url": "https://coincentral.com/todays-market-movers-oracle-cloudflare-and-tesla-rise-as-ai-contracts-lift-stocks/"
+     }
+    },
+    {
+     "title": "アンソロピックはロックアップ解除の日に最高値",
+     "detail": "最大3億300万株のロックアップが解除された日に、アンソロピックは+4.88%の129.22ドルで上場来の終値最高を更新。",
+     "direction": "up",
+     "source": {
+      "label": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/anthropic-303m-share-unlock-december-15/"
+     }
+    }
+   ]
   }
  }
 }
