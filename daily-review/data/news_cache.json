@@ -8766,5 +8766,15 @@
       }
     ],
     "searched_at": "2026-12-15T08:17:32.109457+00:00"
+  },
+  "us:2026-12-14:sector:Energy": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+        "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+      }
+    ],
+    "searched_at": "2026-12-15T15:35:52.015674+00:00"
   }
 }
