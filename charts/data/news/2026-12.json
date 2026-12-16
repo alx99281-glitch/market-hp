@@ -725,6 +725,37 @@
      }
     }
    ]
+  },
+  "us": {
+   "items": [
+    {
+     "title": "半導体主導で反発、ダウの連敗は5で止まる",
+     "detail": "エヌビディアとマイクロンが半導体株を押し上げ、S&P500は+1.17%、ナスダック総合は+1.48%(報道)。ダウは+0.43%で5日続いた下げが止まった。",
+     "direction": "up",
+     "source": {
+      "label": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+     }
+    },
+    {
+     "title": "マイクロン急伸、アップルとの85億ドルのメモリ契約",
+     "detail": "アップルとの85億ドルのメモリ供給契約が報じられ、12/17の決算を前にマイクロンが上昇(終値+7.87%)。アップルは軟調だった。",
+     "direction": "up",
+     "source": {
+      "label": "Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-midday-dec-16-markets-muted-micron-gains-6/"
+     }
+    },
+    {
+     "title": "エヌビディアが反発",
+     "detail": "前日に10月の高値から50%超下げていたエヌビディアは約3%反発した(報道、終値+3.41%)。",
+     "direction": "up",
+     "source": {
+      "label": "US News America",
+      "url": "https://usnewsamerica.com/nasdaq-jumps-1-48-percent-to-23448-50-as-chip-stocks-lead-a-us-market-rebound/"
+     }
+    }
+   ]
   }
  }
 }
