@@ -693,5 +693,38 @@
     }
    ]
   }
+ },
+ "2026-12-16": {
+  "jp": {
+   "items": [
+    {
+     "title": "米株安を受け朝方に急落",
+     "detail": "前日の米国市場で主要株価指数が下落した流れを受けて売りが先行し、日経平均は一時1300円超下げて午前は5万7000円を割った。",
+     "direction": "down",
+     "source": {
+      "label": "共同通信(Yahoo!ニュース)",
+      "url": "https://news.yahoo.co.jp/articles/73a5e890740392217e07589d8ab6b0be221f6270"
+     }
+    },
+    {
+     "title": "FRB高官発言で米利上げ観測が強まる",
+     "detail": "FRB高官の発言で米利上げ観測が強まったことが前日の米株安の要因とされ、日本株の重しになった。",
+     "direction": "down",
+     "source": {
+      "label": "共同通信(Yahoo!ニュース)",
+      "url": "https://news.yahoo.co.jp/articles/73a5e890740392217e07589d8ab6b0be221f6270"
+     }
+    },
+    {
+     "title": "後場に下げ幅縮小、主力株が下支え",
+     "detail": "後場は前引けから500円超戻して5万8000円台を回復。ソフトバンクグループと東京エレクトロンで日経平均を約355円押し上げ、終値は165円安(-0.28%)にとどまった。",
+     "direction": "up",
+     "source": {
+      "label": "ザイFX!",
+      "url": "https://zai.diamond.jp/articles/-/500865"
+     }
+    }
+   ]
+  }
  }
 }
