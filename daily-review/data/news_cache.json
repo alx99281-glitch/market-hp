@@ -8776,5 +8776,23 @@
       }
     ],
     "searched_at": "2026-12-15T15:35:52.015674+00:00"
+  },
+  "us:2026-12-15:correlation:sector_avg": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「New York Fed President Williams points to more rate hikes, cites AI's impact」「How falling oil prices can take pressure off the Fed and help stocks」「IRS staffing shortages limit in-person help for taxpayers, federal watchdog says」",
+    "sources": [
+      {
+        "title": "CNBC Economy: New York Fed President Williams points to more rate hikes, cites AI's impact",
+        "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+      },
+      {
+        "title": "CNBC Economy: How falling oil prices can take pressure off the Fed and help stocks",
+        "url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html"
+      },
+      {
+        "title": "CNBC Economy: IRS staffing shortages limit in-person help for taxpayers, federal watchdog says",
+        "url": "https://www.cnbc.com/2026/12/15/irs-taxpayer-assistance-centers-staffing-shortages.html"
+      }
+    ],
+    "searched_at": "2026-12-16T02:45:28.028050+00:00"
   }
 }
