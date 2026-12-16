@@ -8904,5 +8904,57 @@
       }
     ],
     "searched_at": "2026-12-16T09:35:43.903028+00:00"
+  },
+  "us:2026-12-15:sector:Consumer Discretionary": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete」「New York Fed President Williams points to more rate hikes, cites AI's impact」「India’s retail inflation jumps to 6.17% in November, undershooting forecasts」",
+    "sources": [
+      {
+        "title": "CNBC Economy: House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
+        "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html"
+      },
+      {
+        "title": "CNBC Economy: New York Fed President Williams points to more rate hikes, cites AI's impact",
+        "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+      },
+      {
+        "title": "CNBC Markets: India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+        "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html"
+      }
+    ],
+    "searched_at": "2026-12-16T17:44:31.483730+00:00"
+  },
+  "us:2026-12-15:sector:Materials": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Basic Materials Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Basic Materials Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-082aa68a?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-16T17:44:31.926133+00:00"
+  },
+  "us:2026-12-15:sector:Utilities": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Energy & Utilities Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Energy & Utilities Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-b1bc0a17?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-16T17:44:31.908210+00:00"
+  },
+  "us:2026-12-15:sector:Energy": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%」「Energy & Utilities Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "CNBC Markets: Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+        "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+      },
+      {
+        "title": "WSJ Markets: Energy & Utilities Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-b1bc0a17?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-16T17:44:31.948908+00:00"
   }
 }
