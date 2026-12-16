@@ -8794,5 +8794,115 @@
       }
     ],
     "searched_at": "2026-12-16T02:45:28.028050+00:00"
+  },
+  "us:2026-12-15:breadth:advance_pct": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand」「New York Fed President Williams points to more rate hikes, cites AI's impact」「How falling oil prices can take pressure off the Fed and help stocks」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
+        "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html"
+      },
+      {
+        "title": "CNBC Economy: New York Fed President Williams points to more rate hikes, cites AI's impact",
+        "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+      },
+      {
+        "title": "CNBC Economy: How falling oil prices can take pressure off the Fed and help stocks",
+        "url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html"
+      }
+    ],
+    "searched_at": "2026-12-16T09:35:07.921517+00:00"
+  },
+  "us:2026-12-15:sector:Industrials": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand」「New York Fed President Williams points to more rate hikes, cites AI's impact」「How falling oil prices can take pressure off the Fed and help stocks」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
+        "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html"
+      },
+      {
+        "title": "CNBC Economy: New York Fed President Williams points to more rate hikes, cites AI's impact",
+        "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+      },
+      {
+        "title": "CNBC Economy: How falling oil prices can take pressure off the Fed and help stocks",
+        "url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html"
+      }
+    ],
+    "searched_at": "2026-12-16T09:35:07.932819+00:00"
+  },
+  "jp:2026-12-16:sector:小売": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「イオンモール熊本 “LPガス爆発の可能性高い”経産省など調査」「イオン 7人死亡の大規模な爆発を受け 事故調査委員会を設置へ」「イオンモール爆発 雑貨店の指示で2人戻り犠牲に 遺族に謝罪」",
+    "sources": [
+      {
+        "title": "NHK 経済: イオンモール熊本 “LPガス爆発の可能性高い”経産省など調査",
+        "url": "http://www3.nhk.or.jp/news/html/20260805/k10015197391000.html"
+      },
+      {
+        "title": "NHK 経済: イオン 7人死亡の大規模な爆発を受け 事故調査委員会を設置へ",
+        "url": "http://www3.nhk.or.jp/news/html/20260805/k10015197331000.html"
+      },
+      {
+        "title": "NHK 経済: イオンモール爆発 雑貨店の指示で2人戻り犠牲に 遺族に謝罪",
+        "url": "http://www3.nhk.or.jp/news/html/20260803/k10015194801000.html"
+      }
+    ],
+    "searched_at": "2026-12-16T09:35:43.883068+00:00"
+  },
+  "jp:2026-12-16:sector:医薬品": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む」「石油元売りに新交付金案 原油の代替調達促す 経産省会合で」「NY外国為替市場 円高ドル安が進む 米雇用統計発表受け」",
+    "sources": [
+      {
+        "title": "NHK 経済: 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199701000.html"
+      },
+      {
+        "title": "NHK 経済: 石油元売りに新交付金案 原油の代替調達促す 経産省会合で",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199711000.html"
+      },
+      {
+        "title": "NHK 経済: NY外国為替市場 円高ドル安が進む 米雇用統計発表受け",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199721000.html"
+      }
+    ],
+    "searched_at": "2026-12-16T09:35:43.693033+00:00"
+  },
+  "jp:2026-12-16:sector:自動車・輸送機": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む」「石油元売りに新交付金案 原油の代替調達促す 経産省会合で」「NY外国為替市場 円高ドル安が進む 米雇用統計発表受け」",
+    "sources": [
+      {
+        "title": "NHK 経済: 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199701000.html"
+      },
+      {
+        "title": "NHK 経済: 石油元売りに新交付金案 原油の代替調達促す 経産省会合で",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199711000.html"
+      },
+      {
+        "title": "NHK 経済: NY外国為替市場 円高ドル安が進む 米雇用統計発表受け",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199721000.html"
+      }
+    ],
+    "searched_at": "2026-12-16T09:35:43.704263+00:00"
+  },
+  "jp:2026-12-16:sector:電機・精密": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「シャープ イラン情勢と円安で業績予想を下方修正」",
+    "sources": [
+      {
+        "title": "NHK 経済: シャープ イラン情勢と円安で業績予想を下方修正",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199531000.html"
+      }
+    ],
+    "searched_at": "2026-12-16T09:35:43.852308+00:00"
+  },
+  "jp:2026-12-16:sector:情報通信・サービスその他": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「ソフトバンクグループ 17％余の減益 4-6月期決算」",
+    "sources": [
+      {
+        "title": "NHK 経済: ソフトバンクグループ 17％余の減益 4-6月期決算",
+        "url": "http://www3.nhk.or.jp/news/html/20260806/k10015198231000.html"
+      }
+    ],
+    "searched_at": "2026-12-16T09:35:43.903028+00:00"
   }
 }
