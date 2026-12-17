@@ -771,6 +771,37 @@
      }
     }
    ]
+  },
+  "us": {
+   "items": [
+    {
+     "title": "エヌビディア+11.75%、半導体主導で急反発",
+     "detail": "アンソロピックが約170億ドルの借入でエヌビディアのチップを購入する協議が報じられ、エヌビディアが急伸。SOXも大幅高となり、S&P500は+3.19%、ナスダック総合は+4.14%で引けた。",
+     "direction": "up",
+     "source": {
+      "label": "Bloomberg(報道)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic"
+     }
+    },
+    {
+     "title": "上昇は大型株に集中、等加重は約半分",
+     "detail": "等加重S&P500(RSP)は+1.73%と、時価総額加重の約半分の上昇にとどまった。直前2日はAI投資の資金繰りへの懸念で下げていた。",
+     "direction": "up",
+     "source": {
+      "label": "The Company Chronicle(報道)",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
+     }
+    },
+    {
+     "title": "失業保険申請が低水準、米金利は上昇",
+     "detail": "新規失業保険申請件数が57年超ぶりの低水準に戻ったと報じられ、米10年金利は5%近くに上昇。引け後のマイクロンは予想を上回る決算でも時間外で下落した。",
+     "direction": "flat",
+     "source": {
+      "label": "Investing.com(報道)",
+      "url": "https://za.investing.com/news/stock-market-news/micron-shares-slip-5-despite-record-quarter-strong-outlook-4634615"
+     }
+    }
+   ]
   }
  }
 }
