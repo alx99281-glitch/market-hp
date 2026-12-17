@@ -8974,5 +8974,215 @@
       }
     ],
     "searched_at": "2026-12-17T01:53:30.443209+00:00"
+  },
+  "us:2026-12-16:factor:Quality": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids」「Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement」「European Central Bank follows Fed with rate hike after surprise UK hold」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+        "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
+      },
+      {
+        "title": "CNBC Economy: Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+        "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html"
+      },
+      {
+        "title": "CNBC Economy: European Central Bank follows Fed with rate hike after surprise UK hold",
+        "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+      }
+    ],
+    "searched_at": "2026-12-17T13:56:54.323789+00:00"
+  },
+  "us:2026-12-16:sector:Information Technology": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids」「Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement」「European Central Bank follows Fed with rate hike after surprise UK hold」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+        "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
+      },
+      {
+        "title": "CNBC Economy: Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+        "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html"
+      },
+      {
+        "title": "CNBC Economy: European Central Bank follows Fed with rate hike after surprise UK hold",
+        "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+      }
+    ],
+    "searched_at": "2026-12-17T13:56:54.335995+00:00"
+  },
+  "us:2026-12-16:factor:Volatility": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids」「Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement」「European Central Bank follows Fed with rate hike after surprise UK hold」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+        "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
+      },
+      {
+        "title": "CNBC Economy: Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+        "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html"
+      },
+      {
+        "title": "CNBC Economy: European Central Bank follows Fed with rate hike after surprise UK hold",
+        "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+      }
+    ],
+    "searched_at": "2026-12-17T13:56:54.345634+00:00"
+  },
+  "us:2026-12-16:factor:Growth": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids」「Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement」「European Central Bank follows Fed with rate hike after surprise UK hold」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+        "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
+      },
+      {
+        "title": "CNBC Economy: Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+        "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html"
+      },
+      {
+        "title": "CNBC Economy: European Central Bank follows Fed with rate hike after surprise UK hold",
+        "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+      }
+    ],
+    "searched_at": "2026-12-17T13:56:54.355672+00:00"
+  },
+  "us:2026-12-16:sector:Energy": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market」「Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%」",
+    "sources": [
+      {
+        "title": "CNBC Economy: ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+        "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html"
+      },
+      {
+        "title": "CNBC Markets: Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+        "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+      }
+    ],
+    "searched_at": "2026-12-17T13:56:54.685848+00:00"
+  },
+  "us:2026-12-16:sector:Materials": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Basic Materials Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Basic Materials Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-311b6827?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-17T13:56:54.705121+00:00"
+  },
+  "jp:2026-12-17:factor:Size": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「ECBが0.25%利上げ決定 今年3回目」「米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む」「石油元売りに新交付金案 原油の代替調達促す 経産省会合で」",
+    "sources": [
+      {
+        "title": "Yahoo!ニュース 経済: ECBが0.25%利上げ決定 今年3回目",
+        "url": "https://news.yahoo.co.jp/pickup/6606618?source=rss"
+      },
+      {
+        "title": "NHK 経済: 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199701000.html"
+      },
+      {
+        "title": "NHK 経済: 石油元売りに新交付金案 原油の代替調達促す 経産省会合で",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199711000.html"
+      }
+    ],
+    "searched_at": "2026-12-17T13:57:34.568200+00:00"
+  },
+  "jp:2026-12-17:factor:Quality": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「ECBが0.25%利上げ決定 今年3回目」「米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む」「石油元売りに新交付金案 原油の代替調達促す 経産省会合で」",
+    "sources": [
+      {
+        "title": "Yahoo!ニュース 経済: ECBが0.25%利上げ決定 今年3回目",
+        "url": "https://news.yahoo.co.jp/pickup/6606618?source=rss"
+      },
+      {
+        "title": "NHK 経済: 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199701000.html"
+      },
+      {
+        "title": "NHK 経済: 石油元売りに新交付金案 原油の代替調達促す 経産省会合で",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199711000.html"
+      }
+    ],
+    "searched_at": "2026-12-17T13:57:34.578849+00:00"
+  },
+  "jp:2026-12-17:factor:Value": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「ECBが0.25%利上げ決定 今年3回目」「米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む」「石油元売りに新交付金案 原油の代替調達促す 経産省会合で」",
+    "sources": [
+      {
+        "title": "Yahoo!ニュース 経済: ECBが0.25%利上げ決定 今年3回目",
+        "url": "https://news.yahoo.co.jp/pickup/6606618?source=rss"
+      },
+      {
+        "title": "NHK 経済: 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199701000.html"
+      },
+      {
+        "title": "NHK 経済: 石油元売りに新交付金案 原油の代替調達促す 経産省会合で",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199711000.html"
+      }
+    ],
+    "searched_at": "2026-12-17T13:57:34.657626+00:00"
+  },
+  "jp:2026-12-17:sector:電機・精密": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「ECBが0.25%利上げ決定 今年3回目」「米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む」「石油元売りに新交付金案 原油の代替調達促す 経産省会合で」",
+    "sources": [
+      {
+        "title": "Yahoo!ニュース 経済: ECBが0.25%利上げ決定 今年3回目",
+        "url": "https://news.yahoo.co.jp/pickup/6606618?source=rss"
+      },
+      {
+        "title": "NHK 経済: 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199701000.html"
+      },
+      {
+        "title": "NHK 経済: 石油元売りに新交付金案 原油の代替調達促す 経産省会合で",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199711000.html"
+      }
+    ],
+    "searched_at": "2026-12-17T13:57:34.673451+00:00"
+  },
+  "jp:2026-12-17:sector_internal_dispersion:小売": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「ECBが0.25%利上げ決定 今年3回目」「米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む」「石油元売りに新交付金案 原油の代替調達促す 経産省会合で」",
+    "sources": [
+      {
+        "title": "Yahoo!ニュース 経済: ECBが0.25%利上げ決定 今年3回目",
+        "url": "https://news.yahoo.co.jp/pickup/6606618?source=rss"
+      },
+      {
+        "title": "NHK 経済: 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199701000.html"
+      },
+      {
+        "title": "NHK 経済: 石油元売りに新交付金案 原油の代替調達促す 経産省会合で",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199711000.html"
+      }
+    ],
+    "searched_at": "2026-12-17T13:57:34.686286+00:00"
+  },
+  "jp:2026-12-17:sector:情報通信・サービスその他": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「ソフトバンクグループ 17％余の減益 4-6月期決算」",
+    "sources": [
+      {
+        "title": "NHK 経済: ソフトバンクグループ 17％余の減益 4-6月期決算",
+        "url": "http://www3.nhk.or.jp/news/html/20260806/k10015198231000.html"
+      }
+    ],
+    "searched_at": "2026-12-17T13:57:34.850595+00:00"
+  },
+  "jp:2026-12-17:sector:食品": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「農林水産物 食品の輸出額 上半期2年連続で過去最高に」「【きょうのおはBiz 8月4日(火)】広がる食品ロス削減アプリ」",
+    "sources": [
+      {
+        "title": "NHK 経済: 農林水産物 食品の輸出額 上半期2年連続で過去最高に",
+        "url": "http://www3.nhk.or.jp/news/html/20260804/k10015195821000.html"
+      },
+      {
+        "title": "NHK 経済: 【きょうのおはBiz 8月4日(火)】広がる食品ロス削減アプリ",
+        "url": "http://www3.nhk.or.jp/news/html/20260804/k10015195571000.html"
+      }
+    ],
+    "searched_at": "2026-12-17T13:57:34.876237+00:00"
   }
 }
