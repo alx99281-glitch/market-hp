@@ -8956,5 +8956,23 @@
       }
     ],
     "searched_at": "2026-12-16T17:44:31.948908+00:00"
+  },
+  "us:2026-12-16:correlation:sector_avg": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Europe’s major central banks poised to follow the Fed with year-end rate hikes」「Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement」「India’s retail inflation jumps to 6.17% in November, undershooting forecasts」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+        "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+      },
+      {
+        "title": "CNBC Economy: Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+        "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html"
+      },
+      {
+        "title": "CNBC Markets: India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+        "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html"
+      }
+    ],
+    "searched_at": "2026-12-17T01:53:30.443209+00:00"
   }
 }
