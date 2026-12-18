@@ -835,6 +835,37 @@
      }
     }
    ]
+  },
+  "us": {
+   "items": [
+    {
+     "title": "マイクロンは好決算でも-6.2%、メモリ株が軒並み安",
+     "detail": "予想を上回る決算と上方修正にもかかわらず、次の四半期の売上見通しの下限が市場予想をやや下回ったことなどが嫌気され、マイクロンは806.37ドルに下落。サンディスクなどメモリ株も下げた一方、SOXはほぼ横ばいだった。",
+     "direction": "down",
+     "source": {
+      "label": "JBizNews(報道)",
+      "url": "https://jbiznews.com/dow-gains-601-points-as-wall-street-erases-weekly-losses/"
+     }
+    },
+    {
+     "title": "サイバーセキュリティ株が急伸、BofAが買い推奨を再開",
+     "detail": "クラウドストライク、パロアルト、フォーティネットなどが大幅高。BofAの買い推奨の再開、ハッキング被害の多発、耐量子暗号の報道が材料とされた。",
+     "direction": "up",
+     "source": {
+      "label": "GuruFocus(報道)",
+      "url": "https://www.gurufocus.com/news/9264314/why-fortinet-ftnt-stock-is-up-today-cybersecurity-rally-on-bofa-buy-ratings"
+     }
+    },
+    {
+     "title": "主要3指数が3日続伸、満期日にナスダック100入れ替えの売買",
+     "detail": "S&P500は+1.46%の7,301.33で3日続伸し、週間でも上昇。四半期の先物・オプション同時満期で、12/21のナスダック100入れ替えを前にアンソロピックが大幅高となった。",
+     "direction": "up",
+     "source": {
+      "label": "Yahoo Finance(報道)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
+     }
+    }
+   ]
   }
  }
 }
