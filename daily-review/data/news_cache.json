@@ -9184,5 +9184,107 @@
       }
     ],
     "searched_at": "2026-12-17T13:57:34.876237+00:00"
+  },
+  "us:2026-12-17:sector:Information Technology": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Nvidia options did something interesting during Lutnick's testimony」「See How Much Nvidia Stock Is Held by Members of Congress」「New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Nvidia options did something interesting during Lutnick's testimony",
+        "url": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html"
+      },
+      {
+        "title": "WSJ Markets: See How Much Nvidia Stock Is Held by Members of Congress",
+        "url": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main"
+      },
+      {
+        "title": "WSJ Markets: New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings",
+        "url": "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-18T00:54:26.466651+00:00"
+  },
+  "us:2026-12-17:correlation:sector_avg": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Japan core inflation surges to highest in a year as markets brace for BOJ decision」「Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids」「Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+        "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+      },
+      {
+        "title": "CNBC Economy: Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+        "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
+      },
+      {
+        "title": "CNBC Economy: Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+        "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
+      }
+    ],
+    "searched_at": "2026-12-18T00:54:26.221437+00:00"
+  },
+  "us:2026-12-17:factor:Size": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Japan core inflation surges to highest in a year as markets brace for BOJ decision」「Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids」「Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+        "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+      },
+      {
+        "title": "CNBC Economy: Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+        "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
+      },
+      {
+        "title": "CNBC Economy: Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+        "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
+      }
+    ],
+    "searched_at": "2026-12-18T00:54:26.228673+00:00"
+  },
+  "us:2026-12-17:breadth:advance_pct": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Japan core inflation surges to highest in a year as markets brace for BOJ decision」「Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids」「Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+        "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+      },
+      {
+        "title": "CNBC Economy: Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+        "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
+      },
+      {
+        "title": "CNBC Economy: Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+        "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
+      }
+    ],
+    "searched_at": "2026-12-18T00:54:26.236341+00:00"
+  },
+  "us:2026-12-17:sector:Energy": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%」",
+    "sources": [
+      {
+        "title": "CNBC Markets: Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+        "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+      }
+    ],
+    "searched_at": "2026-12-18T00:54:26.490178+00:00"
+  },
+  "us:2026-12-17:sector:Materials": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Basic Materials Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Basic Materials Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-311b6827?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-18T00:54:26.510155+00:00"
+  },
+  "us:2026-12-17:sector:Consumer Discretionary": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「NYC Council passes delivery bill that targets Amazon’s package network」",
+    "sources": [
+      {
+        "title": "CNBC Economy: NYC Council passes delivery bill that targets Amazon’s package network",
+        "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html"
+      }
+    ],
+    "searched_at": "2026-12-18T00:54:26.528136+00:00"
   }
 }
