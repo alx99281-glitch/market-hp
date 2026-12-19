@@ -9380,5 +9380,87 @@
       }
     ],
     "searched_at": "2026-12-18T13:34:24.813889+00:00"
+  },
+  "us:2026-12-18:sector:Communication Services": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?」「New York Fed President Williams says AI-driven inflation likely will require higher interest rates」「Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz」",
+    "sources": [
+      {
+        "title": "CNBC Economy: The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+        "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
+      },
+      {
+        "title": "CNBC Economy: New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+        "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+      },
+      {
+        "title": "CNBC Economy: Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+        "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+      }
+    ],
+    "searched_at": "2026-12-19T00:49:37.405303+00:00"
+  },
+  "us:2026-12-18:correlation:sector_avg": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?」「New York Fed President Williams says AI-driven inflation likely will require higher interest rates」「Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz」",
+    "sources": [
+      {
+        "title": "CNBC Economy: The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+        "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
+      },
+      {
+        "title": "CNBC Economy: New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+        "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+      },
+      {
+        "title": "CNBC Economy: Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+        "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+      }
+    ],
+    "searched_at": "2026-12-19T00:49:37.416472+00:00"
+  },
+  "us:2026-12-18:sector_internal_dispersion:Financials": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?」「New York Fed President Williams says AI-driven inflation likely will require higher interest rates」「Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz」",
+    "sources": [
+      {
+        "title": "CNBC Economy: The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+        "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
+      },
+      {
+        "title": "CNBC Economy: New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+        "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+      },
+      {
+        "title": "CNBC Economy: Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+        "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+      }
+    ],
+    "searched_at": "2026-12-19T00:49:37.427914+00:00"
+  },
+  "us:2026-12-18:breadth:advance_pct": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?」「New York Fed President Williams says AI-driven inflation likely will require higher interest rates」「Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz」",
+    "sources": [
+      {
+        "title": "CNBC Economy: The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+        "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
+      },
+      {
+        "title": "CNBC Economy: New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+        "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+      },
+      {
+        "title": "CNBC Economy: Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+        "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+      }
+    ],
+    "searched_at": "2026-12-19T00:49:37.438253+00:00"
+  },
+  "us:2026-12-18:sector:Materials": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Basic Materials Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Basic Materials Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-311b6827?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-19T00:49:37.767069+00:00"
   }
 }
