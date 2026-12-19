@@ -1,0 +1,63 @@
+{
+ "generated_at": "2026-12-19T01:00+00:00",
+ "last_date": {
+  "^GSPC": "2026-12-18",
+  "^N225": "2026-12-17"
+ },
+ "daily_tickers": 213,
+ "missing_daily": [
+  "CC=F",
+  "EGPT",
+  "FM",
+  "GXG",
+  "LBS=F"
+ ],
+ "intraday_tickers": 5,
+ "fundamentals_tickers": 23,
+ "fred_last_date": {
+  "BAMLC0A0CM": "2026-12-17",
+  "BAMLH0A0HYM2": "2026-12-17",
+  "CPIAUCSL": "2026-11-01",
+  "CPILFESL": "2026-11-01",
+  "DCOILWTICO": "2026-12-15",
+  "DGS2": "2026-12-17",
+  "DTWEXBGS": "2026-12-11",
+  "MICH": "2026-11-01",
+  "MORTGAGE30US": "2026-12-17",
+  "NFCI": "2026-12-11",
+  "STLFSI4": "2026-12-11",
+  "T10Y2Y": "2026-12-18",
+  "T10YIE": "2026-12-18",
+  "UNRATE": "2026-11-01",
+  "WTREGEN": "2026-12-16"
+ },
+ "missing_fred": [
+  "ANFCI",
+  "BAMLH0A3HYC",
+  "BSCICP03USM665S",
+  "CCSA",
+  "CSCICP03USM665S",
+  "DFII10",
+  "DRCCLACBS",
+  "EMVMACROBUS",
+  "HOUST",
+  "ICSA",
+  "INDPRO",
+  "IRLTLT01JPM156N",
+  "JTSJOL",
+  "OVXCLS",
+  "PAYEMS",
+  "PCEPILFE",
+  "PERMIT",
+  "RRPONTSYD",
+  "RSAFS",
+  "SAHMREALTIME",
+  "T10Y3M",
+  "T5YIFR",
+  "TOTALSL",
+  "UMCSENT",
+  "USEPUINDXD",
+  "VIXCLS",
+  "WALCL"
+ ]
+}
