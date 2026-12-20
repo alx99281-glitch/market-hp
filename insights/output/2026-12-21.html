@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>分析の視点 2026-12-21</title><style>
+:root { --bg:#0d1117; --panel:#161b22; --panel2:#21262c; --border:#30363d; --text:#e6edf3;
+  --muted:#8b949e; --accent:#58a6ff; --ok:#3fb950; --warn:#d29922; --bad:#f85149; --watch:#a371f7; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); line-height:1.65;
+  font-family:-apple-system,"Segoe UI","Hiragino Sans","Yu Gothic",sans-serif; }
+.wrap { max-width:1120px; margin:0 auto; padding:24px 20px 56px; }
+.top { display:flex; justify-content:space-between; gap:12px; align-items:center; color:var(--muted); font-size:.8rem; }
+select { background:var(--panel2); color:var(--text); border:1px solid var(--border); border-radius:5px; padding:4px 8px; }
+h1 { font-size:1.5rem; line-height:1.35; margin:10px 0 8px; }
+.lead { color:var(--muted); max-width:820px; margin:0 0 18px; }
+.snap { display:grid; grid-template-columns:repeat(auto-fit,minmax(135px,1fr)); gap:8px; margin-bottom:18px; }
+.snap div { background:var(--panel); border:1px solid var(--border); border-radius:8px; padding:8px 12px; }
+.snap span { display:block; color:var(--muted); font-size:.72rem; }
+.snap b { font-size:1rem; font-variant-numeric:tabular-nums; }
+.filters { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:16px; }
+.filters button { background:var(--panel2); border:1px solid var(--border); color:var(--text);
+  padding:5px 12px; border-radius:5px; cursor:pointer; font-size:.8rem; }
+.filters button.active { background:var(--accent); color:#04101f; border-color:var(--accent); font-weight:600; }
+.grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; align-items:start; }
+.card { background:var(--panel); border:1px solid var(--border); border-radius:10px; padding:16px 18px; min-width:0; }
+.meta { display:flex; justify-content:space-between; gap:8px; font-size:.75rem; color:var(--muted); }
+.badge { font-weight:600; }
+.ok { color:var(--ok); } .warn { color:var(--warn); } .bad { color:var(--bad); } .watch { color:var(--watch); }
+h2 { font-size:1.08rem; line-height:1.4; margin:6px 0 8px; }
+h3 { font-size:.74rem; color:var(--muted); margin:12px 0 2px; font-weight:600; }
+p { margin:0; font-size:.88rem; } ul { margin:0; padding-left:1.1em; font-size:.84rem; } li { margin:2px 0; }
+.post { background:var(--panel2); border-left:3px solid var(--accent); padding:7px 10px; border-radius:0 5px 5px 0; }
+.scroll { overflow-x:auto; margin-top:10px; }
+table { width:100%; border-collapse:collapse; font-size:.8rem; font-variant-numeric:tabular-nums; }
+caption { text-align:left; color:var(--muted); font-size:.74rem; padding-bottom:4px; }
+th,td { padding:4px 8px; border-bottom:1px solid var(--border); text-align:right; white-space:nowrap; }
+th:first-child,td:first-child { text-align:left; } th { color:var(--muted); font-weight:500; }
+.note { color:var(--muted); font-size:.74rem; margin-top:4px; }
+.src { margin-top:12px; font-size:.74rem; color:var(--muted); }
+a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+.section { font-size:1.15rem; margin:30px 0 10px; }
+.x { background:var(--panel); border:1px solid var(--border); border-radius:8px; padding:10px 14px; margin-bottom:8px; }
+.x p + p { color:var(--muted); font-size:.82rem; }
+.method { color:var(--muted); font-size:.76rem; margin-top:26px; border-top:1px solid var(--border); padding-top:12px; }
+.moves { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:10px; }
+.move { background:var(--panel); border:1px solid var(--border); border-radius:10px; padding:12px 14px; min-width:0; }
+.move .grp { color:var(--muted); font-size:.7rem; }
+.move h4 { margin:2px 0 0; font-size:.95rem; }
+.move .big { font-size:1.25rem; font-weight:700; font-variant-numeric:tabular-nums; }
+.move .since { font-size:.76rem; color:var(--warn); }
+.move svg { display:block; width:100%; height:56px; margin:6px 0 4px; }
+.move .axis { display:flex; justify-content:space-between; color:var(--muted); font-size:.66rem; }
+.move p { font-size:.8rem; margin-top:6px; }
+.up { color:var(--ok); } .down { color:var(--bad); }
+.inv-sum { background:var(--panel); border:1px solid var(--border); border-radius:10px; padding:12px 16px; margin-bottom:10px; }
+.inv-sum p { font-size:.86rem; }
+.stance { font-weight:600; white-space:nowrap; }
+.s-bull { color:var(--ok); } .s-bear { color:var(--bad); } .s-neu { color:var(--muted); } .s-mix { color:var(--warn); }
+td.wrap { white-space:normal; text-align:left; min-width:220px; }
+table.left th, table.left td { text-align:left; vertical-align:top; }
+table.left td { white-space:normal; }
+.move .axis span:nth-child(2) { text-align:center; }
+.secnav { position:sticky; top:0; z-index:5; display:flex; flex-wrap:wrap; gap:6px; padding:8px 0; margin:0 0 14px;
+  background:var(--bg); border-bottom:1px solid var(--border); }
+.secnav a { background:var(--panel2); border:1px solid var(--border); color:var(--text); padding:5px 12px; border-radius:999px; font-size:.8rem; }
+.secnav a:hover { border-color:var(--accent); text-decoration:none; }
+.secnav a b { color:var(--muted); font-weight:500; margin-left:4px; }
+[id^="sec-"] { scroll-margin-top:56px; }
+.mtiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:8px; margin-bottom:10px; }
+.mtiles div { background:var(--panel); border:1px solid var(--border); border-radius:8px; padding:8px 12px; }
+.mtiles span { display:block; color:var(--muted); font-size:.72rem; } .mtiles b { font-size:1.05rem; font-variant-numeric:tabular-nums; }
+.mtiles i { display:block; font-style:normal; font-size:.72rem; color:var(--muted); }
+.mchart { background:var(--panel); border:1px solid var(--border); border-radius:8px; padding:10px 14px; margin-bottom:10px; }
+.mchart svg { display:block; width:100%; height:90px; } .mchart .axis { display:flex; justify-content:space-between; color:var(--muted); font-size:.68rem; }
+.pos { color:var(--ok); } .neg { color:var(--bad); }
+@media (max-width:760px) { .grid { grid-template-columns:minmax(0,1fr); } .wrap { padding:16px 16px 40px; } }
+</style></head>
+<body><div class="wrap">
+<div class="top"><span>分析の視点 ・ 週末版。株価・金利・為替・商品は2026-12-18(金)NY引けまで(12/18 22:18 UTC反映の取得データ。為替・先物は取得時点の値)。FOMC・日銀・PCEの日程と内容、ホルムズ海峡のタンカー数は報道・投稿の値</span>
+<select aria-label="号を選択" onchange="location.href=this.value"><option value="2026-12-21.html" selected>2026-12-21</option><option value="2026-12-19.html">2026-12-19</option><option value="2026-12-18.html">2026-12-18</option><option value="2026-12-17.html">2026-12-17</option><option value="2026-12-16.html">2026-12-16</option><option value="2026-12-15.html">2026-12-15</option><option value="2026-12-14.html">2026-12-14</option><option value="2026-12-12.html">2026-12-12</option><option value="2026-12-11.html">2026-12-11</option><option value="2026-12-10.html">2026-12-10</option><option value="2026-12-09.html">2026-12-09</option><option value="2026-12-08.html">2026-12-08</option><option value="2026-12-07.html">2026-12-07</option><option value="2026-12-05.html">2026-12-05</option><option value="2026-12-04.html">2026-12-04</option><option value="2026-12-03.html">2026-12-03</option><option value="2026-12-02.html">2026-12-02</option><option value="2026-12-01.html">2026-12-01</option><option value="2026-11-30.html">2026-11-30</option><option value="2026-11-28.html">2026-11-28</option><option value="2026-11-27.html">2026-11-27</option><option value="2026-11-26.html">2026-11-26</option><option value="2026-11-25.html">2026-11-25</option><option value="2026-11-24.html">2026-11-24</option><option value="2026-11-23.html">2026-11-23</option><option value="2026-11-21.html">2026-11-21</option><option value="2026-11-20.html">2026-11-20</option><option value="2026-11-19.html">2026-11-19</option><option value="2026-11-18.html">2026-11-18</option><option value="2026-11-16.html">2026-11-16</option><option value="2026-11-14.html">2026-11-14</option><option value="2026-11-13.html">2026-11-13</option><option value="2026-11-11.html">2026-11-11</option><option value="2026-11-08.html">2026-11-08</option><option value="2026-11-06.html">2026-11-06</option><option value="2026-11-05.html">2026-11-05</option><option value="2026-11-04.html">2026-11-04</option><option value="2026-11-03.html">2026-11-03</option><option value="2026-10-31.html">2026-10-31</option></select></div>
+<h1>週末版: クリスマス短縮週はPCE(12/23)が焦点。S&amp;P500は10/6高値から-6.62%で年末へ。12/18時点で高値から-5%以上下だった9年は、年末年始の「サンタ期間」7回上(n=9)。10年債4.98%でも株と金利の相関は3か月で-0.37→+0.40に反転。日銀の利上げ後、ドル円は過去6回中4回で20日後に円安</h1><p class="lead">米国は12/24(木)が短縮取引、12/25(金)が休場の短縮週で、12/23(水)の11月のPCE物価指数が主な材料です(報道)。FRBは12/9に4.00〜4.25%へ利上げし、2027年も利上げを示唆(報道)。日銀も12/18に1.50%へ利上げしました(報道)。週末に大きな新材料は見つからず、Xでは「年末ラリーは来るか」「10年債5%」「ホルムズのタンカー減少」が話題でした。金曜までのデータで、年末の季節性、PCE前の株と金利の関係、日銀利上げ後のドル円、原油を確かめました。</p>
+<nav class="secnav" aria-label="セクション"><a href="#sec-cards">分析の視点<b>4</b></a><a href="#sec-x">Xで拾った論点<b>6</b></a></nav>
+<div class="snap"><div><span>S&amp;P500 / ダウ(12/18金)</span><b>7,301.33 (+1.46%) / 49,574.63 (+1.23%)</b></div><div><span>ナスダック100 / SOX</span><b>27,826.76 (+1.53%) / 10,194.41 (+0.14%)</b></div><div><span>S&amp;P500 週間 / 月初来 / 年初来</span><b>+3.33% / -0.59% / +6.66%</b></div><div><span>等加重RSP / ラッセル2000</span><b>+1.16% / +0.72%</b></div><div><span>マイクロン / エヌビディア</span><b>806.37ドル (-6.22%) / 141.22ドル (+2.50%)</b></div><div><span>アンソロピック</span><b>155.07ドル (+12.78%)</b></div><div><span>VIX / VIX÷VIX3M</span><b>17.39 (-14.67%) / 0.86</b></div><div><span>米10年 / 米30年 / 米3か月</span><b>4.979% (+0.8bp) / 5.372% (+0.8bp) / 4.29% (+1.0bp)</b></div><div><span>ドル円 / ドル指数</span><b>161.50円(日足終値) / 106.44 (+0.37%)</b></div><div><span>WTI / ブレント</span><b>81.05ドル (-0.56%) / 88.23ドル (-1.59%)</b></div><div><span>金 / ビットコイン</span><b>3,675.1ドル (-1.59%) / 45,919ドル (+2.56%、取得時点)</b></div><div><span>CME日経平均先物</span><b>61,495円 (+0.42%、取得時点)</b></div></div>
+<div class="filters" id="sec-cards"><button class="active" data-t="all">すべて</button><button data-t="季節性">季節性</button><button data-t="クロスアセット・金利">クロスアセット・金利</button><button data-t="政策・為替">政策・為替</button><button data-t="地政学・商品">地政学・商品</button></div>
+<div class="grid"><article class="card" data-t="季節性">
+<div class="meta"><span>季節性</span><span class="badge warn">検証: 条件付き</span></div>
+<h2>S&amp;P500は10/6の高値(7,818.93)から-6.62%のまま年末へ。2000年以降、12/18時点で高値から-5%以上下だった9年は、サンタ期間(12月最後の5営業日+1月最初の2営業日)が7回上昇、中央値+1.29%。全26年の中央値+0.90%より高いが、2007年(-2.51%)、2015年(-2.30%)は下げた</h2>
+<p>先週3日続伸で週間+3.33%となり、Xでは「サンタラリーが来る」との投稿が増えています(投稿・未検証)。今年のサンタ期間は12/24〜1/5です(投稿、日程は取引カレンダーから計算可能)。一方、ミネルビニ氏は「強気相場は長く、ダウは11月安値を試している。油断する時ではない」と投稿(投稿・未検証)。高値からの距離で過去を分けると、季節性の効き方が違うかを確かめました。</p>
+<h3>データ</h3><ul><li>2000〜2025年の26回、サンタ期間のS&amp;P500は18回上昇、中央値+0.90%、平均+0.80%</li><li>12/18時点で52週高値から-5%以上下だった9年: 7回上昇、中央値+1.29%(最大は2008年+7.45%、最小は2007年-2.51%)。-5%より浅かった17年は中央値+0.42%、上昇11回</li><li>12/18時点から1月の2営業日目まで(今からの約2週間)で見ても、-5%以上下だった9年は7回上昇、中央値+1.88%。ただ2018年はこの間-3.86%と、期間に入る前に大きく下げた</li><li>9年のうち2000〜2002年、2008年、2022年は弱気相場の最中で、今回(高値から-6.62%)とは深さが違う。今年に近い「-5〜-11%」は2007、2011、2015年の3回で、結果は-2.51%、+1.86%、-2.30%と割れている</li><li>n=9と少なく、季節性は統計的に強い根拠ではない。今年はFRBが利上げ局面にある点も過去の大半と違う</li></ul>
+<div class="scroll"><table><caption>12/18時点で高値から-5%以上下だった年のサンタ期間(S&amp;P500、%)</caption><thead><tr><th>年</th><th>12/18時点の高値比</th><th>その週</th><th>サンタ期間</th><th>12/18→1月2営業日目</th></tr></thead><tbody><tr><td>2000</td><td>-13.40</td><td>-4.16</td><td>+5.70</td><td>+1.88</td></tr><tr><td>2001</td><td>-16.80</td><td>+0.54</td><td>+1.78</td><td>+1.96</td></tr><tr><td>2002</td><td>-24.00</td><td>-1.53</td><td>+1.25</td><td>+1.96</td></tr><tr><td>2007</td><td>-7.04</td><td>-1.53</td><td>-2.51</td><td>-0.54</td></tr><tr><td>2008</td><td>-40.89</td><td>+1.34</td><td>+7.45</td><td>+4.76</td></tr><tr><td>2011</td><td>-10.56</td><td>-2.83</td><td>+1.86</td><td>+4.73</td></tr><tr><td>2015</td><td>-5.88</td><td>-0.34</td><td>-2.30</td><td>+0.56</td></tr><tr><td>2018</td><td>-13.12</td><td>-3.44</td><td>+1.29</td><td>-3.86</td></tr><tr><td>2022</td><td>-19.68</td><td>-2.08</td><td>+0.80</td><td>+0.02</td></tr><tr><td>2026</td><td>-6.62</td><td>+3.33</td><td>-</td><td>-</td></tr></tbody></table></div><div class="note">12/18以前の最終営業日を基準に、52週高値は直近365日。週は7暦日前の終値比</div>
+<h3>日本株への含意</h3><p>東京は12/25も取引があり、米国の短縮・休場日は海外勢の参加が減ります。米国の年末の季節性がプラスに出るなら、外需・半導体主導の日経平均に追い風ですが、過去9回中2回は下げで、薄商いの値幅には注意が要ります。</p>
+<h3>見方を変える条件</h3><p>12/23のPCEが強く、S&amp;P500が先週言われた7,200(投稿)を割り込めば、2007年・2015年型(期間中も下落)に近づきます。</p>
+<h3>発信用の一言</h3><p class="post">S&amp;P500は高値から-6.6%で年末へ。2000年以降、12/18時点で高値から-5%以上下の9年は、サンタ期間(12月最後の5日+1月2日)が7回上昇、中央値+1.3%。ただ今年に近い-5〜-11%の3年は1勝2敗。</p>
+<div class="src">ネタ元: <a href="https://x.com/marketsday/status/2134143916228427880" target="_blank" rel="noopener noreferrer">Markets Today(X): 短縮週、PCEが焦点、サンタ期間は12/24〜1/5(投稿・未検証)</a> / <a href="https://x.com/markminervini/status/2132942224669433983" target="_blank" rel="noopener noreferrer">Mark Minervini(X): 強気相場の長さと季節性が逆のことを示している(投稿・未検証)</a> / <a href="https://www.kitco.com/news/off-the-wire/2026-12-11/wall-st-week-ahead-investors-seek-balm-tech-earnings-after-rocky-week" target="_blank" rel="noopener noreferrer">Kitco/Reuters: Wall St Week Ahead(12/11、報道)</a></div>
+</article><article class="card" data-t="クロスアセット・金利">
+<div class="meta"><span>クロスアセット・金利</span><span class="badge warn">検証: 条件付き</span></div>
+<h2>PCE(12/23)を前に米10年債は4.98%と5%目前。それでもSPYと10年金利の60日相関は3か月前の-0.37から+0.40へ反転し、12月は「金利上昇で株安」ではなくなっている。ただ直近1年で10年金利が1日+7bp以上上がった14日は、ナスダック100が8日下落</h2>
+<p>FRBは12/9に4.00〜4.25%へ利上げし、2027年も2回の利上げを見込みます(報道)。10月のコアPCEは前年比3.3%(報道)、オックスフォード・エコノミクスは11月もコアは下がらないと予想(報道)。Xでは「10年債が5%を超えればハイテク・グロースのバリュエーションに再び圧力」との投稿が目立ちます(投稿・未検証)。12月の株と金利の動きから、この見方がどこまで当たっているかを確かめました。</p>
+<h3>データ</h3><ul><li>米10年債は12/1〜12/8に6日続けて5%以上(最高は12/2・12/3の5.08%)、12/15に4.84%まで下げ、12/18は4.98%。2026年に5%以上で引けたのは35日、最初は9/16、最高は10/5の5.31%</li><li>12/10〜12/15は金利が下がる中でナスダック100が下げ(12/9の26,852→12/15の25,728)、12/16〜12/18は金利が4.84%→4.98%へ上がる中でナスダック100が27,827まで上げた。12月は金利と株が同じ方向に動いている</li><li>SPYの日次騰落率と10年金利の日次変化の60日相関は+0.40(1か月前+0.08、3か月前-0.37)。2023年以降の範囲は-0.70〜+0.55。プラスは「景気・リスク選好で金利が動く」局面で、債券が株の下げを和らげやすい</li><li>ただ金利の急上昇には株はまだ弱い。直近1年で10年金利が1日+7bp以上上がった14日、ナスダック100は8日下げ、中央値-0.18%(2022年以降の160日でも89日下げ、中央値-0.11%)</li><li>相関は60日の平均で、PCE当日のような単発の材料への反応を予測するものではない。金利上昇がインフレ(PCE)由来か、景気由来かで株の反応は変わる</li></ul>
+<div class="scroll"><table><caption>12月の米10年金利とナスダック100</caption><thead><tr><th>日付</th><th>10年金利(%)</th><th>ナスダック100</th></tr></thead><tbody><tr><td>2026-11-30</td><td>4.92</td><td>27,065</td></tr><tr><td>2026-12-01</td><td>5.05</td><td>27,524</td></tr><tr><td>2026-12-02</td><td>5.08</td><td>27,368</td></tr><tr><td>2026-12-03</td><td>5.08</td><td>27,611</td></tr><tr><td>2026-12-04</td><td>5.02</td><td>26,895</td></tr><tr><td>2026-12-07</td><td>5.00</td><td>26,454</td></tr><tr><td>2026-12-08</td><td>5.00</td><td>26,691</td></tr><tr><td>2026-12-09</td><td>4.94</td><td>26,852</td></tr><tr><td>2026-12-10</td><td>4.93</td><td>25,980</td></tr><tr><td>2026-12-11</td><td>4.88</td><td>26,313</td></tr><tr><td>2026-12-14</td><td>4.86</td><td>25,952</td></tr><tr><td>2026-12-15</td><td>4.84</td><td>25,728</td></tr><tr><td>2026-12-16</td><td>4.89</td><td>26,253</td></tr><tr><td>2026-12-17</td><td>4.97</td><td>27,406</td></tr><tr><td>2026-12-18</td><td>4.98</td><td>27,827</td></tr></tbody></table></div><div class="note">取得データの終値</div>
+<h3>日本株への含意</h3><p>米金利と株が同じ方向に動く局面では、米金利の上昇がドル高・円安を通じて日本の輸出株に追い風になりやすい一方、PCEが強く「インフレ由来の金利上昇」になれば、米ハイテク安から東京の半導体株(アドバンテスト、東京エレクトロン)に波及しやすくなります。</p>
+<h3>見方を変える条件</h3><p>PCEが強く、10年金利が5%を上回る日にナスダック100が大きく下げれば、相関は再びマイナスに戻り、「5%は株の重し」という見方が優勢になります。</p>
+<h3>発信用の一言</h3><p class="post">米10年債は4.98%で5%目前。でも12月は金利上昇と株高が同時。SPYと10年金利の60日相関は3か月で-0.37→+0.40。ただ1日+7bp以上の金利急騰日は、直近1年14日中8日でナスダック100が下げ。PCE(12/23)は「どの理由で金利が上がるか」が焦点。</p>
+<div class="src">ネタ元: <a href="https://www.centralbanking.com/node/7978186" target="_blank" rel="noopener noreferrer">Central Banking: FRBは2026年最後の会合で0.25%利上げ(報道)</a> / <a href="https://www.foxbusiness.com/economy/october-2026-pce-inflation?rand=203790" target="_blank" rel="noopener noreferrer">Fox Business: 10月のPCE、コアは前年比3.3%(報道)</a> / <a href="https://www.oxfordeconomics.com/resource/us-pce-nowcast-broad-inflation-pressures-strengthen-case-for-january-rate-hike/" target="_blank" rel="noopener noreferrer">Oxford Economics: PCEナウキャスト(コアは下がらない見通し、二次情報)</a> / <a href="https://x.com/DeItaone/status/2127751149767823652" target="_blank" rel="noopener noreferrer">Walter Bloomberg(X): 10年債が11/20以来の5%台(投稿・未検証)</a></div>
+</article><article class="card" data-t="政策・為替">
+<div class="meta"><span>政策・為替</span><span class="badge ok">検証: 支持</span></div>
+<h2>日銀は12/18に1.50%へ利上げ(報道)したが、ドル円は当日-0.40%の161.50円(取得データ)。2024年以降の過去6回の利上げでは、20日後のドル円は6回中4回で円安方向。円高が続いたのは2024年7月(-6.41%)と2025年1月(-4.50%)だけで、どちらも米利下げ期待が強まった時期</h2>
+<p>日銀の利上げは1年で3回目で、NHKは1989年以来37年ぶりと伝えています(報道)。「利上げでも円安が止まらない」との声がXや記事で繰り返されています(報道・投稿)。過去の利上げ後のドル円を並べて、利上げそのものが円高を生んだかを確かめました。</p>
+<h3>データ</h3><ul><li>利上げ日の前営業日終値比、当日のドル円: 2024-03-19 +0.13%、2024-07-31 -0.76%、2025-01-24 -0.18%、2025-12-19 +0.06%、2026-06-16 +0.17%、2026-09-18 +0.07%、2026-12-18 -0.40%</li><li>20日後: 2024-03 +3.53%、2024-07 -6.41%、2025-01 -4.50%、2025-12 +1.72%、2026-06 +1.55%、2026-09 +1.36%</li><li>当日の動きはすべて±0.8%以内で、利上げは事前に織り込まれていた。円高に向かった2回は、2024年8月の円キャリー巻き戻し、2025年初めの米国の利下げ期待と重なる</li><li>今回はFRBも利上げ局面(12/9に4.00〜4.25%、報道)で、日米の金利差は縮まりにくい。ドル円は年初来+3.25%、52週の高値は7/29の163.86円</li><li>n=6と少なく、20日後の値には利上げ以外の材料が多く含まれる。「利上げは円高要因にならない」と断定はできない</li></ul>
+<div class="scroll"><table><caption>日銀の利上げとドル円(前営業日終値比、%)</caption><thead><tr><th>利上げ日</th><th>前営業日</th><th>当日</th><th>5日後</th><th>20日後</th></tr></thead><tbody><tr><td>2024-03-19</td><td>148.96</td><td>+0.13</td><td>+1.62</td><td>+3.53</td></tr><tr><td>2024-07-31</td><td>153.83</td><td>-0.76</td><td>-5.92</td><td>-6.41</td></tr><tr><td>2025-01-24</td><td>156.44</td><td>-0.18</td><td>-1.50</td><td>-4.50</td></tr><tr><td>2025-12-19</td><td>155.49</td><td>+0.06</td><td>+0.62</td><td>+1.72</td></tr><tr><td>2026-06-16</td><td>159.96</td><td>+0.17</td><td>+1.01</td><td>+1.55</td></tr><tr><td>2026-09-18</td><td>156.01</td><td>+0.07</td><td>+1.79</td><td>+1.36</td></tr><tr><td>2026-12-18</td><td>162.14</td><td>-0.40</td><td>-</td><td>-</td></tr></tbody></table></div><div class="note">利上げ日は報道ベース。ドル円はYahoo Financeの日足(取得データ)</div>
+<h3>日本株への含意</h3><p>過去の形どおりなら、利上げ後も円安方向が続き、輸出株には追い風、輸入コストの高い内需株や、利上げ恩恵が期待された銀行株の相対的な強さには限界があります。週明けの東京では、ドル円が160円台を保つか、当局の円安けん制が出るかが焦点です。</p>
+<h3>見方を変える条件</h3><p>PCEが弱く米金利が大きく下がる、または当局の介入で、ドル円が12/18の前営業日(162.14円)比で大きく円高に振れれば、2024年7月型になります。</p>
+<h3>発信用の一言</h3><p class="post">日銀は1.50%へ利上げ、でもドル円は当日-0.4%だけ。2024年以降の過去6回、20日後のドル円は4回円安。円高が続いたのは2024年7月と2025年1月で、どちらも米利下げ期待の時期。今回はFRBも利上げ中。</p>
+<div class="src">ネタ元: <a href="https://news.web.nhk/newsweb/na/nd-20261218de93478" target="_blank" rel="noopener noreferrer">NHK: 日銀、政策金利を1.5%程度へ引き上げ(報道)</a> / <a href="https://www.dlri.co.jp/report/macro/684679.html" target="_blank" rel="noopener noreferrer">第一生命経済研究所: BOJ Watching(二次情報)</a> / <a href="https://s.minkabu.jp/news/4683807" target="_blank" rel="noopener noreferrer">みんかぶ: ドル円、日銀の追加利上げ観測を意識(報道)</a></div>
+</article><article class="card" data-t="地政学・商品">
+<div class="meta"><span>地政学・商品</span><span class="badge watch">検証: 要観察</span></div>
+<h2>ホルムズ海峡に入る空のタンカーが2週間で107隻→75隻と3割減(投稿・未検証)。それでもWTIは81.05ドルで3か月-19.19%、原油ボラ(OVX)は1か月で49.67→37.86に低下。ブレントとWTIの差は7.18ドルと2015年以降の上位13%で、中東の上乗せは価格差に残る</h2>
+<p>Xでは「ホルムズに入る空のタンカー(積み込みに向かう船)が11/13〜26の107隻から、12/13までの14日間で75隻に減った。数週間後に出てくる原油が減るサイン」との投稿が拡散しています(投稿・未検証、独立した確認なし)。12/14号では金曜の原油急落と機雷の報道を扱いました。その後、原油は戻したのか、市場は供給減を織り込み始めたかを確かめました。</p>
+<h3>データ</h3><ul><li>WTIは1週間で+4.99%と前週の急落(12/11週-7.16%)を一部戻したが、1か月-2.65%、3か月-19.19%。52週の高値は4/7の112.95ドル</li><li>ブレントは88.23ドル(1週間+4.08%)。ブレント-WTIの差は7.18ドル(1か月前8.69ドル)で、2015年以降の87%分位</li><li>OVXは37.86(2008年以降の58%分位)と、1か月前の49.67から低下。オプション市場は供給ショックへの警戒を下げている</li><li>エネルギー株(XLE)は1か月-2.02%、3か月-6.07%で、原油の下げより小さい。XLEとWTIの60日相関は0.65で2015年以降の中央値と同じ</li><li>タンカーの隻数は検索で見つけた投稿のみで、元データ(船舶追跡)は確認できていない。積み込みの減少が実際の輸出減になるかは、数週間後の輸出統計や船舶追跡で確かめる必要がある</li></ul>
+<div class="scroll"><table><caption>原油関連(12/18時点)</caption><thead><tr><th>項目</th><th>値</th></tr></thead><tbody><tr><td>WTI</td><td>81.05ドル</td></tr><tr><td>ブレント</td><td>88.23ドル</td></tr><tr><td>WTI 1週/1か月/3か月</td><td>+4.99% / -2.65% / -19.19%</td></tr><tr><td>WTI 年初来</td><td>+41.15%</td></tr><tr><td>ブレント-WTI</td><td>7.18ドル(2015年以降87%分位)</td></tr><tr><td>OVX</td><td>37.86(1か月前49.67)</td></tr><tr><td>XLE 1か月/3か月</td><td>-2.02% / -6.07%</td></tr></tbody></table></div><div class="note">取得データ。先物の前日終値は取得時点の値で、後で更新されることがある</div>
+<h3>日本株への含意</h3><p>日本は原油の大半を中東から輸入しており、ブレントの上乗せが続けば円安と重なって輸入物価を押し上げます。逆に供給減が数字で確認されなければ、原油安・OVX低下は商社・石油元売り株の重し、空運・化学には追い風です。</p>
+<h3>見方を変える条件</h3><p>船舶追跡や輸出統計でホルムズ経由の積み出し減が確認され、ブレント-WTIの差が広がりOVXが再び上がれば、市場が供給減を織り込み始めたことになります。</p>
+<h3>発信用の一言</h3><p class="post">ホルムズに入る空のタンカーが2週間で3割減との投稿(未検証)。でもWTIは3か月-19%、OVXは1か月で49.7→37.9。ブレント-WTI差7.2ドルは2015年以降の上位13%で、中東の上乗せは価格差にだけ残る。</p>
+<div class="src">ネタ元: <a href="https://x.com/jackprandelli/status/2134257236075528627" target="_blank" rel="noopener noreferrer">Jack Prandelli(X): ホルムズに入る空のタンカーが107隻→75隻(投稿・未検証)</a> / <a href="https://x.com/EconomicTimes/status/2130172182198124638" target="_blank" rel="noopener noreferrer">Economic Times(X): タンカー炎上でも原油は下落(報道の投稿)</a></div>
+</article></div>
+
+
+
+<h2 class="section" id="sec-x">Xで拾った論点</h2><div class="x"><p><a href="https://x.com/marketsday/status/2134143916228427880" target="_blank" rel="noopener noreferrer">「短縮週、PCEが焦点。サンタ期間は12/24〜1/5、薄商いで値幅に注意」(Markets Today、投稿)</a>（未検証）</p><p>カード1、2</p></div><div class="x"><p><a href="https://x.com/markminervini/status/2132942224669433983" target="_blank" rel="noopener noreferrer">「強気相場は1900年以降で5番目の長さ。季節性と逆のことを示す。ダウは11月安値を試している」(Mark Minervini、投稿)</a>（未検証）</p><p>カード1</p></div><div class="x"><p><a href="https://x.com/ZeeContrarian1/status/2133378924570972326" target="_blank" rel="noopener noreferrer">「株、貴金属、ビットコインは底を打ち、ボラは天井。良いサンタラリーを」(Z、投稿)</a>（未検証・裏付けなし）</p><p>年末の楽観の例。カード1</p></div><div class="x"><p><a href="https://x.com/DanielTNiles/status/2133262956821463129" target="_blank" rel="noopener noreferrer">「NVDAは市場ではない。SOXとナスダックは11/20の安値から+9%/+3%」(Dan Niles、投稿)</a>（未検証）</p><p>前号のメモリ・半導体の続き</p></div><div class="x"><p><a href="https://x.com/DeItaone/status/2127751149767823652" target="_blank" rel="noopener noreferrer">「10年債が11/20以来の5%台」(Walter Bloomberg、投稿)</a>（未検証(取得データでは12/1に5.05%)）</p><p>カード2</p></div><div class="x"><p><a href="https://x.com/jackprandelli/status/2134257236075528627" target="_blank" rel="noopener noreferrer">「ホルムズに入る空のタンカーが107隻→75隻、3割減」(Jack Prandelli、投稿)</a>（未検証(元データ未確認)）</p><p>カード4</p></div>
+<p class="method">週末版のため数値は2026-12-18(金)までの取得データ(insights/analysis/2026-12-21.py、結果は insights/data/analysis/2026-12-21.json)。サンタ期間は「12月最後の5営業日+翌年最初の2営業日」で、2000〜2025年の26回。株と金利の相関はSPYの日次騰落率と米10年利回りの日次変化(bp)の60日相関。日銀の利上げ日は報道ベース(2024/3/19、2024/7/31、2025/1/24、2025/12/19、2026/6/16、2026/9/18、2026/12/18)で、ドル円は前営業日の終値比。big_moves と investors は新しい取引日がないため省略。WebFetch は一部のサイトに接続できず、報道値は検索結果の要約で確認した範囲に限る。 情報提供を目的としたもので、投資勧誘ではありません。</p>
+</div><script>
+document.querySelectorAll('.filters button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('.filters button').forEach(x => x.classList.remove('active'));
+  b.classList.add('active');
+  document.querySelectorAll('.card').forEach(c => {
+    c.style.display = (b.dataset.t === 'all' || c.dataset.t === b.dataset.t) ? '' : 'none';
+  });
+});
+</script></body></html>
