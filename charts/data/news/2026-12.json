@@ -899,6 +899,37 @@
      }
     }
    ]
+  },
+  "us": {
+   "items": [
+    {
+     "title": "S&P500は4日続伸、大型ハイテクが主導",
+     "detail": "S&P500 +0.66%の7,349.16、ダウ+0.45%、ナスダック総合+0.52%。10月初め以来の連続高で、12月の月初来はプラスに転じた。アルファベット、アマゾン、マイクロソフトが上げた一方、SOXは-0.67%。",
+     "direction": "up",
+     "source": {
+      "label": "Invezz(報道)",
+      "url": "https://invezz.com/news/2026/12/21/sp-500-rises-for-fourth-session-as-tech-stocks-lead-holiday-week-rally/"
+     }
+    },
+    {
+     "title": "ナスダック100の入れ替え実施、アンソロピックは採用初日に下落",
+     "detail": "アンソロピックは採用初日に-4.24%の148.50ドル(取得データ)。新規採用のGMは+7.4%と報じられた。除外されたコアウィーブは-1.17%。",
+     "direction": "down",
+     "source": {
+      "label": "The Edge Singapore(報道)",
+      "url": "https://www.theedgesingapore.com/news/us-stocks/sp-500-rises-fourth-day-tech-fuels-year-end-rally-hopes"
+     }
+    },
+    {
+     "title": "米10年債利回りは5%台に戻る",
+     "detail": "10年債は5.010%(+3.1bp)、5年債は4.854%(+3.6bp)。ウィリアムズNY連銀総裁がAI需要による「やや高めの金利」の必要性に言及した後で、12/23のPCEを控える。",
+     "direction": "down",
+     "source": {
+      "label": "StockAnalysis: ウィリアムズ総裁の発言(報道)",
+      "url": "https://stockanalysis.com/news/fed-williams-ai-demand-higher-rates/"
+     }
+    }
+   ]
   }
  }
 }
