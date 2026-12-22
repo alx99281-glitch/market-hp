@@ -963,6 +963,37 @@
      }
     }
    ]
+  },
+  "us": {
+   "items": [
+    {
+     "title": "対中輸出規制法案の可決で半導体株が急落、SOXは-4.57%",
+     "detail": "上院に続き下院がAI半導体の対中輸出規制を強める法案を可決したと報じられ、エヌビディア-4.60%、AMD -5.80%、マーベル-7.64%。ブラックウェル級の販売を少なくとも18か月禁じる内容を含む。大統領の署名は未確認。",
+     "direction": "down",
+     "source": {
+      "label": "PBS(報道)",
+      "url": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate"
+     }
+    },
+    {
+     "title": "S&P500は-0.42%の7,318.07で5日ぶり反落、ナスダック総合は-1.08%",
+     "detail": "10月以来の連騰が4日で止まった。ダウは-0.04%の49,781.23とほぼ横ばいで、アマゾン、メタなどは上昇し、売りは半導体に集中した。",
+     "direction": "down",
+     "source": {
+      "label": "WTOP/AP(報道)",
+      "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-22-2026/"
+     }
+    },
+    {
+     "title": "PCE(12/23)を前に原油が続伸、10年債は5%台を維持",
+     "detail": "中東での攻撃激化が伝えられ、WTIは+3.15%の84.52ドル(取得データ)。コアPCEは前年比+3.3%が予想されている(ロイター調査)。",
+     "direction": "flat",
+     "source": {
+      "label": "Kitco/ロイター(報道)",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week"
+     }
+    }
+   ]
   }
  }
 }
