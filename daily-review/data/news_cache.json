@@ -9462,5 +9462,145 @@
       }
     ],
     "searched_at": "2026-12-19T00:49:37.767069+00:00"
+  },
+  "us:2026-12-21:correlation:sector_avg": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Higher yields are only half the story. Why bond pros see more upside in 2027」「Japan raises rates to fresh 31-year high as core inflation surges to highest in a year」「European Central Bank follows Fed with rate hike after surprise UK hold」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Higher yields are only half the story. Why bond pros see more upside in 2027",
+        "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html"
+      },
+      {
+        "title": "CNBC Markets: Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+        "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+      },
+      {
+        "title": "CNBC Markets: European Central Bank follows Fed with rate hike after surprise UK hold",
+        "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+      }
+    ],
+    "searched_at": "2026-12-22T02:49:23.872680+00:00"
+  },
+  "us:2026-12-21:sector:Energy": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%」",
+    "sources": [
+      {
+        "title": "CNBC Markets: Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+        "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+      }
+    ],
+    "searched_at": "2026-12-22T02:49:24.158588+00:00"
+  },
+  "jp:2026-12-21:sector:自動車・輸送機": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む」「石油元売りに新交付金案 原油の代替調達促す 経産省会合で」「NY外国為替市場 円高ドル安が進む 米雇用統計発表受け」",
+    "sources": [
+      {
+        "title": "NHK 経済: 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199701000.html"
+      },
+      {
+        "title": "NHK 経済: 石油元売りに新交付金案 原油の代替調達促す 経産省会合で",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199711000.html"
+      },
+      {
+        "title": "NHK 経済: NY外国為替市場 円高ドル安が進む 米雇用統計発表受け",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199721000.html"
+      }
+    ],
+    "searched_at": "2026-12-22T02:49:58.958717+00:00"
+  },
+  "jp:2026-12-21:sector:機械": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「三菱重工業 次世代型原子炉「SMR」国内実用化に向け本格開発へ」",
+    "sources": [
+      {
+        "title": "NHK 経済: 三菱重工業 次世代型原子炉「SMR」国内実用化に向け本格開発へ",
+        "url": "http://www3.nhk.or.jp/news/html/20260805/k10015196481000.html"
+      }
+    ],
+    "searched_at": "2026-12-22T02:49:59.125064+00:00"
+  },
+  "jp:2026-12-21:sector_internal_dispersion:機械": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「三菱重工業 次世代型原子炉「SMR」国内実用化に向け本格開発へ」",
+    "sources": [
+      {
+        "title": "NHK 経済: 三菱重工業 次世代型原子炉「SMR」国内実用化に向け本格開発へ",
+        "url": "http://www3.nhk.or.jp/news/html/20260805/k10015196481000.html"
+      }
+    ],
+    "searched_at": "2026-12-22T02:49:58.977916+00:00"
+  },
+  "jp:2026-12-21:sector:商社・卸売": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む」「石油元売りに新交付金案 原油の代替調達促す 経産省会合で」「NY外国為替市場 円高ドル安が進む 米雇用統計発表受け」",
+    "sources": [
+      {
+        "title": "NHK 経済: 米就業者 市場予想に反し減少 利上げ観測後退で円高ドル安進む",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199701000.html"
+      },
+      {
+        "title": "NHK 経済: 石油元売りに新交付金案 原油の代替調達促す 経産省会合で",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199711000.html"
+      },
+      {
+        "title": "NHK 経済: NY外国為替市場 円高ドル安が進む 米雇用統計発表受け",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199721000.html"
+      }
+    ],
+    "searched_at": "2026-12-22T02:49:58.986902+00:00"
+  },
+  "jp:2026-12-21:sector:情報通信・サービスその他": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「ソフトバンクグループ 17％余の減益 4-6月期決算」",
+    "sources": [
+      {
+        "title": "NHK 経済: ソフトバンクグループ 17％余の減益 4-6月期決算",
+        "url": "http://www3.nhk.or.jp/news/html/20260806/k10015198231000.html"
+      }
+    ],
+    "searched_at": "2026-12-22T02:49:59.137056+00:00"
+  },
+  "jp:2026-12-21:sector:電力・ガス": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「中部電力に不正アクセス 約7万4000人の個人情報漏えいの可能性」",
+    "sources": [
+      {
+        "title": "NHK 経済: 中部電力に不正アクセス 約7万4000人の個人情報漏えいの可能性",
+        "url": "http://www3.nhk.or.jp/news/html/20260804/k10015196091000.html"
+      }
+    ],
+    "searched_at": "2026-12-22T02:49:59.179868+00:00"
+  },
+  "jp:2026-12-21:sector:食品": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「ニチレイ サイバー攻撃影響などで売り上げ50億円減少の見通し」「農林水産物 食品の輸出額 上半期2年連続で過去最高に」「【きょうのおはBiz 8月4日(火)】広がる食品ロス削減アプリ」",
+    "sources": [
+      {
+        "title": "NHK 経済: ニチレイ サイバー攻撃影響などで売り上げ50億円減少の見通し",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199521000.html"
+      },
+      {
+        "title": "NHK 経済: 農林水産物 食品の輸出額 上半期2年連続で過去最高に",
+        "url": "http://www3.nhk.or.jp/news/html/20260804/k10015195821000.html"
+      },
+      {
+        "title": "NHK 経済: 【きょうのおはBiz 8月4日(火)】広がる食品ロス削減アプリ",
+        "url": "http://www3.nhk.or.jp/news/html/20260804/k10015195571000.html"
+      }
+    ],
+    "searched_at": "2026-12-22T02:49:59.195347+00:00"
+  },
+  "jp:2026-12-21:sector:小売": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「イオンモール熊本 “LPガス爆発の可能性高い”経産省など調査」「イオン 7人死亡の大規模な爆発を受け 事故調査委員会を設置へ」「イオンモール爆発 雑貨店の指示で2人戻り犠牲に 遺族に謝罪」",
+    "sources": [
+      {
+        "title": "NHK 経済: イオンモール熊本 “LPガス爆発の可能性高い”経産省など調査",
+        "url": "http://www3.nhk.or.jp/news/html/20260805/k10015197391000.html"
+      },
+      {
+        "title": "NHK 経済: イオン 7人死亡の大規模な爆発を受け 事故調査委員会を設置へ",
+        "url": "http://www3.nhk.or.jp/news/html/20260805/k10015197331000.html"
+      },
+      {
+        "title": "NHK 経済: イオンモール爆発 雑貨店の指示で2人戻り犠牲に 遺族に謝罪",
+        "url": "http://www3.nhk.or.jp/news/html/20260803/k10015194801000.html"
+      }
+    ],
+    "searched_at": "2026-12-22T02:49:59.206485+00:00"
   }
 }
