@@ -1027,6 +1027,37 @@
      }
     }
    ]
+  },
+  "us": {
+   "items": [
+    {
+     "title": "米中が関税休戦を2027年7/10まで6か月延長、ダウは50,106ドル",
+     "detail": "ベッセント財務長官とグリア通商代表が、1/10に期限を迎える休戦の延長を発表。追加の譲歩は示されず、レアアースをめぐる対立は残るとされる。S&P500は+0.82%の7,378.44。",
+     "direction": "up",
+     "source": {
+      "label": "Yahoo Finance(報道)",
+      "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html"
+     }
+    },
+    {
+     "title": "11月のコアPCEは前年比3.4%と2023年以来の高さ、月次は+0.2%と予想を下回る",
+     "detail": "総合は前年比3.8%。7-9月期GDP(確報値)は4.3%で据え置き。株式の反応は限られ、VIXは15.68に低下した。",
+     "direction": "flat",
+     "source": {
+      "label": "Babypips(報道)",
+      "url": "https://www.babypips.com/news/headline-us-core-pce-november-2026-yearly-rate-q3-gdp"
+     }
+    },
+    {
+     "title": "エヌビディアがスペースXの大口購入の報道で反発、アンソロピックは+10%",
+     "detail": "スペースXが来年約2,500億ドル分のエヌビディア製品を購入する見通しと報じられた。輸出規制法案の装置条項への警戒は続き、半導体の中で値動きが分かれた。",
+     "direction": "up",
+     "source": {
+      "label": "Benzinga(報道)",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64411844/whats-going-on-with-nvidia-stock-wednesday-8"
+     }
+    }
+   ]
   }
  }
 }
