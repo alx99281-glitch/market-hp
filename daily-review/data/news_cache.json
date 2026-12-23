@@ -9700,5 +9700,51 @@
       }
     ],
     "searched_at": "2026-12-23T01:35:39.403559+00:00"
+  },
+  "us:2026-12-22:breadth:advance_pct": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Core inflation accelerated to a three-year high, Fed’s preferred measure shows」「10-year Treasury yield rises above 5.02% as inflation remains elevated」「China's record-low bond yields are stoking worries of a Japan-style stagnation」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+        "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+      },
+      {
+        "title": "CNBC Economy: 10-year Treasury yield rises above 5.02% as inflation remains elevated",
+        "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
+      },
+      {
+        "title": "CNBC Economy: China's record-low bond yields are stoking worries of a Japan-style stagnation",
+        "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
+      }
+    ],
+    "searched_at": "2026-12-23T14:35:31.651713+00:00"
+  },
+  "us:2026-12-22:sector:Industrials": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Core inflation accelerated to a three-year high, Fed’s preferred measure shows」「10-year Treasury yield rises above 5.02% as inflation remains elevated」「China's record-low bond yields are stoking worries of a Japan-style stagnation」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+        "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+      },
+      {
+        "title": "CNBC Economy: 10-year Treasury yield rises above 5.02% as inflation remains elevated",
+        "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
+      },
+      {
+        "title": "CNBC Economy: China's record-low bond yields are stoking worries of a Japan-style stagnation",
+        "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
+      }
+    ],
+    "searched_at": "2026-12-23T14:35:31.660481+00:00"
+  },
+  "jp:2026-12-23:sector:銀行": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「SBI新生銀行 14地銀と協定締結 大型案件融資目指す」",
+    "sources": [
+      {
+        "title": "NHK 経済: SBI新生銀行 14地銀と協定締結 大型案件融資目指す",
+        "url": "http://www3.nhk.or.jp/news/html/20260805/k10015197461000.html"
+      }
+    ],
+    "searched_at": "2026-12-23T14:36:05.056381+00:00"
   }
 }
