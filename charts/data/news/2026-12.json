@@ -1091,6 +1091,37 @@
           }
         }
       ]
+    },
+    "us": {
+      "items": [
+        {
+          "title": "半日取引でS&P500 +0.71%の7,430.93、ダウは+0.86%で2日連続の5万ドル台",
+          "detail": "米中の関税休戦の6か月延長と大型株の上昇が支え。通信がセクター首位でメタ、アルファベットが上昇。出来高は104.2億株と20日平均(186億株)を下回る薄商い。週間ではダウ+1.9%、S&P500 +1.8%、ナスダック+1.2%",
+          "direction": "up",
+          "source": {
+            "label": "The Standard(ロイター配信)(報道)",
+            "url": "https://www.thestandard.com.hk/finance/article/352284/Wall-Street-ends-higher-on-Christmas-Eve-on-trade-optimism-megacap-gains"
+          }
+        },
+        {
+          "title": "半導体は週間-4.4%と出遅れ、輸出規制法案は大統領の判断待ち",
+          "detail": "フィラデルフィア半導体指数は週間で約4.4%下落。上下両院を通過した対中輸出規制法案について、トランプ大統領は署名するかを『様子を見る』とし、中国は対抗措置を検討していると報じられた",
+          "direction": "down",
+          "source": {
+            "label": "Devdiscourse(ロイター配信)(報道)",
+            "url": "https://www.devdiscourse.com/article/international/4024766-trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill"
+          }
+        },
+        {
+          "title": "サンタラリーの期間入り、1月の利上げの織り込みは約8割",
+          "detail": "12/24から1/5までがサンタラリーの期間。ヤルデニ氏は上昇は始まっているとしつつ、CME FedWatchでは1月の0.25%利上げの確率が82.7%と報じられた",
+          "direction": "up",
+          "source": {
+            "label": "Stocktwits(報道)",
+            "url": "https://stocktwits.com/news-articles/markets/equity/ed-yardeni-says-santa-claus-rally-is-underway-with-upside-momentum-warns-fed-ai-risks-haven-t-gone-away/cNdQfCFRaEe"
+          }
+        }
+      ]
     }
   }
 }
