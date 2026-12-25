@@ -9932,5 +9932,129 @@
       }
     ],
     "searched_at": "2026-12-25T01:34:25.126819+00:00"
+  },
+  "us:2026-12-24:breadth:advance_pct": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「The controversial Rosebank oil field in Britain highlights a global energy tension」「Core inflation accelerated to a three-year high, Fed’s preferred measure shows」「China's record-low bond yields are stoking worries of a Japan-style stagnation」",
+    "sources": [
+      {
+        "title": "CNBC Economy: The controversial Rosebank oil field in Britain highlights a global energy tension",
+        "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html"
+      },
+      {
+        "title": "CNBC Economy: Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+        "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+      },
+      {
+        "title": "CNBC Markets: China's record-low bond yields are stoking worries of a Japan-style stagnation",
+        "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
+      }
+    ],
+    "searched_at": "2026-12-25T14:28:38.899459+00:00"
+  },
+  "us:2026-12-24:sector_internal_dispersion:Financials": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「The controversial Rosebank oil field in Britain highlights a global energy tension」「Core inflation accelerated to a three-year high, Fed’s preferred measure shows」「China's record-low bond yields are stoking worries of a Japan-style stagnation」",
+    "sources": [
+      {
+        "title": "CNBC Economy: The controversial Rosebank oil field in Britain highlights a global energy tension",
+        "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html"
+      },
+      {
+        "title": "CNBC Economy: Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+        "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+      },
+      {
+        "title": "CNBC Markets: China's record-low bond yields are stoking worries of a Japan-style stagnation",
+        "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
+      }
+    ],
+    "searched_at": "2026-12-25T14:28:38.908572+00:00"
+  },
+  "us:2026-12-24:sector_internal_dispersion:Energy": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「States launch home energy rebates after hiatus — some consumers can get $14,000 or more」「The controversial Rosebank oil field in Britain highlights a global energy tension」「Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%」",
+    "sources": [
+      {
+        "title": "CNBC Economy: States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
+        "url": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html"
+      },
+      {
+        "title": "CNBC Economy: The controversial Rosebank oil field in Britain highlights a global energy tension",
+        "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html"
+      },
+      {
+        "title": "CNBC Markets: Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+        "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+      }
+    ],
+    "searched_at": "2026-12-25T14:28:38.916203+00:00"
+  },
+  "us:2026-12-24:sector_internal_dispersion:Materials": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Basic Materials Roundup: Market Talk」「Basic Materials Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Basic Materials Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-0797332b?mod=rss_markets_main"
+      },
+      {
+        "title": "WSJ Markets: Basic Materials Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-26f0a423?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-25T14:28:38.924189+00:00"
+  },
+  "us:2026-12-24:sector:Materials": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Basic Materials Roundup: Market Talk」「Basic Materials Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Basic Materials Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-0797332b?mod=rss_markets_main"
+      },
+      {
+        "title": "WSJ Markets: Basic Materials Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-26f0a423?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-25T14:28:39.151900+00:00"
+  },
+  "us:2026-12-24:sector:Energy": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「States launch home energy rebates after hiatus — some consumers can get $14,000 or more」「The controversial Rosebank oil field in Britain highlights a global energy tension」「Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%」",
+    "sources": [
+      {
+        "title": "CNBC Economy: States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
+        "url": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html"
+      },
+      {
+        "title": "CNBC Economy: The controversial Rosebank oil field in Britain highlights a global energy tension",
+        "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html"
+      },
+      {
+        "title": "CNBC Markets: Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+        "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+      }
+    ],
+    "searched_at": "2026-12-25T14:28:39.169411+00:00"
+  },
+  "jp:2026-12-25:sector:食品": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「農林水産物 食品の輸出額 上半期2年連続で過去最高に」「【きょうのおはBiz 8月4日(火)】広がる食品ロス削減アプリ」",
+    "sources": [
+      {
+        "title": "NHK 経済: 農林水産物 食品の輸出額 上半期2年連続で過去最高に",
+        "url": "http://www3.nhk.or.jp/news/html/20260804/k10015195821000.html"
+      },
+      {
+        "title": "NHK 経済: 【きょうのおはBiz 8月4日(火)】広がる食品ロス削減アプリ",
+        "url": "http://www3.nhk.or.jp/news/html/20260804/k10015195571000.html"
+      }
+    ],
+    "searched_at": "2026-12-25T14:29:10.415909+00:00"
+  },
+  "jp:2026-12-25:sector:銀行": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「SBI新生銀行 14地銀と協定締結 大型案件融資目指す」",
+    "sources": [
+      {
+        "title": "NHK 経済: SBI新生銀行 14地銀と協定締結 大型案件融資目指す",
+        "url": "http://www3.nhk.or.jp/news/html/20260805/k10015197461000.html"
+      }
+    ],
+    "searched_at": "2026-12-25T14:29:10.461312+00:00"
   }
 }
