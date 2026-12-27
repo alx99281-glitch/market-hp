@@ -1,7 +1,8 @@
 {
   "_note": "委員ごとの発言を時系列で保存する。member は members.json の name_en。stance は hawk / dove / neutral / none(金融政策に触れていない)。新しいものを追加し、古いものも消さない。",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-27",
   "items": [
+    {"date": "2026-12-24", "bank": "boj", "member": "Kazuo Ueda", "type": "講演", "stance": "neutral", "summary": "経団連審議員会で「AIと日本経済」をテーマに講演。世界的なAI関連需要の拡大が物価の上昇圧力として作用しているとし、AIをめぐる動向を今後の利上げの時期やペースを検討するうえでの重要な点検ポイントの一つと位置づけた。", "source": {"label": "NHK", "url": "https://news.web.nhk/newsweb/na/nd-20261224de96851"}},
     {"date": "2026-12-18", "bank": "frb", "member": "John C. Williams", "type": "インタビュー", "stance": "hawk", "summary": "CNBCのインタビューで、AI関連の支出は大きく持続的な需要ショックとして物価を押し上げているとし、需給を均衡させるには金利を「やや高く」する必要がある可能性が高いと述べた。", "source": {"label": "CNBC", "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"}},
     {"date": "2026-12-18", "bank": "boj", "member": "Kazuo Ueda", "type": "記者会見", "stance": "hawk", "summary": "決定会合で政策金利を1.25%程度から1.5%程度へ引き上げ(賛成7・反対2)。会見で利上げ後も金融環境は緩和的との認識を示し、為替相場の動向は政策判断の重要な要因だとして、次回以降も会合ごとに利上げを判断するとした。", "source": {"label": "Yahoo!ニュース(共同通信)", "url": "https://news.yahoo.co.jp/articles/78f6bcc047f51cf0d37492e808576021ba067481"}},
     {"date": "2026-12-18", "bank": "boj", "member": "Toichiro Asada", "type": "決定会合反対票", "stance": "dove", "summary": "1.5%への利上げ(7対2)に反対し据え置きを主張。利上げが時間差を伴って経済・物価に及ぼす影響を見極める必要があるとした。", "source": {"label": "Yahoo!ニュース(共同通信)", "url": "https://news.yahoo.co.jp/articles/ffe068d3af2044b4651dbcae96feab624761a4ad"}},

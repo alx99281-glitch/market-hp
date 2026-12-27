@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-27",
   "methodology": "スコアは公開されている発言・投票行動・経歴の傾向に基づく編集部の定性評価であり、AIによる自動テキスト分析や公式指標ではない。-5(最ハト派)〜+5(最タカ派)。就任間もない委員は実績が少なく、評価の確度が低い点に留意。",
   "frb": [
     {
@@ -99,12 +99,13 @@
       "role": "ニューヨーク連銀総裁(常任投票権)",
       "since": "2018年〜",
       "bio": "元サンフランシスコ連銀総裁。金融市場調節(公開市場操作)の実務責任者。",
-      "score": 0,
-      "rationale": "FOMC副議長格として、議長方針を支持する中立的な発言が中心。",
+      "score": 1,
+      "rationale": "FOMCの中核として議長方針に沿った発言が中心だが、2026年11月以降はインフレの根強さを理由に追加利上げの必要性を繰り返し示し、12月には2027年も追加引き締めが適切になる可能性が高いと述べている。ペースは慎重に進める考え。",
       "bio_url": "https://www.newyorkfed.org/aboutthefed/orgchart/williams",
       "photo_url": "https://www.newyorkfed.org/medialibrary/media/images/v4/about_the_fed/featured_panel/johnwilliams-feature-panel.jpg",
       "term": "総裁 2031年2月28日まで(5年任期) / FOMC投票は2026年",
-      "photo": "../img/williams.jpg"
+      "photo": "../img/williams.jpg",
+      "change_note": "11月以降、追加利上げが必要になる可能性が高いとの発言を重ね、12月15日の講演(ロイター報道)では2027年もいくらかの追加引き締めが適切になる可能性が高いと述べ、12月18日のCNBCのインタビューでは金利をやや高くする必要があるとしたため、中立から引き締め寄りに見直した。"
     },
     {
       "name_ja": "アナ・ポールソン",
