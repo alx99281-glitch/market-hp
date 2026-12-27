@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>分析の視点 2026-12-28</title><style>
+:root { --bg:#0d1117; --panel:#161b22; --panel2:#21262c; --border:#30363d; --text:#e6edf3;
+  --muted:#8b949e; --accent:#58a6ff; --ok:#3fb950; --warn:#d29922; --bad:#f85149; --watch:#a371f7; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); line-height:1.65;
+  font-family:-apple-system,"Segoe UI","Hiragino Sans","Yu Gothic",sans-serif; }
+.wrap { max-width:1120px; margin:0 auto; padding:24px 20px 56px; }
+.top { display:flex; justify-content:space-between; gap:12px; align-items:center; color:var(--muted); font-size:.8rem; }
+select { background:var(--panel2); color:var(--text); border:1px solid var(--border); border-radius:5px; padding:4px 8px; }
+h1 { font-size:1.5rem; line-height:1.35; margin:10px 0 8px; }
+.lead { color:var(--muted); max-width:820px; margin:0 0 18px; }
+.snap { display:grid; grid-template-columns:repeat(auto-fit,minmax(135px,1fr)); gap:8px; margin-bottom:18px; }
+.snap div { background:var(--panel); border:1px solid var(--border); border-radius:8px; padding:8px 12px; }
+.snap span { display:block; color:var(--muted); font-size:.72rem; }
+.snap b { font-size:1rem; font-variant-numeric:tabular-nums; }
+.filters { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:16px; }
+.filters button { background:var(--panel2); border:1px solid var(--border); color:var(--text);
+  padding:5px 12px; border-radius:5px; cursor:pointer; font-size:.8rem; }
+.filters button.active { background:var(--accent); color:#04101f; border-color:var(--accent); font-weight:600; }
+.grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; align-items:start; }
+.card { background:var(--panel); border:1px solid var(--border); border-radius:10px; padding:16px 18px; min-width:0; }
+.meta { display:flex; justify-content:space-between; gap:8px; font-size:.75rem; color:var(--muted); }
+.badge { font-weight:600; }
+.ok { color:var(--ok); } .warn { color:var(--warn); } .bad { color:var(--bad); } .watch { color:var(--watch); }
+h2 { font-size:1.08rem; line-height:1.4; margin:6px 0 8px; }
+h3 { font-size:.74rem; color:var(--muted); margin:12px 0 2px; font-weight:600; }
+p { margin:0; font-size:.88rem; } ul { margin:0; padding-left:1.1em; font-size:.84rem; } li { margin:2px 0; }
+.post { background:var(--panel2); border-left:3px solid var(--accent); padding:7px 10px; border-radius:0 5px 5px 0; }
+.scroll { overflow-x:auto; margin-top:10px; }
+table { width:100%; border-collapse:collapse; font-size:.8rem; font-variant-numeric:tabular-nums; }
+caption { text-align:left; color:var(--muted); font-size:.74rem; padding-bottom:4px; }
+th,td { padding:4px 8px; border-bottom:1px solid var(--border); text-align:right; white-space:nowrap; }
+th:first-child,td:first-child { text-align:left; } th { color:var(--muted); font-weight:500; }
+.note { color:var(--muted); font-size:.74rem; margin-top:4px; }
+.src { margin-top:12px; font-size:.74rem; color:var(--muted); }
+a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+.section { font-size:1.15rem; margin:30px 0 10px; }
+.x { background:var(--panel); border:1px solid var(--border); border-radius:8px; padding:10px 14px; margin-bottom:8px; }
+.x p + p { color:var(--muted); font-size:.82rem; }
+.method { color:var(--muted); font-size:.76rem; margin-top:26px; border-top:1px solid var(--border); padding-top:12px; }
+.moves { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:10px; }
+.move { background:var(--panel); border:1px solid var(--border); border-radius:10px; padding:12px 14px; min-width:0; }
+.move .grp { color:var(--muted); font-size:.7rem; }
+.move h4 { margin:2px 0 0; font-size:.95rem; }
+.move .big { font-size:1.25rem; font-weight:700; font-variant-numeric:tabular-nums; }
+.move .since { font-size:.76rem; color:var(--warn); }
+.move svg { display:block; width:100%; height:56px; margin:6px 0 4px; }
+.move .axis { display:flex; justify-content:space-between; color:var(--muted); font-size:.66rem; }
+.move p { font-size:.8rem; margin-top:6px; }
+.up { color:var(--ok); } .down { color:var(--bad); }
+.inv-sum { background:var(--panel); border:1px solid var(--border); border-radius:10px; padding:12px 16px; margin-bottom:10px; }
+.inv-sum p { font-size:.86rem; }
+.stance { font-weight:600; white-space:nowrap; }
+.s-bull { color:var(--ok); } .s-bear { color:var(--bad); } .s-neu { color:var(--muted); } .s-mix { color:var(--warn); }
+td.wrap { white-space:normal; text-align:left; min-width:220px; }
+table.left th, table.left td { text-align:left; vertical-align:top; }
+table.left td { white-space:normal; }
+.move .axis span:nth-child(2) { text-align:center; }
+.secnav { position:sticky; top:0; z-index:5; display:flex; flex-wrap:wrap; gap:6px; padding:8px 0; margin:0 0 14px;
+  background:var(--bg); border-bottom:1px solid var(--border); }
+.secnav a { background:var(--panel2); border:1px solid var(--border); color:var(--text); padding:5px 12px; border-radius:999px; font-size:.8rem; }
+.secnav a:hover { border-color:var(--accent); text-decoration:none; }
+.secnav a b { color:var(--muted); font-weight:500; margin-left:4px; }
+[id^="sec-"] { scroll-margin-top:56px; }
+.mtiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:8px; margin-bottom:10px; }
+.mtiles div { background:var(--panel); border:1px solid var(--border); border-radius:8px; padding:8px 12px; }
+.mtiles span { display:block; color:var(--muted); font-size:.72rem; } .mtiles b { font-size:1.05rem; font-variant-numeric:tabular-nums; }
+.mtiles i { display:block; font-style:normal; font-size:.72rem; color:var(--muted); }
+.mchart { background:var(--panel); border:1px solid var(--border); border-radius:8px; padding:10px 14px; margin-bottom:10px; }
+.mchart svg { display:block; width:100%; height:90px; } .mchart .axis { display:flex; justify-content:space-between; color:var(--muted); font-size:.68rem; }
+.pos { color:var(--ok); } .neg { color:var(--bad); }
+@media (max-width:760px) { .grid { grid-template-columns:minmax(0,1fr); } .wrap { padding:16px 16px 40px; } }
+</style></head>
+<body><div class="wrap">
+<div class="top"><span>分析の視点 ・ 週末版(米国は12/24の半日取引の後、12/25がクリスマスで休場)。米国の株価・金利は2026-12-24(木)のNY引けまで、東京は12/25(金)の引けまで(取得データ)。2年債はFRED(12/22)。署名の表明、年金のリバランス額、入札額、議事要旨の日程は報道・投稿の値</span>
+<select aria-label="号を選択" onchange="location.href=this.value"><option value="2026-12-28.html" selected>2026-12-28</option><option value="2026-12-26.html">2026-12-26</option><option value="2026-12-25.html">2026-12-25</option><option value="2026-12-24.html">2026-12-24</option><option value="2026-12-23.html">2026-12-23</option><option value="2026-12-22.html">2026-12-22</option><option value="2026-12-21.html">2026-12-21</option><option value="2026-12-19.html">2026-12-19</option><option value="2026-12-18.html">2026-12-18</option><option value="2026-12-17.html">2026-12-17</option><option value="2026-12-16.html">2026-12-16</option><option value="2026-12-15.html">2026-12-15</option><option value="2026-12-14.html">2026-12-14</option><option value="2026-12-12.html">2026-12-12</option><option value="2026-12-11.html">2026-12-11</option><option value="2026-12-10.html">2026-12-10</option><option value="2026-12-09.html">2026-12-09</option><option value="2026-12-08.html">2026-12-08</option><option value="2026-12-07.html">2026-12-07</option><option value="2026-12-05.html">2026-12-05</option><option value="2026-12-04.html">2026-12-04</option><option value="2026-12-03.html">2026-12-03</option><option value="2026-12-02.html">2026-12-02</option><option value="2026-12-01.html">2026-12-01</option><option value="2026-11-30.html">2026-11-30</option><option value="2026-11-28.html">2026-11-28</option><option value="2026-11-27.html">2026-11-27</option><option value="2026-11-26.html">2026-11-26</option><option value="2026-11-25.html">2026-11-25</option><option value="2026-11-24.html">2026-11-24</option><option value="2026-11-23.html">2026-11-23</option><option value="2026-11-21.html">2026-11-21</option><option value="2026-11-20.html">2026-11-20</option><option value="2026-11-19.html">2026-11-19</option><option value="2026-11-18.html">2026-11-18</option><option value="2026-11-16.html">2026-11-16</option><option value="2026-11-14.html">2026-11-14</option><option value="2026-11-13.html">2026-11-13</option><option value="2026-11-11.html">2026-11-11</option><option value="2026-11-08.html">2026-11-08</option><option value="2026-11-06.html">2026-11-06</option><option value="2026-11-05.html">2026-11-05</option><option value="2026-11-04.html">2026-11-04</option><option value="2026-11-03.html">2026-11-03</option><option value="2026-10-31.html">2026-10-31</option></select></div>
+<h1>週末版: トランプ大統領は対中半導体法案に『署名する』と表明(報道)。最初の東京(12/25)は装置5社平均-1.36%で、下院可決後の-5%台の売りより小さい。年金の年末の株買いは320億〜630億ドルと報道で割れる。株が債券に負けた10〜12月は過去23年で4回、年末週は2勝2敗。2年と5年は12/9に2024年12月以来の逆転、入札1,830億ドルと議事要旨の週へ</h1><p class="lead">12/24(木)、トランプ大統領は対中の半導体輸出規制法案について『問題を起こし得る法案だが署名する』とNBCに語り、拒否権を否定しました(報道)。前号で『判断は報道で確認できない』とした論点に新しい展開です。署名の日付はまだ伝わっていません。米国は12/24の半日取引のあと休場で、この報道を織り込んだのは12/25の東京だけです。今週は米国の取引が4日(12/28〜12/31)で、2年・5年・7年債の入札が計1,830億ドル、12月FOMCの議事要旨が12/30に予定されています(報道)。今回は、署名表明への東京の反応、年末の年金のリバランスの買い、年末の金利の季節性と2年・5年の逆転を、12/24〜25までのデータで確かめました。</p>
+<nav class="secnav" aria-label="セクション"><a href="#sec-cards">分析の視点<b>3</b></a><a href="#sec-x">Xで拾った論点<b>4</b></a></nav>
+<div class="snap"><div><span>S&amp;P500(12/24、半日)/ 年初来</span><b>7,430.93 (+0.71%) / +8.55%</b></div><div><span>S&amp;P500 10〜12月(9/30→12/24)/ 中期国債ETF IEF</span><b>-2.88% / +3.01%</b></div><div><span>S&amp;P500 9月 / 10月 / 11月 / 12月(24日まで)</span><b>-0.45% / -0.93% / -3.10% / +1.17%</b></div><div><span>日経平均(12/25)</span><b>60,245 (-0.61%)</b></div><div><span>装置5社(東エレク・アドテスト・レーザー・SCREEN・ディスコ)12/25 / 12/18→12/25</span><b>平均-1.36% / 平均-5.77%</b></div><div><span>米2年(FRED、12/22)/ 米5年(12/22)</span><b>4.85% / 4.853%</b></div><div><span>米10年(12/24)/ 年初来</span><b>5.028% / +86.5bp</b></div></div>
+<div class="filters" id="sec-cards"><button class="active" data-t="all">すべて</button><button data-t="政策">政策</button><button data-t="需給・フロー">需給・フロー</button><button data-t="金利・需給">金利・需給</button></div>
+<div class="grid"><article class="card" data-t="政策">
+<div class="meta"><span>政策</span><span class="badge watch">検証: 要観察</span></div>
+<h2>トランプ大統領は対中半導体法案に『署名する』と表明(報道、12/24)。報道後の最初の取引になった東京(12/25)は、装置5社の平均が-1.36%で、アドバンテスト-2.20%、東京エレクトロン-1.75%。下院可決をはさんだ12/22〜23の2日間(東エレク-6.33%、アドテスト-7.27%、SCREEN -8.70%)より下げは小さい。米国では12/24の半日取引の後、本格的な取引はまだない</h2>
+<p>大統領はNBCの電話取材に『多くの問題を起こし得る法案だが署名する』と述べ、拒否権を否定したと報じられています。期限は1/1で、議会が形式的な会合を続けるため会期切れによる廃案(ポケット拒否権)もできないとの報道があります。中国は『首脳間の合意から大きく外れる』と反発しています(報道)。東京では『署名と伝わったことが警戒された』との市況記事(株探)もありますが、どこまで織り込まれたのかをデータで確かめました。</p>
+<h3>データ</h3><ul><li>12/25(金)の東京: 東京エレクトロン -1.75%、アドバンテスト -2.20%、レーザーテック -1.90%、SCREEN -0.86%、ディスコ -0.11%。日経平均は-0.61%(60,245円、株探の報道と一致)</li><li>日経225採用の244銘柄(取得できたもの)の中央値は-0.20%、値上がり96。下落率の順位はアドバンテストが下から15番目、東京エレクトロンが25番目で、売られた側だが投げ売りではない</li><li>12/18→12/25では装置5社の平均が-5.77%(アドバンテスト-9.08%、SCREEN -8.14%、東京エレクトロン-6.79%)、日経平均は-0.39%。下げの大半は可決直後の12/22〜23に出ている</li><li>米国では12/24の半日取引でASML -1.50%、AMD -1.34%、マイクロン -1.41%、SOX -0.90%、エヌビディア +0.72%。発言が引けの前か後かは報道で確認できず、12/28(月)の米国が報道後の最初の本格的な取引になる</li><li>署名は表明だけで、日付と、日本・オランダへの装置規制の要請がどう運用されるかは分からない。12/25は米国休場の薄商い(売買代金4兆円台、報道)の1日だけで、反応を判定するには早い</li></ul>
+<div class="scroll"><table><caption>装置株: 下院可決後と『署名する』報道後の値動き(%、東京の終値)</caption><thead><tr><th>銘柄</th><th>12/22〜23(2日)</th><th>12/25(報道後)</th><th>12/18→12/25</th></tr></thead><tbody><tr><td>東京エレクトロン</td><td>-6.33</td><td>-1.75</td><td>-6.79</td></tr><tr><td>アドバンテスト</td><td>-7.27</td><td>-2.20</td><td>-9.08</td></tr><tr><td>レーザーテック</td><td>-0.94</td><td>-1.90</td><td>-2.69</td></tr><tr><td>SCREEN</td><td>-8.70</td><td>-0.86</td><td>-8.14</td></tr><tr><td>ディスコ</td><td>-3.26</td><td>-0.11</td><td>-2.14</td></tr><tr><td>日経平均</td><td>-0.47</td><td>-0.61</td><td>-0.39</td></tr></tbody></table></div><div class="note">12/22〜23は12/19の終値からの2日間。ディスコとレーザーテックは装置の中でも対中比率が違い、法案の効き方は報道でも確認していない</div>
+<h3>日本株への含意</h3><p>署名で『拒否権なら戻る』という選択肢は消えたように見え、12/25の東京ではその分が小幅に売られました。それでも下院可決直後の2日間ほどの売りにはなっていません。年末の大納会は12/30(報道)で、東京では米国が報道を消化した後の取引が12/29〜30の2日しかありません。12/28の米国で、ASMLや米国の装置株がどう動くかが、年内の日本の装置株の向きを決めやすい形です。</p>
+<h3>見方を変える条件</h3><p>12/28の米国でASMLや米国の装置株が東京より大きく下げれば、まだ織り込みきれていないと読めます。署名の後に対象や猶予が報道で緩めに伝われば、12/22〜23に売られすぎた分の戻りが出る可能性もあります。</p>
+<h3>発信用の一言</h3><p class="post">トランプ氏は対中半導体法案に『署名する』(報道)。報道後の最初の東京(12/25)は装置5社平均-1.4%と、可決直後の2日(東エレク-6.3%、アドテスト-7.3%)より小さい。本番は12/28の米国、ASMLの反応。</p>
+<div class="src">ネタ元: <a href="https://news.bgov.com/tariff-news/trump-to-sign-new-export-controls-legislation-soon-nbc-reports" target="_blank" rel="noopener noreferrer">Bloomberg Government: 大統領が法案に署名すると表明(NBCの報道を引用)</a> / <a href="https://www.freemalaysiatoday.com/category/highlight/2026/12/25/trump-says-will-not-veto-us-chip-export-control-bill" target="_blank" rel="noopener noreferrer">Free Malaysia Today: 拒否権は使わないと発言(報道、12/25)</a> / <a href="https://taipeitimes.com/News/biz/archives/2026/12/26/2003870095" target="_blank" rel="noopener noreferrer">Taipei Times: 署名表明と台湾の半導体(報道、12/26)</a> / <a href="https://s.kabutan.jp/news/n202612251245/" target="_blank" rel="noopener noreferrer">株探: 12/25の日経平均は370円安、半導体規制の署名報道を警戒(報道)</a></div>
+</article><article class="card" data-t="需給・フロー">
+<div class="meta"><span>需給・フロー</span><span class="badge warn">検証: 条件付き</span></div>
+<h2>年金の年末の株買いの見積もりは、ゴールドマンの320億ドル(報道)と630億ドル(報道)で割れる。データでは、S&amp;P500は10〜12月(12/24まで)に-2.88%、中期国債ETF IEFは+3.01%と株が債券に負けた。2003〜2025年に株が負けた10〜12月は4回だけで、年末週(12/24→12/31)は2勝2敗、中央値+2.00%。4回のうち2回は2008年と2018年の急落後で、今年の負け幅(-5.89pt)に近いのは2007年(-1.88%)</h2>
+<p>ゴールドマンのトレーディング部門は、年金が月末までに米国株を約320億ドル買うと見積もり、2000年以降の上位5%の規模としています(報道)。一方、月次と四半期と年次のリバランスが重なるとして約630億ドル、25年で2番目との報道・投稿もあります(未検証)。JPモルガンは年金などで年末に1,400億ドルの株買いと見ています(報道)。『機械的な買いが年末を支える』という話が本当に効くのかを、株と債券の10〜12月の差で確かめました。</p>
+<h3>データ</h3><ul><li>今年の10〜12月(9/30→12/24): S&amp;P500 -2.88%、IEF +3.01%、差-5.89pt。月次では9月-0.45%、10月-0.93%、11月-3.10%と3か月続けて下げ、12月は24日までで+1.17%</li><li>年初来では株が上(S&amp;P500 +8.55%、IEF -1.77%)で、年次で配分を戻す年金には株の売りになり得る。四半期では買い、年では売りと向きが逆で、見積もりが割れる理由の一つと考えられる(推測)</li><li>2003〜2025年の23年で、年末週(12/24→12/31)のS&amp;P500は上昇11回、中央値-0.03%とほぼ五分</li><li>10〜12月に株が債券に負けた4年(2007、2008、2012、2018)は、年末週の中央値+2.00%(上昇2回)。株が勝った19年は中央値-0.14%(上昇9回)。株と債券の差と年末週の相関は-0.63だが、2008年(+4.04%)と2018年(+6.62%)の急落後の戻りが大きく効いている</li><li>n=4と非常に少なく、年金の実際の売買額はデータにない。IEFは価格のみ(利払いを含まない)で、年金の実際の配分(長期債中心)とも違う</li></ul>
+<div class="scroll"><table><caption>10〜12月に株が債券(IEF)に負けた年の年末(%)</caption><thead><tr><th>年</th><th>S&amp;P500 9/30→12/24</th><th>IEF 同</th><th>差(pt)</th><th>S&amp;P500 12/24→12/31</th><th>S&amp;P500 12/24→1/15</th></tr></thead><tbody><tr><td>2007</td><td>-1.98</td><td>+3.70</td><td>-5.69</td><td>-1.88</td><td>-7.72</td></tr><tr><td>2008</td><td>-25.57</td><td>+12.57</td><td>-38.14</td><td>+4.04</td><td>-2.81</td></tr><tr><td>2012</td><td>-0.97</td><td>-0.48</td><td>-0.49</td><td>-0.03</td><td>+3.20</td></tr><tr><td>2018</td><td>-19.32</td><td>+3.14</td><td>-22.45</td><td>+6.62</td><td>+11.02</td></tr><tr><td>2026</td><td>-2.88</td><td>+3.01</td><td>-5.89</td><td>-</td><td>-</td></tr></tbody></table></div><div class="note">IEFの取得データが2002年からのため2003年以降。各日以前の最終終値で計算</div>
+<h3>日本株への含意</h3><p>米国の年金の買いが年末の米国株を支えるなら、東京の大納会(12/30)と大発会の前の米国が底堅くなりやすく、日経平均の6万円維持(報道の焦点)にも追い風です。ただ過去の例は少なく、2007年のように株が負けた年でも年末週が下げた例があります。買いが入るとすれば12/31の米国の引けにかけてが中心で、東京の年内の取引には間に合わない点にも注意が要ります。</p>
+<h3>見方を変える条件</h3><p>12/28〜12/31にS&amp;P500が上がらず、債券が買われれば、四半期の株買いより年次の株売りが勝ったと読めます。12/31の引けにかけての出来高と値動きで確かめられます。</p>
+<h3>発信用の一言</h3><p class="post">年金の年末の株買い、見積もりは320億ドルと630億ドルで割れる(報道)。10〜12月は株-2.9%、中期債+3.0%。ただ年初来では株が上で、年次では売り側。株が債券に負けた10〜12月は2003年以降4回、年末週は2勝2敗。</p>
+<div class="src">ネタ元: <a href="https://www.thestar.com.my/business/business-news/2026/12/24/goldman-sees-funds-powering-sp-rebound" target="_blank" rel="noopener noreferrer">The Star: ゴールドマン、年金とCTAが反発を支えると予想(報道、12/24)</a> / <a href="https://hedgeweek.com/news/hedge-funds-and-ctas-support-s-p-500-rebound-goldman-sachs-says" target="_blank" rel="noopener noreferrer">Hedgeweek: 年金の買い約320億ドル、2000年以降の上位5%(報道)</a> / <a href="https://longbridge.com/en/news/309238016" target="_blank" rel="noopener noreferrer">Longbridge: 約630億ドル、月次と四半期が重なる(報道、未検証)</a> / <a href="https://www.swissinfo.ch/eng/jpmorgan-strategists-see-%24140-billion-stock-buying-into-year-end/92558720" target="_blank" rel="noopener noreferrer">swissinfo: JPモルガン、年末に1,400億ドルの株買い(報道)</a> / <a href="https://x.com/KobeissiLetter/status/2135108151347495218" target="_blank" rel="noopener noreferrer">Kobeissi Letter(X): 年金が月末までに630億ドル買い(投稿・未検証)</a></div>
+</article><article class="card" data-t="金利・需給">
+<div class="meta"><span>金利・需給</span><span class="badge warn">検証: 条件付き</span></div>
+<h2>2年債と5年債の利回りは12/9に逆転し、2024年12月17日以来(取得データで確認)。Xの『2年ぶり』の投稿は支持できる。ただ12月の差は-1.5〜+1.5bpの範囲で、ほぼ水平。今週は2年・5年・7年債の入札が計1,830億ドル、議事要旨は12/30(報道)。2000年以降の26年で、10年金利は12/24→1/31に11回上昇、中央値-3.6bpと年末年始は下がる年が多いが、直近10年は5勝5敗</h2>
+<p>Xでは『2年債の利回りが5年債を上回るのは2024年12月以来で、Fedが何かを壊すと市場が見ている合図』との投稿があります(未検証)。今週は年末の薄商いの中で、2年・5年・7年債の入札が計1,830億ドル(報道)あり、12月FOMC(利上げ)の議事要旨も控えます。1月の利上げが織り込まれている(報道)中で、年末の金利がどちらに動きやすいかを確かめました。</p>
+<h3>データ</h3><ul><li>5年(CBOEの^FVX)−2年(FRED DGS2)の差は、2026年に入って初めてマイナスになったのが2026-12-09で、その前のマイナスは2024-12-17。2026年のマイナスは6日、最も深くて-1.5bp。最新は2026-12-22で2年4.85%、5年4.853%、差+0.3bp</li><li>12月初めの差は+4.7〜+6.9bpで、12/9のFOMC(利上げ)の前後で縮んだ。逆転といっても1〜2bpで、ほぼ水平</li><li>10年金利(^TNX)の12/24→12/31は26年で上昇12回(中央値-0.6bp)、12/24→1/31は上昇11回(中央値-3.6bp)。12/24に4%以上だった9年は上昇4回(中央値-2.2bp)。直近10年は上昇5回(中央値+2.2bp)</li><li>12/24→1/31に10年金利が上がった11年の日経平均は中央値+3.10%(上昇8回)、下がった15年は中央値-1.01%(上昇6回)</li><li>10年金利は12/24で5.028%(12/23から変化なしで、取得データが更新されていない可能性)、年初来+86.5bp。2年と5年は出所が違い(FREDとCBOE)、1bp程度の差は出所の違いで生じ得る。入札の結果はまだなく、検証していない</li></ul>
+<div class="scroll"><table><caption>12月の5年−2年の差(bp)</caption><thead><tr><th>日付</th><th>差</th></tr></thead><tbody><tr><td>12-01</td><td>+4.7</td></tr><tr><td>12-02</td><td>+5.9</td></tr><tr><td>12-03</td><td>+6.3</td></tr><tr><td>12-04</td><td>+6.9</td></tr><tr><td>12-07</td><td>+4.7</td></tr><tr><td>12-08</td><td>+1.8</td></tr><tr><td>12-09</td><td>-0.2</td></tr><tr><td>12-10</td><td>-0.5</td></tr><tr><td>12-11</td><td>-0.6</td></tr><tr><td>12-14</td><td>-1.5</td></tr><tr><td>12-15</td><td>+0.3</td></tr><tr><td>12-16</td><td>+1.5</td></tr><tr><td>12-17</td><td>-0.5</td></tr><tr><td>12-18</td><td>+0.8</td></tr><tr><td>12-21</td><td>-0.6</td></tr><tr><td>12-22</td><td>+0.3</td></tr></tbody></table></div><div class="note">5年は^FVX、2年はFRED DGS2。FREDの2年は12/22が最新</div>
+<h3>日本株への含意</h3><p>2年と5年の逆転が続くのは、市場が『利上げは近いうちに終わる』と見ている形で、1月の利上げの後の利下げを先取りし始めれば、ドル円の上値を抑える材料になり得ます。一方、年末の入札が不調で5年以上の金利が上がれば、逆転は解消し、日米金利差の拡大から円安と日本の輸出株に追い風という読み方になります。過去26年では、年末から1月末に米10年金利が上がった年のほうが日経平均は強く(中央値+3.10%対-1.01%)、金利上昇がそのまま日本株の逆風になってはいません。ただn=11とn=15で、円安を通じた効果も混ざっています。</p>
+<h3>見方を変える条件</h3><p>今週の入札が不調(落札利回りが入札前の水準を上回る)で5年以上の金利が上がれば、『逆転=Fedがやりすぎる合図』という読みより、供給の重さが勝っていると見るべきです。議事要旨で追加の利上げに慎重な意見が多ければ、2年が下がり逆転は解消しやすくなります。</p>
+<h3>発信用の一言</h3><p class="post">2年と5年の利回りが12/9に逆転、2024年12月以来(取得データ)。ただ差は-1.5〜+1.5bpでほぼ水平。今週は入札1,830億ドルと議事要旨(報道)。10年金利は2000年以降、年末から1月末に下がった年が26年中15回。</p>
+<div class="src">ネタ元: <a href="https://x.com/FrankCurzio/status/2131883083620377054" target="_blank" rel="noopener noreferrer">Frank Curzio(X): 2年が5年を上回るのは2024年12月以来(投稿・未検証)</a> / <a href="https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes" target="_blank" rel="noopener noreferrer">Kalkine: 年末週に1,830億ドルの入札と議事要旨(報道)</a> / <a href="https://tradingeconomics.com/articles/12242026175241.htm" target="_blank" rel="noopener noreferrer">Trading Economics: 12/28の週の予定(報道)</a> / <a href="https://thedailyrip.stocktwits.com/p/the-weekend-rip-dec-28" target="_blank" rel="noopener noreferrer">Stocktwits The Weekend Rip: 12/28(報道)</a></div>
+</article></div>
+
+
+
+<h2 class="section" id="sec-x">Xで拾った論点</h2><div class="x"><p><a href="https://x.com/KobeissiLetter/status/2135108151347495218" target="_blank" rel="noopener noreferrer">「年金が月末までに630億ドルの米国株を買う、過去2番目」(Kobeissi Letter、投稿)</a>（未検証(報道では320億ドルの見積もりもあり食い違う)）</p><p>カード2</p></div><div class="x"><p><a href="https://x.com/FrankCurzio/status/2131883083620377054" target="_blank" rel="noopener noreferrer">「2年債の利回りが5年債を上回るのは2024年12月以来」(Frank Curzio、投稿)</a>（未検証(取得データでは逆転の時期は一致)）</p><p>カード3</p></div><div class="x"><p><a href="https://x.com/marketsday/status/2132454806841340409" target="_blank" rel="noopener noreferrer">「2027年末のS&amp;P500目標の中央値8,600、全社が上昇予想」(Markets Today、投稿)</a>（未検証）</p><p>前号で検証済み。新しい展開なし</p></div><div class="x"><p><a href="https://x.com/SquawkCNBC/status/2130300074420822339" target="_blank" rel="noopener noreferrer">「モルガン・スタンレーのウィルソン氏、年末か2027年初めに力強い上昇」(CNBC Squawk Box、投稿)</a>（未検証）</p><p>カード2の年末の需給の背景</p></div>
+<p class="method">週末版(米国12/25休場)。米国の株価・金利は2026-12-24(木)の半日取引のNY引け、東京は12/25(金)の引けまでの取得データ(insights/analysis/2026-12-28.py、結果は insights/data/analysis/2026-12-28.json)。東京の装置株は daily-review/data/prices_jp.parquet。年末の株と債券の比較は2003〜2025年(IEFの取得データが2002年から、n=23、条件付きn=4)、10年金利の年末年始は2000〜2025年(n=26)で、いずれも傾向にすぎない。2年は FRED DGS2(12/22が最新)、5年はCBOEの^FVXで出所が異なる。大統領の発言、年金のリバランス額、入札額、議事要旨の日程は報道・投稿の値で、一次資料は確認していない。big_moves と investors は新しい米国の取引日がないため省略。WebFetch は一部のサイトに接続できず、検索結果の要約で確認した範囲に限る。Xはタイムラインを直接読まず、検索経由で見つかった投稿のみ。X投稿は要約で、内容は未検証。売買の推奨ではありません。 情報提供を目的としたもので、投資勧誘ではありません。</p>
+</div><script>
+document.querySelectorAll('.filters button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('.filters button').forEach(x => x.classList.remove('active'));
+  b.classList.add('active');
+  document.querySelectorAll('.card').forEach(c => {
+    c.style.display = (b.dataset.t === 'all' || c.dataset.t === b.dataset.t) ? '' : 'none';
+  });
+});
+</script></body></html>
