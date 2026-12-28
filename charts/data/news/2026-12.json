@@ -1188,6 +1188,37 @@
           }
         }
       ]
+    },
+    "us": {
+      "items": [
+        {
+          "title": "米国のキューバ攻撃でS&P500 -0.16%の7,418.97、ドル高・金安",
+          "detail": "大統領が『差し迫った脅威』を理由にキューバの無人機・ミサイル計画を攻撃したと報道。ハイテク中心に売られた後、下げ幅を縮めた。ドル指数は+0.35%、金先物は-1.09%、防衛株は小幅高、クルーズ株は小安い。",
+          "direction": "down",
+          "source": {
+            "label": "Al Jazeera(報道)",
+            "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike"
+          }
+        },
+        {
+          "title": "ペンタゴンが中国CXMTを1260Hリストから除外、メモリ株が寄り前に急落",
+          "detail": "マイクロンは寄り前-4.2%と報道されたが、引けは-1.83%まで戻した。サンディスクは+0.27%で引けた。除外は商務省のエンティティリストとは別で、再指定の権利は留保と報道。",
+          "direction": "down",
+          "source": {
+            "label": "Yahoo Finance(報道)",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/memory-stocks-slide-pentagon-removes-144108446.html"
+          }
+        },
+        {
+          "title": "対中半導体法案は署名なしで1/1成立の見通し、ASMLは+4.28%",
+          "detail": "大統領は12/27に署名しないが成立は容認すると表明(報道)。積極的な執行より軽いとの受け止めでASMLが上昇したとの解説がある。SOXは+0.84%。2年債入札は4.864%と2024年5月以来の高さ(報道)。",
+          "direction": "up",
+          "source": {
+            "label": "Washington Post(報道)",
+            "url": "https://www.washingtonpost.com/politics/2026/12/27/trump-let-chip-export-restrictions-become-law-without-his-signature/"
+          }
+        }
+      ]
     }
   }
 }
