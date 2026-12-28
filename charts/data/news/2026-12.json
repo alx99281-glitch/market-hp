@@ -1156,5 +1156,38 @@
         }
       ]
     }
+  },
+  "2026-12-28": {
+    "jp": {
+      "items": [
+        {
+          "title": "日経平均は297円安の59,947円と続落、12/17以来の6万円割れ。TOPIXは+0.14%と反発",
+          "detail": "ソフトバンクGとファーストリテイリングの2銘柄で約165円押し下げ。プライムは値上がり931・値下がり552、売買代金は5兆1,176億円。海運、銀行、非鉄金属が上昇し、サービス、情報・通信が下落。",
+          "direction": "down",
+          "source": {
+            "label": "株探(報道)",
+            "url": "https://kabutan.jp/news/marketnews/?b=n202612281009"
+          }
+        },
+        {
+          "title": "トランプ大統領が対中半導体輸出規制法案に署名せず、成立は容認と表明",
+          "detail": "12/27に表明し、法案は1月1日に署名なしで成立する見通し。韓国はKOSPIが-2.05%、SKハイニックスが-3.74%と半導体株が売られた。",
+          "direction": "down",
+          "source": {
+            "label": "Washington Post(報道)",
+            "url": "https://www.washingtonpost.com/politics/2026/12/27/trump-let-chip-export-restrictions-become-law-without-his-signature/"
+          }
+        },
+        {
+          "title": "円は162円台後半に下落、7月の介入以来の安値水準",
+          "detail": "日銀の12月会合の『主な意見』が慎重と受け止められたうえ、終盤は米国のキューバ攻撃を受けた有事のドル買いが入った。",
+          "direction": "down",
+          "source": {
+            "label": "時事通信(報道)",
+            "url": "https://finance.yahoo.co.jp/news/detail/c122b17fc0dbf8c3aaf30036b45f4529b10b661e"
+          }
+        }
+      ]
+    }
   }
 }
