@@ -1252,6 +1252,37 @@
      }
     }
    ]
+  },
+  "us": {
+   "items": [
+    {
+     "title": "S&P500は-0.34%の7,393.40と続落、大型テックが重荷",
+     "detail": "ナスダック総合は-0.6%。S&P500採用銘柄の約7割が下げ、アルファベット-1.7%、エヌビディアも下げた(報道)。",
+     "direction": "down",
+     "source": {
+      "label": "BNN Bloomberg(AP、報道)",
+      "url": "https://www.bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+     }
+    },
+    {
+     "title": "7年債入札が不調、10年金利は5.06%に上昇",
+     "detail": "440億ドルを4.985%で落札、応札倍率2.30倍は2021年12月以来の低さ、海外勢とされる間接入札は50.5%(報道)。",
+     "direction": "down",
+     "source": {
+      "label": "Seeking Alpha(報道)",
+      "url": "https://seekingalpha.com/news/4687340-u-s-7-year-notes-draw-weakest-demand-in-years-at-final-2026-coupon-auction?feed_item_type=news"
+     }
+    },
+    {
+     "title": "マイクロンが-4.5%で7日続落",
+     "detail": "対中半導体規制法の成立、中国CXMTの軍関連リスト除外、ウェルズ・ファーゴの格下げの後の売りが続いた(報道)。",
+     "direction": "down",
+     "source": {
+      "label": "Invezz(報道)",
+      "url": "https://invezz.com/uk/news/2026/12/29/why-micron-shares-are-down-on-tuesday/"
+     }
+    }
+   ]
   }
  }
 }
