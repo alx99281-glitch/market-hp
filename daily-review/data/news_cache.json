@@ -10056,5 +10056,127 @@
       }
     ],
     "searched_at": "2026-12-25T14:29:10.461312+00:00"
+  },
+  "us:2026-12-28:sector_internal_dispersion:Industrials": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates」「Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1」「Nvidia may be a coiled spring. Here's how Mike Khouw is trading it」",
+    "sources": [
+      {
+        "title": "CNBC Economy: The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+        "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+      },
+      {
+        "title": "CNBC Economy: Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+        "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
+      },
+      {
+        "title": "CNBC Economy: Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+        "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html"
+      }
+    ],
+    "searched_at": "2026-12-29T03:54:54.755420+00:00"
+  },
+  "us:2026-12-28:sector_internal_dispersion:Materials": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Basic Materials Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Basic Materials Roundup: Market Talk",
+        "url": "https://www.wsj.com/finance/commodities-futures/basic-materials-roundup-market-talk-dd293bd7?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-29T03:54:54.770936+00:00"
+  },
+  "us:2026-12-28:sector_internal_dispersion:Real Estate": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates」「Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1」「Nvidia may be a coiled spring. Here's how Mike Khouw is trading it」",
+    "sources": [
+      {
+        "title": "CNBC Economy: The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+        "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+      },
+      {
+        "title": "CNBC Economy: Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+        "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
+      },
+      {
+        "title": "CNBC Economy: Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+        "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html"
+      }
+    ],
+    "searched_at": "2026-12-29T03:54:54.785258+00:00"
+  },
+  "us:2026-12-28:sector:Materials": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Basic Materials Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Basic Materials Roundup: Market Talk",
+        "url": "https://www.wsj.com/finance/commodities-futures/basic-materials-roundup-market-talk-dd293bd7?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-29T03:54:55.185537+00:00"
+  },
+  "us:2026-12-28:sector:Financials": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Coinbase Loses Estimated $86 Million in Christmas Day Hack」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
+        "url": "https://www.wsj.com/business/coinbase-loses-estimated-86-million-in-christmas-day-hack-ba64ce06?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-29T03:54:55.236805+00:00"
+  },
+  "jp:2026-12-28:sector_internal_dispersion:食品": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「食品値上げ 来年1-4月に4919品目」「ニチレイ サイバー攻撃影響などで売り上げ50億円減少の見通し」「農林水産物 食品の輸出額 上半期2年連続で過去最高に」",
+    "sources": [
+      {
+        "title": "Yahoo!ニュース 経済: 食品値上げ 来年1-4月に4919品目",
+        "url": "https://news.yahoo.co.jp/pickup/6608022?source=rss"
+      },
+      {
+        "title": "NHK 経済: ニチレイ サイバー攻撃影響などで売り上げ50億円減少の見通し",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199521000.html"
+      },
+      {
+        "title": "NHK 経済: 農林水産物 食品の輸出額 上半期2年連続で過去最高に",
+        "url": "http://www3.nhk.or.jp/news/html/20260804/k10015195821000.html"
+      }
+    ],
+    "searched_at": "2026-12-29T03:55:42.433168+00:00"
+  },
+  "jp:2026-12-28:sector:銀行": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「SBI新生銀行 14地銀と協定締結 大型案件融資目指す」",
+    "sources": [
+      {
+        "title": "NHK 経済: SBI新生銀行 14地銀と協定締結 大型案件融資目指す",
+        "url": "http://www3.nhk.or.jp/news/html/20260805/k10015197461000.html"
+      }
+    ],
+    "searched_at": "2026-12-29T03:55:42.627105+00:00"
+  },
+  "jp:2026-12-28:sector:食品": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「食品値上げ 来年1-4月に4919品目」「ニチレイ サイバー攻撃影響などで売り上げ50億円減少の見通し」「農林水産物 食品の輸出額 上半期2年連続で過去最高に」",
+    "sources": [
+      {
+        "title": "Yahoo!ニュース 経済: 食品値上げ 来年1-4月に4919品目",
+        "url": "https://news.yahoo.co.jp/pickup/6608022?source=rss"
+      },
+      {
+        "title": "NHK 経済: ニチレイ サイバー攻撃影響などで売り上げ50億円減少の見通し",
+        "url": "http://www3.nhk.or.jp/news/html/20260807/k10015199521000.html"
+      },
+      {
+        "title": "NHK 経済: 農林水産物 食品の輸出額 上半期2年連続で過去最高に",
+        "url": "http://www3.nhk.or.jp/news/html/20260804/k10015195821000.html"
+      }
+    ],
+    "searched_at": "2026-12-29T03:55:42.645642+00:00"
+  },
+  "jp:2026-12-28:sector:機械": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「三菱重工業 次世代型原子炉「SMR」国内実用化に向け本格開発へ」",
+    "sources": [
+      {
+        "title": "NHK 経済: 三菱重工業 次世代型原子炉「SMR」国内実用化に向け本格開発へ",
+        "url": "http://www3.nhk.or.jp/news/html/20260805/k10015196481000.html"
+      }
+    ],
+    "searched_at": "2026-12-29T03:55:42.663583+00:00"
   }
 }
