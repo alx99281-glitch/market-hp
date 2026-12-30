@@ -1316,6 +1316,37 @@
      }
     }
    ]
+  },
+  "us": {
+   "items": [
+    {
+     "title": "FOMC議事要旨はタカ派、S&P500は3日続落",
+     "detail": "12/8〜9の議事要旨で、ほぼ全員がさらなる利上げを想定し、2人は0.5%の利上げも検討していた。S&P500は約0.8%安の7,331.44(報道の終値)、ダウは-0.98%で12/22以来の5万ドル割れ。株は公表前から下げていたとの報道もある。",
+     "direction": "down",
+     "source": {
+      "label": "The Company Chronicle: 利上げの示唆で米株安、S&P500 -0.8%(報道)",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
+     }
+    },
+    {
+     "title": "小型株と半導体が下げを主導、金利は低下",
+     "detail": "ラッセル2000は-1.53%、半導体株指数は-1.49%と下げが大きかった。10年金利は5.06%前後とほぼ横ばいで、債券市場の売りにはならなかった(報道)。VIXは+8%の16.8。",
+     "direction": "down",
+     "source": {
+      "label": "IBTimes: 議事要旨はタカ派、米株は3日続落(報道)",
+      "url": "https://www.ibtimes.com/stocks-fall-fed-minutes-further-rate-hikes-3811453"
+     }
+    },
+    {
+     "title": "サイバーセキュリティ株は逆行高",
+     "detail": "市場全体が下げる中でサイバーセキュリティ株が上昇し、CIBR、パロアルト、クラウドフレアが最高値を更新した。",
+     "direction": "up",
+     "source": {
+      "label": "MLQ: S&P500 -0.8%、ダウは5万ドル割れ、サイバー株は上昇(報道)",
+      "url": "https://mlq.ai/news/sp-500-falls-08-as-dow-slips-below-50000-and-cyber-stocks-rally/"
+     }
+    }
+   ]
   }
  }
 }
