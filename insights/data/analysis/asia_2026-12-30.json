@@ -1,0 +1,1752 @@
+{
+ "prices_jp_last_date": "2026-12-29",
+ "snapshot": {
+  "^N225": {
+   "name": "日経平均",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 61060.46,
+   "prev_close": 60755.81,
+   "d1": 0.5,
+   "prev_d1": 1.35,
+   "sigma": 0.26,
+   "n_abs_ge_today": 543,
+   "n_hist": 811,
+   "d5": 1.44,
+   "d21": 1.17,
+   "open_pct": -0.31,
+   "high_pct": 0.66,
+   "low_pct": -0.41,
+   "open_to_close": 0.82
+  },
+  "^KS11": {
+   "name": "KOSPI",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 5177.8,
+   "prev_close": 5238.44,
+   "d1": -1.16,
+   "prev_d1": 1.93,
+   "sigma": -0.32,
+   "n_abs_ge_today": 332,
+   "n_hist": 808,
+   "d5": 0.08,
+   "d21": -0.83,
+   "open_pct": -1.49,
+   "high_pct": -0.95,
+   "low_pct": -1.92,
+   "open_to_close": 0.33
+  },
+  "^TWII": {
+   "name": "台湾加権",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 39075.91,
+   "prev_close": 38774.44,
+   "d1": 0.78,
+   "prev_d1": 2.39,
+   "sigma": 0.36,
+   "n_abs_ge_today": 392,
+   "n_hist": 807,
+   "d5": 1.06,
+   "d21": -4.97,
+   "open_pct": -0.14,
+   "high_pct": 0.9,
+   "low_pct": -1.03,
+   "open_to_close": 0.92
+  },
+  "^HSI": {
+   "name": "ハンセン",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 22723.81,
+   "prev_close": 22496.09,
+   "d1": 1.01,
+   "prev_d1": 0.5,
+   "sigma": 0.86,
+   "n_abs_ge_today": 350,
+   "n_hist": 817,
+   "d5": 2.22,
+   "d21": -0.78,
+   "open_pct": -0.31,
+   "high_pct": 1.34,
+   "low_pct": -0.33,
+   "open_to_close": 1.33
+  },
+  "000001.SS": {
+   "name": "上海総合",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 3583.57,
+   "prev_close": 3562.5,
+   "d1": 0.59,
+   "prev_d1": 0.25,
+   "sigma": 0.63,
+   "n_abs_ge_today": 344,
+   "n_hist": 805,
+   "d5": 0.14,
+   "d21": -1.91,
+   "open_pct": -0.26,
+   "high_pct": 0.82,
+   "low_pct": -0.29,
+   "open_to_close": 0.86
+  },
+  "^NSEI": {
+   "name": "Nifty50",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 25078.65,
+   "prev_close": 25274.85,
+   "d1": -0.78,
+   "prev_d1": -0.46,
+   "sigma": -0.83,
+   "n_abs_ge_today": 227,
+   "n_hist": 818,
+   "d5": -1.52,
+   "d21": -4.1,
+   "open_pct": 0.19,
+   "high_pct": 0.88,
+   "low_pct": -0.98,
+   "open_to_close": -0.96
+  },
+  "^BSESN": {
+   "name": "SENSEX",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 82181.98,
+   "prev_close": 82181.98,
+   "d1": 0.0,
+   "prev_d1": -0.41,
+   "sigma": 0.0,
+   "n_abs_ge_today": 816,
+   "n_hist": 816,
+   "d5": -0.78,
+   "d21": -3.34,
+   "open_pct": 0.24,
+   "high_pct": 0.92,
+   "low_pct": -0.87,
+   "open_to_close": -0.24
+  },
+  "^STI": {
+   "name": "STI",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 4858.02,
+   "prev_close": 4889.53,
+   "d1": -0.64,
+   "prev_d1": 1.28,
+   "sigma": -0.79,
+   "n_abs_ge_today": 231,
+   "n_hist": 836,
+   "d5": 1.55,
+   "d21": -2.62,
+   "open_pct": -0.12,
+   "high_pct": 0.09,
+   "low_pct": -0.64,
+   "open_to_close": -0.53
+  },
+  "^JKSE": {
+   "name": "インドネシア",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 5151.49,
+   "prev_close": 5120.6,
+   "d1": 0.6,
+   "prev_d1": -1.03,
+   "sigma": 0.33,
+   "n_abs_ge_today": 416,
+   "n_hist": 794,
+   "d5": -0.78,
+   "d21": -3.5,
+   "open_pct": -0.1,
+   "high_pct": 0.94,
+   "low_pct": -0.32,
+   "open_to_close": 0.71
+  },
+  "^KLSE": {
+   "name": "マレーシア",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 1582.98,
+   "prev_close": 1576.49,
+   "d1": 0.41,
+   "prev_d1": 1.08,
+   "sigma": 0.65,
+   "n_abs_ge_today": 369,
+   "n_hist": 817,
+   "d5": 3.71,
+   "d21": -1.64,
+   "open_pct": -0.25,
+   "high_pct": 0.41,
+   "low_pct": -0.39,
+   "open_to_close": 0.66
+  },
+  "^AXJO": {
+   "name": "ASX200",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 9075.8,
+   "prev_close": 9078.0,
+   "d1": -0.02,
+   "prev_d1": 0.57,
+   "sigma": -0.03,
+   "n_abs_ge_today": 821,
+   "n_hist": 843,
+   "d5": 2.26,
+   "d21": 2.74,
+   "open_pct": 0.0,
+   "high_pct": 0.09,
+   "low_pct": -0.43,
+   "open_to_close": -0.02
+  },
+  "005930.KS": {
+   "name": "サムスン電子",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 176100.0,
+   "prev_close": 181100.0,
+   "d1": -2.76,
+   "prev_d1": 1.34,
+   "sigma": -0.55,
+   "n_abs_ge_today": 206,
+   "n_hist": 807,
+   "d5": -1.57,
+   "d21": -8.14,
+   "open_pct": -2.1,
+   "high_pct": -1.93,
+   "low_pct": -3.31,
+   "open_to_close": -0.68
+  },
+  "000660.KS": {
+   "name": "SKハイニックス",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 1124000.0,
+   "prev_close": 1157000.0,
+   "d1": -2.85,
+   "prev_d1": 2.03,
+   "sigma": -0.48,
+   "n_abs_ge_today": 325,
+   "n_hist": 807,
+   "d5": -4.91,
+   "d21": -9.14,
+   "open_pct": -2.94,
+   "high_pct": -2.16,
+   "low_pct": -4.15,
+   "open_to_close": 0.09
+  },
+  "2330.TW": {
+   "name": "TSMC",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 2175.0,
+   "prev_close": 2140.0,
+   "d1": 1.64,
+   "prev_d1": 0.94,
+   "sigma": 0.72,
+   "n_abs_ge_today": 289,
+   "n_hist": 807,
+   "d5": 1.4,
+   "d21": -4.29,
+   "open_pct": -0.23,
+   "high_pct": 1.87,
+   "low_pct": -0.47,
+   "open_to_close": 1.87
+  },
+  "6857.T": {
+   "name": "アドバンテスト",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 27210.0,
+   "prev_close": 27200.0,
+   "d1": 0.04,
+   "prev_d1": 3.26,
+   "sigma": 0.01,
+   "n_abs_ge_today": 805,
+   "n_hist": 811,
+   "d5": 0.2,
+   "d21": -3.03,
+   "open_pct": -1.47,
+   "high_pct": 0.31,
+   "low_pct": -2.81,
+   "open_to_close": 1.53
+  },
+  "8035.T": {
+   "name": "東京エレクトロン",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 8136.0,
+   "prev_close": 8220.0,
+   "d1": -1.02,
+   "prev_d1": 2.92,
+   "sigma": -0.26,
+   "n_abs_ge_today": 540,
+   "n_hist": 811,
+   "d5": 0.93,
+   "d21": -5.45,
+   "open_pct": -1.5,
+   "high_pct": -0.62,
+   "low_pct": -2.53,
+   "open_to_close": 0.48
+  },
+  "285A.T": {
+   "name": "キオクシア",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 9081.0,
+   "prev_close": 8724.0,
+   "d1": 4.09,
+   "prev_d1": 1.92,
+   "sigma": 0.59,
+   "n_abs_ge_today": 218,
+   "n_hist": 492,
+   "d5": -1.19,
+   "d21": -4.21,
+   "open_pct": -1.72,
+   "high_pct": 5.01,
+   "low_pct": -3.3,
+   "open_to_close": 5.91
+  },
+  "4062.T": {
+   "name": "イビデン",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 5613.0,
+   "prev_close": 5597.0,
+   "d1": 0.29,
+   "prev_d1": 2.43,
+   "sigma": 0.04,
+   "n_abs_ge_today": 752,
+   "n_hist": 811,
+   "d5": 1.45,
+   "d21": -4.99,
+   "open_pct": -1.38,
+   "high_pct": 0.73,
+   "low_pct": -3.36,
+   "open_to_close": 1.68
+  },
+  "9984.T": {
+   "name": "ソフトバンクG",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 4387.0,
+   "prev_close": 4377.0,
+   "d1": 0.23,
+   "prev_d1": 0.97,
+   "sigma": 0.04,
+   "n_abs_ge_today": 762,
+   "n_hist": 811,
+   "d5": -0.95,
+   "d21": 35.61,
+   "open_pct": -1.49,
+   "high_pct": 1.21,
+   "low_pct": -3.36,
+   "open_to_close": 1.74
+  },
+  "2516.T": {
+   "name": "グロース250ETF",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 568.9,
+   "prev_close": 565.0,
+   "d1": 0.69,
+   "prev_d1": 2.99,
+   "sigma": 0.32,
+   "n_abs_ge_today": 524,
+   "n_hist": 810,
+   "d5": 3.76,
+   "d21": 4.89,
+   "open_pct": -0.35,
+   "high_pct": 0.69,
+   "low_pct": -1.03,
+   "open_to_close": 1.05
+  },
+  "1343.T": {
+   "name": "東証REIT ETF",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 1909.0,
+   "prev_close": 1907.0,
+   "d1": 0.1,
+   "prev_d1": -0.05,
+   "sigma": 0.12,
+   "n_abs_ge_today": 686,
+   "n_hist": 810,
+   "d5": 1.92,
+   "d21": 8.34,
+   "open_pct": 0.13,
+   "high_pct": 0.71,
+   "low_pct": -0.05,
+   "open_to_close": -0.03
+  },
+  "1489.T": {
+   "name": "高配当50ETF",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 3622.0,
+   "prev_close": 3579.0,
+   "d1": 1.2,
+   "prev_d1": 0.65,
+   "sigma": 0.93,
+   "n_abs_ge_today": 210,
+   "n_hist": 810,
+   "d5": 2.99,
+   "d21": 1.91,
+   "open_pct": 0.03,
+   "high_pct": 1.48,
+   "low_pct": 0.03,
+   "open_to_close": 1.17
+  },
+  "2510.T": {
+   "name": "国債ETF",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 812.3,
+   "prev_close": 805.9,
+   "d1": 0.79,
+   "prev_d1": -0.51,
+   "sigma": 2.21,
+   "n_abs_ge_today": 41,
+   "n_hist": 810,
+   "d5": 0.3,
+   "d21": -0.02,
+   "open_pct": -0.67,
+   "high_pct": 0.79,
+   "low_pct": -0.67,
+   "open_to_close": 1.47
+  },
+  "1545.T": {
+   "name": "NASDAQ100ETF(東証)",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 228.9,
+   "prev_close": 229.7,
+   "d1": -0.35,
+   "prev_d1": 0.75,
+   "sigma": -0.0,
+   "n_abs_ge_today": 618,
+   "n_hist": 810,
+   "d5": 2.32,
+   "d21": 4.86,
+   "open_pct": -0.83,
+   "high_pct": -0.35,
+   "low_pct": -1.0,
+   "open_to_close": 0.48
+  },
+  "1570.T": {
+   "name": "日経レバETF",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 57490.0,
+   "prev_close": 56900.0,
+   "d1": 1.04,
+   "prev_d1": 2.73,
+   "sigma": 0.27,
+   "n_abs_ge_today": 547,
+   "n_hist": 810,
+   "d5": 2.84,
+   "d21": 1.79,
+   "open_pct": -0.67,
+   "high_pct": 1.44,
+   "low_pct": -0.77,
+   "open_to_close": 1.72
+  },
+  "3350.T": {
+   "name": "メタプラネット",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 149.0,
+   "prev_close": 160.0,
+   "d1": -6.87,
+   "prev_d1": 3.23,
+   "sigma": -1.23,
+   "n_abs_ge_today": 211,
+   "n_hist": 811,
+   "d5": -8.02,
+   "d21": -13.87,
+   "open_pct": -4.37,
+   "high_pct": -3.75,
+   "low_pct": -7.5,
+   "open_to_close": -2.61
+  },
+  "JPY=X": {
+   "name": "ドル円",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 162.46,
+   "prev_close": 162.58,
+   "d1": -0.08,
+   "prev_d1": 0.42,
+   "sigma": -0.17,
+   "n_abs_ge_today": 716,
+   "n_hist": 862,
+   "d5": 0.47,
+   "d21": 1.82,
+   "open_pct": 0.07,
+   "high_pct": 0.13,
+   "low_pct": -0.34,
+   "open_to_close": -0.15
+  },
+  "KRW=X": {
+   "name": "ドルウォン",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 1332.96,
+   "prev_close": 1337.14,
+   "d1": -0.31,
+   "prev_d1": 0.29,
+   "sigma": -0.47,
+   "n_abs_ge_today": 473,
+   "n_hist": 862,
+   "d5": 0.11,
+   "d21": 0.11,
+   "open_pct": -0.45,
+   "high_pct": 0.04,
+   "low_pct": -0.69,
+   "open_to_close": 0.14
+  },
+  "TWD=X": {
+   "name": "ドル台湾ドル",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 33.08,
+   "prev_close": 33.06,
+   "d1": 0.05,
+   "prev_d1": 0.23,
+   "sigma": 0.17,
+   "n_abs_ge_today": 750,
+   "n_hist": 862,
+   "d5": 0.19,
+   "d21": 0.28,
+   "open_pct": -0.18,
+   "high_pct": 0.16,
+   "low_pct": -0.21,
+   "open_to_close": 0.23
+  },
+  "INR=X": {
+   "name": "ドルルピー",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 93.68,
+   "prev_close": 93.5,
+   "d1": 0.19,
+   "prev_d1": 0.71,
+   "sigma": 0.39,
+   "n_abs_ge_today": 328,
+   "n_hist": 862,
+   "d5": 1.41,
+   "d21": 0.74,
+   "open_pct": 0.07,
+   "high_pct": 0.28,
+   "low_pct": 0.07,
+   "open_to_close": 0.12
+  },
+  "IDR=X": {
+   "name": "ドルルピア",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 18480.0,
+   "prev_close": 18460.9,
+   "d1": 0.1,
+   "prev_d1": 0.27,
+   "sigma": 0.13,
+   "n_abs_ge_today": 676,
+   "n_hist": 862,
+   "d5": 0.55,
+   "d21": 0.71,
+   "open_pct": -0.02,
+   "high_pct": 0.16,
+   "low_pct": -0.02,
+   "open_to_close": 0.12
+  },
+  "DX-Y.NYB": {
+   "name": "ドル指数",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 106.91,
+   "prev_close": 106.81,
+   "d1": 0.09,
+   "prev_d1": 0.39,
+   "sigma": 0.27,
+   "n_abs_ge_today": 652,
+   "n_hist": 836,
+   "d5": 0.75,
+   "d21": 2.41,
+   "open_pct": -0.04,
+   "high_pct": 0.11,
+   "low_pct": -0.11,
+   "open_to_close": 0.13
+  },
+  "EURUSD=X": {
+   "name": "ユーロドル",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 1.06,
+   "prev_close": 1.07,
+   "d1": -0.6,
+   "prev_d1": -0.21,
+   "sigma": -1.65,
+   "n_abs_ge_today": 110,
+   "n_hist": 862,
+   "d5": -0.89,
+   "d21": -2.95,
+   "open_pct": -0.44,
+   "high_pct": -0.37,
+   "low_pct": -0.63,
+   "open_to_close": -0.17
+  },
+  "AUDUSD=X": {
+   "name": "豪ドル",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 0.65,
+   "prev_close": 0.65,
+   "d1": -0.52,
+   "prev_d1": 0.07,
+   "sigma": -0.94,
+   "n_abs_ge_today": 255,
+   "n_hist": 862,
+   "d5": -0.2,
+   "d21": -2.51,
+   "open_pct": -0.24,
+   "high_pct": -0.1,
+   "low_pct": -0.54,
+   "open_to_close": -0.28
+  },
+  "NKD=F": {
+   "name": "CME日経先物",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 61115.0,
+   "prev_close": 60785.0,
+   "d1": 0.54,
+   "prev_d1": -0.09,
+   "sigma": 0.28,
+   "n_abs_ge_today": 545,
+   "n_hist": 837,
+   "d5": 0.4,
+   "d21": 1.87,
+   "open_pct": -0.31,
+   "high_pct": 0.93,
+   "low_pct": -0.31,
+   "open_to_close": 0.86
+  },
+  "ES=F": {
+   "name": "S&P500先物",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 7459.75,
+   "prev_close": 7455.0,
+   "d1": 0.06,
+   "prev_d1": -0.34,
+   "sigma": 0.06,
+   "n_abs_ge_today": 766,
+   "n_hist": 837,
+   "d5": 1.03,
+   "d21": 1.48,
+   "open_pct": -0.07,
+   "high_pct": 0.21,
+   "low_pct": -0.11,
+   "open_to_close": 0.13
+  },
+  "NQ=F": {
+   "name": "ナスダック100先物",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 28108.75,
+   "prev_close": 28020.75,
+   "d1": 0.31,
+   "prev_d1": -0.58,
+   "sigma": 0.21,
+   "n_abs_ge_today": 614,
+   "n_hist": 837,
+   "d5": 1.06,
+   "d21": 3.72,
+   "open_pct": -0.07,
+   "high_pct": 0.53,
+   "low_pct": -0.17,
+   "open_to_close": 0.38
+  },
+  "GC=F": {
+   "name": "金先物",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 3559.8,
+   "prev_close": 3564.2,
+   "d1": -0.12,
+   "prev_d1": -1.08,
+   "sigma": -0.07,
+   "n_abs_ge_today": 752,
+   "n_hist": 837,
+   "d5": -1.32,
+   "d21": -2.89,
+   "open_pct": -0.15,
+   "high_pct": 0.52,
+   "low_pct": -0.64,
+   "open_to_close": 0.03
+  },
+  "SI=F": {
+   "name": "銀先物",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 41.26,
+   "prev_close": 41.13,
+   "d1": 0.3,
+   "prev_d1": -1.01,
+   "sigma": 0.07,
+   "n_abs_ge_today": 712,
+   "n_hist": 836,
+   "d5": 0.68,
+   "d21": -3.87,
+   "open_pct": 0.64,
+   "high_pct": 1.82,
+   "low_pct": -0.17,
+   "open_to_close": -0.34
+  },
+  "PL=F": {
+   "name": "プラチナ先物",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 1378.1,
+   "prev_close": 1391.9,
+   "d1": -0.99,
+   "prev_d1": 1.78,
+   "sigma": -0.31,
+   "n_abs_ge_today": 522,
+   "n_hist": 836,
+   "d5": 5.68,
+   "d21": 6.0,
+   "open_pct": -0.73,
+   "high_pct": 0.55,
+   "low_pct": -1.41,
+   "open_to_close": -0.27
+  },
+  "HG=F": {
+   "name": "銅先物",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 5.52,
+   "prev_close": 5.38,
+   "d1": 2.56,
+   "prev_d1": -0.32,
+   "sigma": 1.48,
+   "n_abs_ge_today": 86,
+   "n_hist": 837,
+   "d5": 2.36,
+   "d21": 0.98,
+   "open_pct": 1.03,
+   "high_pct": 2.74,
+   "low_pct": 0.62,
+   "open_to_close": 1.51
+  },
+  "CL=F": {
+   "name": "WTI",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 77.13,
+   "prev_close": 78.93,
+   "d1": -2.28,
+   "prev_d1": -1.2,
+   "sigma": -0.62,
+   "n_abs_ge_today": 243,
+   "n_hist": 836,
+   "d5": -8.55,
+   "d21": -6.4,
+   "open_pct": -0.2,
+   "high_pct": -0.1,
+   "low_pct": -2.37,
+   "open_to_close": -2.08
+  },
+  "NG=F": {
+   "name": "天然ガス",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 2.73,
+   "prev_close": 3.08,
+   "d1": -11.33,
+   "prev_d1": 3.11,
+   "sigma": -2.03,
+   "n_abs_ge_today": 21,
+   "n_hist": 837,
+   "d5": -23.69,
+   "d21": -19.27,
+   "open_pct": -9.25,
+   "high_pct": -8.83,
+   "low_pct": -12.66,
+   "open_to_close": -2.29
+  },
+  "BTC-USD": {
+   "name": "ビットコイン",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 48664.53,
+   "prev_close": 48033.08,
+   "d1": 1.31,
+   "prev_d1": -1.9,
+   "sigma": 0.54,
+   "n_abs_ge_today": 565,
+   "n_hist": 1216,
+   "d5": -2.39,
+   "d21": -3.48,
+   "open_pct": 0.0,
+   "high_pct": 1.69,
+   "low_pct": -0.73,
+   "open_to_close": 1.31
+  },
+  "^VIX": {
+   "name": "VIX",
+   "last_date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 15.64,
+   "prev_close": 15.55,
+   "d1": 0.58,
+   "prev_d1": 0.78,
+   "sigma": 0.06,
+   "n_abs_ge_today": 760,
+   "n_hist": 837,
+   "d5": -9.86,
+   "d21": -28.78,
+   "open_pct": 1.48,
+   "high_pct": 1.93,
+   "low_pct": 0.51,
+   "open_to_close": -0.89
+  },
+  "^SOX": {
+   "name": "SOX",
+   "last_date": "2026-12-29",
+   "prev_date": "2026-12-28",
+   "close": 9634.8,
+   "prev_close": 9825.07,
+   "d1": -1.94,
+   "prev_d1": 0.84,
+   "sigma": -0.56,
+   "n_abs_ge_today": 307,
+   "n_hist": 833,
+   "d5": -4.85,
+   "d21": 4.88,
+   "open_pct": -1.0,
+   "high_pct": -0.36,
+   "low_pct": -2.29,
+   "open_to_close": -0.95
+  },
+  "MU": {
+   "name": "マイクロン",
+   "last_date": "2026-12-29",
+   "prev_date": "2026-12-28",
+   "close": 712.35,
+   "prev_close": 746.26,
+   "d1": -4.54,
+   "prev_d1": -1.81,
+   "sigma": -0.81,
+   "n_abs_ge_today": 171,
+   "n_hist": 833,
+   "d5": -10.94,
+   "d21": 10.13,
+   "open_pct": -0.96,
+   "high_pct": 0.08,
+   "low_pct": -5.01,
+   "open_to_close": -3.62
+  },
+  "SNDK": {
+   "name": "サンディスク",
+   "last_date": "2026-12-29",
+   "prev_date": "2026-12-28",
+   "close": 86.52,
+   "prev_close": 87.7,
+   "d1": -1.35,
+   "prev_d1": 0.27,
+   "sigma": -0.19,
+   "n_abs_ge_today": 367,
+   "n_hist": 469,
+   "d5": -5.8,
+   "d21": 1.36,
+   "open_pct": -1.8,
+   "high_pct": 1.22,
+   "low_pct": -2.37,
+   "open_to_close": 0.46
+  },
+  "WDC": {
+   "name": "WD",
+   "last_date": "2026-12-29",
+   "prev_date": "2026-12-28",
+   "close": 350.88,
+   "prev_close": 358.47,
+   "d1": -2.12,
+   "prev_d1": -0.36,
+   "sigma": -0.39,
+   "n_abs_ge_today": 370,
+   "n_hist": 833,
+   "d5": -4.25,
+   "d21": 20.18,
+   "open_pct": -0.52,
+   "high_pct": 1.13,
+   "low_pct": -2.35,
+   "open_to_close": -1.61
+  },
+  "^TNX": {
+   "name": "米10年金利",
+   "last_date": "2026-12-29",
+   "prev_date": "2026-12-28",
+   "close": 5.06,
+   "prev_close": 5.04,
+   "d1": 0.56,
+   "prev_d1": 0.16,
+   "sigma": 0.56,
+   "n_abs_ge_today": 545,
+   "n_hist": 833,
+   "d5": 1.08,
+   "d21": 2.59,
+   "open_pct": 0.56,
+   "high_pct": 0.79,
+   "low_pct": 0.36,
+   "open_to_close": 0.0
+  }
+ },
+ "memory_split": {
+  "000660.KS": {
+   "n": 343,
+   "beta": 0.88,
+   "corr": 0.68,
+   "ref_today": -2.85,
+   "kioxia_today": 4.09,
+   "pred": -2.27,
+   "resid": 6.36,
+   "resid_sigma": 1.36,
+   "n_resid_ge": 27
+  },
+  "005930.KS": {
+   "n": 343,
+   "beta": 1.02,
+   "corr": 0.61,
+   "ref_today": -2.76,
+   "kioxia_today": 4.09,
+   "pred": -2.42,
+   "resid": 6.51,
+   "resid_sigma": 1.29,
+   "n_resid_ge": 35
+  },
+  "MU": {
+   "n": 378,
+   "beta": 0.39,
+   "corr": 0.3,
+   "ref_today": -4.54,
+   "kioxia_today": 4.09,
+   "pred": -1.27,
+   "resid": 5.36,
+   "resid_sigma": 0.89,
+   "n_resid_ge": 62
+  },
+  "SNDK": {
+   "n": 351,
+   "beta": 0.34,
+   "corr": 0.36,
+   "ref_today": -1.35,
+   "kioxia_today": 4.09,
+   "pred": -0.05,
+   "resid": 4.14,
+   "resid_sigma": 0.69,
+   "n_resid_ge": 74
+  },
+  "kioxia_up3_skh_dn2_days": [
+   "2024-12-19",
+   "2025-01-07",
+   "2025-11-07",
+   "2025-11-28",
+   "2026-12-30"
+  ],
+  "n_common_days": 344,
+  "today": {
+   "285A.T": 4.09,
+   "6857.T": 0.04,
+   "8035.T": -1.02,
+   "4062.T": 0.29,
+   "9984.T": 0.23,
+   "000660.KS": -2.85,
+   "005930.KS": -2.76,
+   "2330.TW": 1.64
+  },
+  "mu_1229": -4.54,
+  "mu_last_date": "2026-12-29",
+  "sox_1229": -1.94,
+  "path": {
+   "285A.T": {
+    "since_1219": -5.63,
+    "ytd": 161.51,
+    "from_peak": -74.9,
+    "peak_date": "2026-06-22"
+   },
+   "000660.KS": {
+    "since_1219": -8.24,
+    "ytd": 76.39,
+    "from_peak": -60.74,
+    "peak_date": "2026-06-22"
+   },
+   "005930.KS": {
+    "since_1219": -1.12,
+    "ytd": 49.89,
+    "from_peak": -50.52,
+    "peak_date": "2026-06-18"
+   },
+   "MU": {
+    "since_1219": -11.64,
+    "ytd": 149.82,
+    "from_peak": -41.27,
+    "peak_date": "2026-06-25"
+   },
+   "6857.T": {
+    "since_1219": -7.09,
+    "ytd": 38.97,
+    "from_peak": -34.98,
+    "peak_date": "2026-10-06"
+   },
+   "8035.T": {
+    "since_1219": -5.46,
+    "ytd": 20.53,
+    "from_peak": -47.99,
+    "peak_date": "2026-07-01"
+   }
+  }
+ },
+ "ookami": {
+  "cur": {
+   "year": 2026,
+   "last_day": "2026-12-30",
+   "last_ret": 0.5,
+   "prev_ret": 1.35,
+   "close": 61060.46,
+   "year_pts": 10720.98,
+   "year_pct": 21.3,
+   "high": 72366.34,
+   "high_date": "2026-06-25",
+   "dd_from_high": -15.62
+  },
+  "n_years": 26,
+  "n_up": 9,
+  "median": -0.27,
+  "n_up_incl_2026": 10,
+  "n_years_incl": 27,
+  "prior_ge1": [
+   {
+    "year": 2001,
+    "prev_ret": 2.6,
+    "last_ret": 0.81
+   },
+   {
+    "year": 2018,
+    "prev_ret": 3.88,
+    "last_ret": -0.31
+   },
+   {
+    "year": 2020,
+    "prev_ret": 2.66,
+    "last_ret": -0.45
+   },
+   {
+    "year": 2024,
+    "prev_ret": 1.8,
+    "last_ret": -0.96
+   }
+  ],
+  "last_ret_rank": 7,
+  "top_year_pts": [
+   {
+    "year": 2026,
+    "year_pts": 10720.98,
+    "year_pct": 21.3
+   },
+   {
+    "year": 2025,
+    "year_pts": 10444.94,
+    "year_pct": 26.18
+   },
+   {
+    "year": 2023,
+    "year_pts": 7369.67,
+    "year_pct": 28.24
+   },
+   {
+    "year": 2024,
+    "year_pts": 6430.37,
+    "year_pct": 19.22
+   },
+   {
+    "year": 2013,
+    "year_pts": 5896.13,
+    "year_pct": 56.72
+   }
+  ],
+  "year_close_rank": 1,
+  "check_2025_close": 50339.48,
+  "years_dd_ge10": [
+   {
+    "year": 2000,
+    "year_pct": NaN,
+    "dd_from_high": -33.83
+   },
+   {
+    "year": 2001,
+    "year_pct": -23.52,
+    "dd_from_high": -27.44
+   },
+   {
+    "year": 2002,
+    "year_pct": -18.63,
+    "dd_from_high": -28.39
+   },
+   {
+    "year": 2007,
+    "year_pct": -11.13,
+    "dd_from_high": -16.18
+   },
+   {
+    "year": 2008,
+    "year_pct": -42.12,
+    "dd_from_high": -39.7
+   },
+   {
+    "year": 2011,
+    "year_pct": -17.34,
+    "dd_from_high": -22.12
+   },
+   {
+    "year": 2018,
+    "year_pct": -12.08,
+    "dd_from_high": -17.53
+   },
+   {
+    "year": 2022,
+    "year_pct": -9.37,
+    "dd_from_high": -11.04
+   },
+   {
+    "year": 2026,
+    "year_pct": 21.3,
+    "dd_from_high": -15.62
+   }
+  ],
+  "next_first_median_all": 0.89,
+  "next_first_up_n": 15,
+  "next_first_n": 26,
+  "next_first_after_up_last": {
+   "n": 9,
+   "up": 7,
+   "median": 1.24
+  }
+ },
+ "year": {
+  "^N225": {
+   "name": "日経平均",
+   "last_date": "2026-12-30",
+   "ytd": 21.3,
+   "h1": 39.18,
+   "h2": -12.85,
+   "peak_date": "2026-06-25",
+   "peak_ytd": 43.76,
+   "from_peak": -15.62
+  },
+  "^KS11": {
+   "name": "KOSPI",
+   "last_date": "2026-12-30",
+   "ytd": 22.87,
+   "h1": 101.14,
+   "h2": -38.92,
+   "peak_date": "2026-06-22",
+   "peak_ytd": 116.28,
+   "from_peak": -43.19
+  },
+  "^TWII": {
+   "name": "台湾加権",
+   "last_date": "2026-12-30",
+   "ytd": 34.91,
+   "h1": 59.25,
+   "h2": -15.28,
+   "peak_date": "2026-10-06",
+   "peak_ytd": 72.02,
+   "from_peak": -21.57
+  },
+  "^HSI": {
+   "name": "ハンセン",
+   "last_date": "2026-12-30",
+   "ytd": -11.34,
+   "h1": -10.73,
+   "h2": -0.69,
+   "peak_date": "2026-01-29",
+   "peak_ytd": 9.12,
+   "from_peak": -18.75
+  },
+  "000001.SS": {
+   "name": "上海総合",
+   "last_date": "2026-12-30",
+   "ytd": -9.71,
+   "h1": 3.16,
+   "h2": -12.48,
+   "peak_date": "2026-05-13",
+   "peak_ytd": 6.9,
+   "from_peak": -15.53
+  },
+  "^NSEI": {
+   "name": "Nifty50",
+   "last_date": "2026-12-30",
+   "ytd": -4.02,
+   "h1": -8.66,
+   "h2": 5.08,
+   "peak_date": "2026-01-02",
+   "peak_ytd": 0.76,
+   "from_peak": -4.75
+  },
+  "^STI": {
+   "name": "STI",
+   "last_date": "2026-12-30",
+   "ytd": 4.56,
+   "h1": 11.29,
+   "h2": -6.05,
+   "peak_date": "2026-09-04",
+   "peak_ytd": 24.88,
+   "from_peak": -16.27
+  },
+  "^JKSE": {
+   "name": "インドネシア",
+   "last_date": "2026-12-30",
+   "ytd": -40.42,
+   "h1": -34.74,
+   "h2": -8.71,
+   "peak_date": "2026-01-20",
+   "peak_ytd": 5.64,
+   "from_peak": -43.61
+  },
+  "^KLSE": {
+   "name": "マレーシア",
+   "last_date": "2026-12-30",
+   "ytd": -5.78,
+   "h1": -0.96,
+   "h2": -4.87,
+   "peak_date": "2026-01-27",
+   "peak_ytd": 5.42,
+   "from_peak": -10.63
+  },
+  "^AXJO": {
+   "name": "ASX200",
+   "last_date": "2026-12-30",
+   "ytd": 4.15,
+   "h1": 0.74,
+   "h2": 3.38,
+   "peak_date": "2026-08-06",
+   "peak_ytd": 6.4,
+   "from_peak": -2.11
+  },
+  "EWJ": {
+   "name": "日本ETF(ドル)",
+   "last_date": "2026-12-29",
+   "ytd": 12.1,
+   "h1": 16.15,
+   "h2": -3.48,
+   "peak_date": "2026-10-06",
+   "peak_ytd": 23.68,
+   "from_peak": -9.36
+  },
+  "EWY": {
+   "name": "韓国ETF(ドル)",
+   "last_date": "2026-12-29",
+   "ytd": 45.17,
+   "h1": 107.67,
+   "h2": -30.1,
+   "peak_date": "2026-06-18",
+   "peak_ytd": 125.47,
+   "from_peak": -35.61
+  },
+  "EWT": {
+   "name": "台湾ETF(ドル)",
+   "last_date": "2026-12-29",
+   "ytd": 32.84,
+   "h1": 70.96,
+   "h2": -22.29,
+   "peak_date": "2026-10-05",
+   "peak_ytd": 85.74,
+   "from_peak": -28.48
+  },
+  "MCHI": {
+   "name": "中国ETF(ドル)",
+   "last_date": "2026-12-29",
+   "ytd": -20.82,
+   "h1": -14.49,
+   "h2": -7.4,
+   "peak_date": "2026-01-12",
+   "peak_ytd": 6.98,
+   "from_peak": -25.98
+  },
+  "INDA": {
+   "name": "インドETF(ドル)",
+   "last_date": "2026-12-29",
+   "ytd": -4.64,
+   "h1": -8.62,
+   "h2": 4.35,
+   "peak_date": "2026-01-02",
+   "peak_ytd": 0.94,
+   "from_peak": -5.54
+  },
+  "EIDO": {
+   "name": "インドネシアETF(ドル)",
+   "last_date": "2026-12-29",
+   "ytd": -43.84,
+   "h1": -38.38,
+   "h2": -8.86,
+   "peak_date": "2026-01-15",
+   "peak_ytd": 2.78,
+   "from_peak": -45.36
+  },
+  "VNM": {
+   "name": "ベトナムETF(ドル)",
+   "last_date": "2026-12-29",
+   "ytd": -20.31,
+   "h1": -3.2,
+   "h2": -17.68,
+   "peak_date": "2026-01-13",
+   "peak_ytd": 3.77,
+   "from_peak": -23.21
+  },
+  "EWS": {
+   "name": "シンガポールETF(ドル)",
+   "last_date": "2026-12-29",
+   "ytd": 2.62,
+   "h1": 9.57,
+   "h2": -6.35,
+   "peak_date": "2026-09-04",
+   "peak_ytd": 27.93,
+   "from_peak": -19.79
+  },
+  "ACWI": {
+   "name": "全世界株ACWI(ドル)",
+   "last_date": "2026-12-29",
+   "ytd": 8.08,
+   "h1": 11.66,
+   "h2": -3.21,
+   "peak_date": "2026-08-13",
+   "peak_ytd": 15.58,
+   "from_peak": -6.49
+  },
+  "JPY=X": {
+   "name": "ドル円",
+   "last_date": "2026-12-30",
+   "ytd": 3.86,
+   "h1": 3.52,
+   "h2": 0.33,
+   "peak_date": "2026-07-29",
+   "peak_ytd": 4.76,
+   "from_peak": -0.86
+  },
+  "KRW=X": {
+   "name": "ドルウォン",
+   "last_date": "2026-12-30",
+   "ytd": -7.3,
+   "h1": 7.22,
+   "h2": -13.54,
+   "peak_date": "2026-06-08",
+   "peak_ytd": 8.11,
+   "from_peak": -14.25
+  }
+ },
+ "year_h1_h2_corr": -0.83,
+ "tokyo": {
+  "nt_prev": 15.36,
+  "nt_today": 15.336,
+  "nt_prev3": 15.355,
+  "topix_d1": 0.63,
+  "prime_up_ratio": 48.32,
+  "n225_up_ratio": 66.22,
+  "upr_hist_band": {
+   "n": 91,
+   "median": 62.67,
+   "p25": 53.9
+  },
+  "n_constituents_hist": 225,
+  "intraday_path": {
+   "09:00": {
+    "1306.T": 0.7,
+    "1321.T": 0.55
+   },
+   "10:00": {
+    "1306.T": 0.77,
+    "1321.T": 0.43
+   },
+   "11:00": {
+    "1306.T": 0.79,
+    "1321.T": 0.43
+   },
+   "12:00": {
+    "1306.T": 0.67,
+    "1321.T": 0.36
+   },
+   "13:00": {
+    "1306.T": 0.65,
+    "1321.T": 0.38
+   },
+   "14:00": {
+    "1306.T": 0.65,
+    "1321.T": 0.52
+   },
+   "15:00": {
+    "1306.T": 0.55,
+    "1321.T": 0.49
+   }
+  },
+  "hd50": {
+   "close": 3622.0,
+   "d1": 1.2,
+   "is_max": true,
+   "max": 3622.0,
+   "max_date": "2026-12-30",
+   "first_date": "2017-02-14",
+   "ytd": 30.77
+  },
+  "growth250etf": {
+   "d1": 0.69,
+   "d3": 4.48
+  },
+  "nkd_minus_cash": 54.54,
+  "nikkei_minus_kospi_today": 1.66
+ },
+ "margin_daily_n225": {
+  "2026-12-16": {
+   "median_buy_chg": 0.2,
+   "share_down": 44.84,
+   "n": 223,
+   "nikkei": -0.28,
+   "up_ratio": 22.67
+  },
+  "2026-12-17": {
+   "median_buy_chg": -1.1,
+   "share_down": 65.02,
+   "n": 223,
+   "nikkei": 2.99,
+   "up_ratio": 72.89
+  },
+  "2026-12-18": {
+   "median_buy_chg": -0.99,
+   "share_down": 68.16,
+   "n": 223,
+   "nikkei": 1.2,
+   "up_ratio": 77.33
+  },
+  "2026-12-21": {
+   "median_buy_chg": -1.63,
+   "share_down": 66.37,
+   "n": 223,
+   "nikkei": 1.58,
+   "up_ratio": 79.56
+  },
+  "2026-12-22": {
+   "median_buy_chg": -0.72,
+   "share_down": 60.99,
+   "n": 223,
+   "nikkei": -0.69,
+   "up_ratio": 60.0
+  },
+  "2026-12-23": {
+   "median_buy_chg": 0.18,
+   "share_down": 45.29,
+   "n": 223,
+   "nikkei": -1.34,
+   "up_ratio": 34.67
+  },
+  "2026-12-24": {
+   "median_buy_chg": -0.74,
+   "share_down": 62.33,
+   "n": 223,
+   "nikkei": 0.7,
+   "up_ratio": 83.11
+  },
+  "2026-12-25": {
+   "median_buy_chg": -0.82,
+   "share_down": 61.43,
+   "n": 223,
+   "nikkei": -0.61,
+   "up_ratio": 38.22
+  },
+  "2026-12-28": {
+   "median_buy_chg": -1.32,
+   "share_down": 67.71,
+   "n": 223,
+   "nikkei": -0.49,
+   "up_ratio": 55.56
+  },
+  "2026-12-29": {
+   "median_buy_chg": -1.57,
+   "share_down": 72.65,
+   "n": 223,
+   "nikkei": 1.35,
+   "up_ratio": 78.12
+  },
+  "by_pnl_1229": {
+   "含み損20%超": {
+    "n": 12,
+    "median_buy_chg": -2.71,
+    "median_ret": 2.51
+   },
+   "含み損0〜20%": {
+    "n": 77,
+    "median_buy_chg": -1.55,
+    "median_ret": 1.36
+   },
+   "含み益": {
+    "n": 112,
+    "median_buy_chg": -1.52,
+    "median_ret": 0.79
+   }
+  },
+  "up_stocks_1229": {
+   "n": 159,
+   "median_buy_chg": -1.85,
+   "share_down": 84.91,
+   "corr_ret_chg": -0.03
+  },
+  "broad_up_days": [
+   {
+    "date": "2026-11-09",
+    "up_ratio": 91.56,
+    "median_buy_chg": -2.9
+   },
+   {
+    "date": "2026-11-10",
+    "up_ratio": 71.11,
+    "median_buy_chg": -0.55
+   },
+   {
+    "date": "2026-11-24",
+    "up_ratio": 74.67,
+    "median_buy_chg": -1.45
+   },
+   {
+    "date": "2026-11-27",
+    "up_ratio": 71.56,
+    "median_buy_chg": -1.24
+   },
+   {
+    "date": "2026-11-30",
+    "up_ratio": 71.56,
+    "median_buy_chg": -0.03
+   },
+   {
+    "date": "2026-12-01",
+    "up_ratio": 72.89,
+    "median_buy_chg": -0.28
+   },
+   {
+    "date": "2026-12-03",
+    "up_ratio": 81.33,
+    "median_buy_chg": -1.0
+   },
+   {
+    "date": "2026-12-10",
+    "up_ratio": 75.11,
+    "median_buy_chg": -0.64
+   },
+   {
+    "date": "2026-12-14",
+    "up_ratio": 81.78,
+    "median_buy_chg": -1.38
+   },
+   {
+    "date": "2026-12-17",
+    "up_ratio": 72.89,
+    "median_buy_chg": -1.1
+   },
+   {
+    "date": "2026-12-18",
+    "up_ratio": 77.33,
+    "median_buy_chg": -0.99
+   },
+   {
+    "date": "2026-12-21",
+    "up_ratio": 79.56,
+    "median_buy_chg": -1.63
+   },
+   {
+    "date": "2026-12-24",
+    "up_ratio": 83.11,
+    "median_buy_chg": -0.74
+   }
+  ],
+  "total_buy_shs_chg": {
+   "2026-12-18": -0.44,
+   "2026-12-21": -0.44,
+   "2026-12-22": -0.45,
+   "2026-12-23": -0.12,
+   "2026-12-24": -0.39,
+   "2026-12-25": -0.22,
+   "2026-12-28": -0.8,
+   "2026-12-29": -1.49
+  }
+ },
+ "margin": {
+  "2026-12-16": {
+   "median_buy_chg": 0.2,
+   "share_down": 44.84,
+   "n": 223,
+   "nikkei": -0.28,
+   "up_ratio": 22.67
+  },
+  "2026-12-17": {
+   "median_buy_chg": -1.1,
+   "share_down": 65.02,
+   "n": 223,
+   "nikkei": 2.99,
+   "up_ratio": 72.89
+  },
+  "2026-12-18": {
+   "median_buy_chg": -0.99,
+   "share_down": 68.16,
+   "n": 223,
+   "nikkei": 1.2,
+   "up_ratio": 77.33
+  },
+  "2026-12-21": {
+   "median_buy_chg": -1.63,
+   "share_down": 66.37,
+   "n": 223,
+   "nikkei": 1.58,
+   "up_ratio": 79.56
+  },
+  "2026-12-22": {
+   "median_buy_chg": -0.72,
+   "share_down": 60.99,
+   "n": 223,
+   "nikkei": -0.69,
+   "up_ratio": 60.0
+  },
+  "2026-12-23": {
+   "median_buy_chg": 0.18,
+   "share_down": 45.29,
+   "n": 223,
+   "nikkei": -1.34,
+   "up_ratio": 34.67
+  },
+  "2026-12-24": {
+   "median_buy_chg": -0.74,
+   "share_down": 62.33,
+   "n": 223,
+   "nikkei": 0.7,
+   "up_ratio": 83.11
+  },
+  "2026-12-25": {
+   "median_buy_chg": -0.82,
+   "share_down": 61.43,
+   "n": 223,
+   "nikkei": -0.61,
+   "up_ratio": 38.22
+  },
+  "2026-12-28": {
+   "median_buy_chg": -1.32,
+   "share_down": 67.71,
+   "n": 223,
+   "nikkei": -0.49,
+   "up_ratio": 55.56
+  },
+  "2026-12-29": {
+   "median_buy_chg": -1.57,
+   "share_down": 72.65,
+   "n": 223,
+   "nikkei": 1.35,
+   "up_ratio": 78.12
+  },
+  "by_pnl_1229": {
+   "含み損20%超": {
+    "n": 12,
+    "median_buy_chg": -2.71,
+    "median_ret": 2.51
+   },
+   "含み損0〜20%": {
+    "n": 77,
+    "median_buy_chg": -1.55,
+    "median_ret": 1.36
+   },
+   "含み益": {
+    "n": 112,
+    "median_buy_chg": -1.52,
+    "median_ret": 0.79
+   }
+  },
+  "up_stocks_1229": {
+   "n": 159,
+   "median_buy_chg": -1.85,
+   "share_down": 84.91,
+   "corr_ret_chg": -0.03
+  },
+  "broad_up_days": [
+   {
+    "date": "2026-11-09",
+    "up_ratio": 91.56,
+    "median_buy_chg": -2.9
+   },
+   {
+    "date": "2026-11-10",
+    "up_ratio": 71.11,
+    "median_buy_chg": -0.55
+   },
+   {
+    "date": "2026-11-24",
+    "up_ratio": 74.67,
+    "median_buy_chg": -1.45
+   },
+   {
+    "date": "2026-11-27",
+    "up_ratio": 71.56,
+    "median_buy_chg": -1.24
+   },
+   {
+    "date": "2026-11-30",
+    "up_ratio": 71.56,
+    "median_buy_chg": -0.03
+   },
+   {
+    "date": "2026-12-01",
+    "up_ratio": 72.89,
+    "median_buy_chg": -0.28
+   },
+   {
+    "date": "2026-12-03",
+    "up_ratio": 81.33,
+    "median_buy_chg": -1.0
+   },
+   {
+    "date": "2026-12-10",
+    "up_ratio": 75.11,
+    "median_buy_chg": -0.64
+   },
+   {
+    "date": "2026-12-14",
+    "up_ratio": 81.78,
+    "median_buy_chg": -1.38
+   },
+   {
+    "date": "2026-12-17",
+    "up_ratio": 72.89,
+    "median_buy_chg": -1.1
+   },
+   {
+    "date": "2026-12-18",
+    "up_ratio": 77.33,
+    "median_buy_chg": -0.99
+   },
+   {
+    "date": "2026-12-21",
+    "up_ratio": 79.56,
+    "median_buy_chg": -1.63
+   },
+   {
+    "date": "2026-12-24",
+    "up_ratio": 83.11,
+    "median_buy_chg": -0.74
+   }
+  ],
+  "total_buy_shs_chg": {
+   "2026-12-18": -0.44,
+   "2026-12-21": -0.44,
+   "2026-12-22": -0.45,
+   "2026-12-23": -0.12,
+   "2026-12-24": -0.39,
+   "2026-12-25": -0.22,
+   "2026-12-28": -0.8,
+   "2026-12-29": -1.49
+  }
+ }
+}
