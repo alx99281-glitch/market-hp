@@ -10206,5 +10206,107 @@
       }
     ],
     "searched_at": "2026-12-30T02:04:18.922824+00:00"
+  },
+  "us:2026-12-29:sector_internal_dispersion:Consumer Discretionary": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike」「Nvidia may be a coiled spring. Here's how Mike Khouw is trading it」「Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+        "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
+      },
+      {
+        "title": "CNBC Economy: Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+        "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html"
+      },
+      {
+        "title": "CNBC Economy: Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+        "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
+      }
+    ],
+    "searched_at": "2026-12-30T14:50:57.707945+00:00"
+  },
+  "us:2026-12-29:sector_internal_dispersion:Consumer Staples": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike」「Nvidia may be a coiled spring. Here's how Mike Khouw is trading it」「Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+        "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
+      },
+      {
+        "title": "CNBC Economy: Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+        "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html"
+      },
+      {
+        "title": "CNBC Economy: Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+        "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
+      }
+    ],
+    "searched_at": "2026-12-30T14:50:57.718855+00:00"
+  },
+  "us:2026-12-29:sector_internal_dispersion:Financials": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Coinbase Loses Estimated $86 Million in Christmas Day Hack」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
+        "url": "https://www.wsj.com/business/coinbase-loses-estimated-86-million-in-christmas-day-hack-ba64ce06?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-30T14:50:57.728820+00:00"
+  },
+  "us:2026-12-29:sector_internal_dispersion:Industrials": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike」「Nvidia may be a coiled spring. Here's how Mike Khouw is trading it」「Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+        "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
+      },
+      {
+        "title": "CNBC Economy: Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+        "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html"
+      },
+      {
+        "title": "CNBC Economy: Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+        "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
+      }
+    ],
+    "searched_at": "2026-12-30T14:50:57.738867+00:00"
+  },
+  "us:2026-12-29:sector:Energy": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%」「European Stock Markets Open Higher on Energy Sector Boost」「Energy Prices a Key Driver of 2027 Foreign Exchange Outlook」",
+    "sources": [
+      {
+        "title": "CNBC Markets: Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+        "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+      },
+      {
+        "title": "WSJ Markets: European Stock Markets Open Higher on Energy Sector Boost",
+        "url": "https://www.wsj.com/finance/stocks/nikkei-rises-0-7-on-hopes-u-s-strike-on-cuba-wont-escalate-e04bfe24?mod=rss_markets_main"
+      },
+      {
+        "title": "WSJ Markets: Energy Prices a Key Driver of 2027 Foreign Exchange Outlook",
+        "url": "https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-30T14:50:58.016220+00:00"
+  },
+  "us:2026-12-29:sector:Financials": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Coinbase Loses Estimated $86 Million in Christmas Day Hack」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
+        "url": "https://www.wsj.com/business/coinbase-loses-estimated-86-million-in-christmas-day-hack-ba64ce06?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-30T14:50:58.049412+00:00"
+  },
+  "jp:2026-12-30:sector:銀行": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「SBI新生銀行 14地銀と協定締結 大型案件融資目指す」",
+    "sources": [
+      {
+        "title": "NHK 経済: SBI新生銀行 14地銀と協定締結 大型案件融資目指す",
+        "url": "http://www3.nhk.or.jp/news/html/20260805/k10015197461000.html"
+      }
+    ],
+    "searched_at": "2026-12-30T14:51:30.274607+00:00"
   }
 }
