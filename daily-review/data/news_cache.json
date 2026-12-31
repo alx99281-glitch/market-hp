@@ -10308,5 +10308,23 @@
       }
     ],
     "searched_at": "2026-12-30T14:51:30.274607+00:00"
+  },
+  "us:2026-12-30:correlation:sector_avg": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「How Trump is wielding Venezuela's oil to push for regime change in Cuba」「Short-term Treasury yields inch lower as investors assess Fed minutes」「Core inflation accelerated to a three-year high, Fed’s preferred measure shows」",
+    "sources": [
+      {
+        "title": "CNBC Economy: How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+        "url": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html"
+      },
+      {
+        "title": "CNBC Economy: Short-term Treasury yields inch lower as investors assess Fed minutes",
+        "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
+      },
+      {
+        "title": "CNBC Markets: Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+        "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+      }
+    ],
+    "searched_at": "2026-12-31T01:51:22.755016+00:00"
   }
 }
