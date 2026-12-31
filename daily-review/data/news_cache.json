@@ -10326,5 +10326,89 @@
       }
     ],
     "searched_at": "2026-12-31T01:51:22.755016+00:00"
+  },
+  "us:2026-12-30:breadth:advance_pct": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Copper prices surge as Trump puts 15% tariff on refined product」「Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years」「Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Copper prices surge as Trump puts 15% tariff on refined product",
+        "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+      },
+      {
+        "title": "CNBC Economy: Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+        "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+      },
+      {
+        "title": "CNBC Economy: Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+        "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+      }
+    ],
+    "searched_at": "2026-12-31T15:01:17.028471+00:00"
+  },
+  "us:2026-12-30:sector_internal_dispersion:Energy": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%」「Energy & Utilities Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "CNBC Markets: Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+        "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+      },
+      {
+        "title": "WSJ Markets: Energy & Utilities Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-70a1be12?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-31T15:01:17.044679+00:00"
+  },
+  "us:2026-12-30:sector:Materials": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Copper prices surge as Trump puts 15% tariff on refined product」「Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years」「Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Copper prices surge as Trump puts 15% tariff on refined product",
+        "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+      },
+      {
+        "title": "CNBC Economy: Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+        "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+      },
+      {
+        "title": "CNBC Economy: Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+        "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+      }
+    ],
+    "searched_at": "2026-12-31T15:01:17.060139+00:00"
+  },
+  "us:2026-12-30:sector:Energy": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%」「Energy & Utilities Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "CNBC Markets: Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+        "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+      },
+      {
+        "title": "WSJ Markets: Energy & Utilities Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-70a1be12?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-31T15:01:17.469011+00:00"
+  },
+  "us:2026-12-30:sector:Real Estate": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Where investors see opportunity in commercial real estate in 2027」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Where investors see opportunity in commercial real estate in 2027",
+        "url": "https://www.cnbc.com/2026/12/30/2027-commercial-real-estate-outlook-for-investors.html"
+      }
+    ],
+    "searched_at": "2026-12-31T15:01:17.488159+00:00"
+  },
+  "us:2026-12-30:sector:Utilities": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Energy & Utilities Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Energy & Utilities Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-70a1be12?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2026-12-31T15:01:17.507890+00:00"
   }
 }
