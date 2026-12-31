@@ -1348,5 +1348,38 @@
     }
    ]
   }
+ },
+ "2026-12-31": {
+  "us": {
+   "items": [
+    {
+     "title": "イラン再攻撃の検討との報道で原油が急伸",
+     "detail": "トランプ氏がイランへの大規模な再攻撃を検討しているとの報道で、ブレントは約7%高の90.33ドル、WTIは5.9%高の80.87ドルで決着。WTIは2026年に約41%上昇した。",
+     "direction": "down",
+     "source": {
+      "label": "CNBC: Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+     }
+    },
+    {
+     "title": "精製銅に15%の関税、NY銅が急騰",
+     "detail": "米国が通商拡大法232条に基づき、輸入精製銅に1/1から15%、2028年から30%の関税を課すと発表。NY銅先物は一時約19%上げた。",
+     "direction": "down",
+     "source": {
+      "label": "CNBC: Copper prices jump the most since July 2025 after Trump's 15% tariff",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+     }
+    },
+    {
+     "title": "金利上昇で4日続落、それでも年間は1桁の上昇",
+     "detail": "原油高と追加利上げ観測で10年金利は10月中旬以来の高さに。S&P500は4日続落でサンタラリーへの期待は消えたが、主要3指数とも2026年は1桁の上昇で終えた。",
+     "direction": "down",
+     "source": {
+      "label": "Yahoo Finance: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
+     }
+    }
+   ]
+  }
  }
 }
