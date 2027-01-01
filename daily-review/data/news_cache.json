@@ -10410,5 +10410,23 @@
       }
     ],
     "searched_at": "2026-12-31T15:01:17.507890+00:00"
+  },
+  "us:2026-12-31:correlation:sector_avg": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Trump hikes Canada auto tariffs to 35%」「Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says」「Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Trump hikes Canada auto tariffs to 35%",
+        "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+      },
+      {
+        "title": "CNBC Economy: Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+        "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
+      },
+      {
+        "title": "CNBC Economy: Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+        "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+      }
+    ],
+    "searched_at": "2027-01-01T02:00:18.903562+00:00"
   }
 }
