@@ -10428,5 +10428,97 @@
       }
     ],
     "searched_at": "2027-01-01T02:00:18.903562+00:00"
+  },
+  "us:2026-12-31:breadth:advance_pct": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Trump hikes Canada auto tariffs to 35%」「Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says」「Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Trump hikes Canada auto tariffs to 35%",
+        "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+      },
+      {
+        "title": "CNBC Economy: Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+        "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
+      },
+      {
+        "title": "CNBC Economy: Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+        "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+      }
+    ],
+    "searched_at": "2027-01-01T15:31:26.224661+00:00"
+  },
+  "us:2026-12-31:sector_internal_dispersion:Information Technology": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Trump hikes Canada auto tariffs to 35%」「Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says」「Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Trump hikes Canada auto tariffs to 35%",
+        "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+      },
+      {
+        "title": "CNBC Economy: Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+        "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
+      },
+      {
+        "title": "CNBC Economy: Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+        "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+      }
+    ],
+    "searched_at": "2027-01-01T15:31:26.234195+00:00"
+  },
+  "us:2026-12-31:sector_internal_dispersion:Materials": {
+    "summary": "（自動キーワード一致・要確認）マクロ全般の材料として関連する可能性のある見出し: 「Trump hikes Canada auto tariffs to 35%」「Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says」「Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Trump hikes Canada auto tariffs to 35%",
+        "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+      },
+      {
+        "title": "CNBC Economy: Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+        "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
+      },
+      {
+        "title": "CNBC Economy: Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+        "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+      }
+    ],
+    "searched_at": "2027-01-01T15:31:26.242307+00:00"
+  },
+  "us:2026-12-31:sector:Real Estate": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Where investors see opportunity in commercial real estate in 2027」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Where investors see opportunity in commercial real estate in 2027",
+        "url": "https://www.cnbc.com/2026/12/30/2027-commercial-real-estate-outlook-for-investors.html"
+      }
+    ],
+    "searched_at": "2027-01-01T15:31:26.488772+00:00"
+  },
+  "us:2026-12-31:sector:Energy": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Energy investing outlook for 2027: Four themes to watch」「Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%」「Energy & Utilities Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "CNBC Economy: Energy investing outlook for 2027: Four themes to watch",
+        "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html"
+      },
+      {
+        "title": "CNBC Markets: Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+        "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+      },
+      {
+        "title": "WSJ Markets: Energy & Utilities Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-bb4faaa9?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2027-01-01T15:31:26.468057+00:00"
+  },
+  "us:2026-12-31:sector:Utilities": {
+    "summary": "（自動キーワード一致・要確認）関連する可能性のある見出し: 「Energy & Utilities Roundup: Market Talk」",
+    "sources": [
+      {
+        "title": "WSJ Markets: Energy & Utilities Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-bb4faaa9?mod=rss_markets_main"
+      }
+    ],
+    "searched_at": "2027-01-01T15:31:26.478897+00:00"
   }
 }
